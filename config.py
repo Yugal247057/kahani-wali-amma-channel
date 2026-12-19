@@ -31,7 +31,7 @@ VOICE_CHOICE = os.getenv("VOICE_CHOICE", "female")   # "male" or "female"
 VOICE_RATE = "-5%"      # slow and gentle
 
 # ---------- Visuals ----------
-SCENE_SECONDS = 4.0     # calm pace: a new picture about every 4 seconds
+SCENE_SECONDS = 3.0     # calm pace: a new picture about every 4 seconds
 STOCK_CLIP_RATIO = 0.2  # mostly storybook AI images, a few stock clips
 MAX_AI_IMAGES = 90      # max free AI images per run
 SIZE_LONG = (1280, 720)
