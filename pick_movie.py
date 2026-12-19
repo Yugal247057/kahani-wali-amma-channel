@@ -1,4 +1,5 @@
 import json
+import os
 import config
 from gemini_client import ask_gemini
 
@@ -52,6 +53,15 @@ def _ask_story(used, name=None):
 def pick_movie():
     """Name kept as pick_movie so main.py works unchanged; it now picks a story."""
     used = _used_movies()
+
+    forced = os.getenv("FORCE_STORY", "").strip()
+    if forced:  # redo one particular story (for example to make its Short)
+        title, plot = _ask_story([], forced)
+        if len(plot) < 500:
+            raise RuntimeError(f"Could not get the story '{forced}'")
+        print(f"Picked story (chosen by you): {title}")
+        return {"title": title, "plot": plot}
+
     attempts = []
     if config.AUTO_PICK_MOVIES:
         attempts += [None] * 3
