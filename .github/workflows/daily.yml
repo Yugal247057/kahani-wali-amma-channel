@@ -1,8 +1,10 @@
-name: Detective Cinema
+name: Kahani Wali Amma
 
 on:
-  schedule:
-    - cron: "45 8 * * *"   # every day 08:45 UTC = 2:15 PM India time
+  # Schedule is OFF for the first tests. After a good test run, remove the # signs
+  # on the next two lines to start the daily run.
+  # schedule:
+  #   - cron: "45 8 * * *"   # every day 08:45 UTC = 2:15 PM India time
   workflow_dispatch:
     inputs:
       action:
@@ -17,15 +19,15 @@ on:
         description: "Voice"
         type: choice
         options:
-          - male
           - female
-        default: male
+          - male
+        default: female
 
 permissions:
   contents: write
 
 concurrency:
-  group: detective-cinema
+  group: kahani-wali-amma
   cancel-in-progress: false
 
 jobs:
@@ -48,14 +50,14 @@ jobs:
       - name: Install Python packages
         run: pip install -r requirements.txt
 
-      - name: Run Detective Cinema
+      - name: Run Kahani Wali Amma
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          VOICE_CHOICE: ${{ github.event.inputs.voice || 'male' }}
+          VOICE_CHOICE: ${{ github.event.inputs.voice || 'female' }}
           EVENT_NAME: ${{ github.event_name }}
           ACTION: ${{ github.event.inputs.action }}
         run: |
@@ -69,15 +71,15 @@ jobs:
             python main.py script
           fi
 
-      - name: Save progress (pending script and used movies)
+      - name: Save progress (pending script and used stories)
         if: always()
         run: |
           mkdir -p pending
           touch used_movies.txt
-          git config user.name "detective-cinema-bot"
+          git config user.name "kahani-wali-amma-bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A pending used_movies.txt
-          git commit -m "Update pending script and used movies" || echo "Nothing to commit"
+          git commit -m "Update pending script and used stories" || echo "Nothing to commit"
           git push || echo "Push skipped"
 
       - name: Keep test files
