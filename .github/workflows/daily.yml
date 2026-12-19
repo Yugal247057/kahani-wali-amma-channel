@@ -3,8 +3,8 @@ name: Kahani Wali Amma
 on:
   # Schedule is OFF for the first tests. After a good test run, remove the # signs
   # on the next two lines to start the daily run.
-  # schedule:
-  #   - cron: "45 8 * * *"   # every day 08:45 UTC = 2:15 PM India time
+  schedule:
+    - cron: "45 8 * * *"   # every day 08:45 UTC = 2:15 PM India time
   workflow_dispatch:
     inputs:
       action:
