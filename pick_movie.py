@@ -1,11 +1,11 @@
 import json
-import re
-import requests
 import config
 from gemini_client import ask_gemini
 
-API = "https://en.wikipedia.org/w/api.php"
-HEADERS = {"User-Agent": "DetectiveCinemaBot/1.0 (YouTube movie explainer channel)"}
+STORY_SOURCES = (
+    "Panchatantra, Hitopadesha, Jataka tales, Akbar-Birbal, Tenali Rama "
+    "and other traditional Indian folk tales"
+)
 
 
 def _used_movies():
@@ -27,90 +27,53 @@ def _list_movies():
     return [l.strip() for l in lines if l.strip()]
 
 
-def _suggest_with_gemini(used):
+def _ask_story(used, name=None):
+    if name:
+        wanted = f'Tell the traditional children\'s story called "{name}". '
+    else:
+        wanted = (
+            "Pick ONE traditional moral story for children aged 3 to 8 from "
+            f"{STORY_SOURCES}. It must be a well-known old tale with a clear, "
+            "gentle moral and a happy ending. "
+        )
     prompt = (
-        "Suggest ONE well-known thriller, suspense or crime movie that has a "
-        "strong twist or mystery and a proper English Wikipedia page with a plot "
-        "section. Hindi, Hollywood or Korean films are all fine. "
-        'Return ONLY JSON like {"title": "exact English Wikipedia page title"}. '
-        f"Do NOT suggest any of these already used movies: {used[-150:]}"
+        wanted
+        + "Return ONLY JSON like "
+        '{"title": "short English story title", '
+        '"plot": "complete plain English summary of the story, 300 to 500 words, '
+        'with the beginning, the problem, how it is solved, the ending and the moral"}. '
+        "If the original has anything scary or violent, soften it for small children. "
+        f"Do NOT pick any of these already used stories: {used[-150:]}"
     )
     data = json.loads(ask_gemini(prompt, json_mode=True))
-    return data["title"].strip()
-
-
-def _get_extract(title):
-    params = {
-        "action": "query",
-        "prop": "extracts",
-        "explaintext": 1,
-        "titles": title,
-        "redirects": 1,
-        "format": "json",
-    }
-    r = requests.get(API, params=params, headers=HEADERS, timeout=60)
-    r.raise_for_status()
-    page = next(iter(r.json()["query"]["pages"].values()))
-    if "missing" in page:
-        return None, ""
-    return page["title"], page.get("extract", "")
-
-
-def _search_title(query):
-    params = {
-        "action": "query",
-        "list": "search",
-        "srsearch": query + " film",
-        "srlimit": 1,
-        "format": "json",
-    }
-    r = requests.get(API, params=params, headers=HEADERS, timeout=60)
-    r.raise_for_status()
-    hits = r.json()["query"]["search"]
-    return hits[0]["title"] if hits else None
-
-
-def _extract_plot(text):
-    m = re.search(
-        r"==\s*(Plot|Plot summary|Synopsis|Premise)\s*==\s*(.*?)(?=\n==[^=]|\Z)",
-        text,
-        re.S | re.I,
-    )
-    plot = m.group(2).strip() if m else text[:6000]
-    plot = re.sub(r"\n=+[^=\n]+=+\n", "\n", plot)  # remove sub-headings
-    return plot[:8000]
+    return data["title"].strip(), data["plot"].strip()
 
 
 def pick_movie():
+    """Name kept as pick_movie so main.py works unchanged; it now picks a story."""
     used = _used_movies()
-    candidates = []
-
+    attempts = []
     if config.AUTO_PICK_MOVIES:
+        attempts += [None] * 3
+    attempts += _list_movies()
+
+    for name in attempts:
+        if name is not None and name in used:
+            continue
         try:
-            candidates.append(_suggest_with_gemini(used))
+            title, plot = _ask_story(used, name)
         except Exception as e:
-            print(f"Gemini movie suggestion failed, using movies.txt: {e}")
-
-    candidates += _list_movies()
-
-    for name in candidates:
-        title, text = _get_extract(name)
-        if not title:
-            alt = _search_title(name)
-            if alt:
-                title, text = _get_extract(alt)
-        if not title or title in used or name in used:
+            print(f"Story request failed ({name or 'auto'}): {e}")
             continue
-        plot = _extract_plot(text)
-        if len(plot) < 500:
+        if title in used or len(plot) < 500:
             continue
-        print(f"Picked movie: {title}")
+        print(f"Picked story: {title}")
         return {"title": title, "plot": plot}
 
-    raise RuntimeError("No usable movie found. Add more titles to movies.txt")
+    raise RuntimeError("No usable story found. Add more story names to movies.txt")
 
 
 if __name__ == "__main__":
-    movie = pick_movie()
-    print(movie["title"])
-    print(movie["plot"][:500])
+    story = pick_movie()
+    print(story["title"])
+    print(story["plot"][:500])

@@ -13,13 +13,13 @@ for folder in (OUTPUT_DIR, ASSETS_DIR, MUSIC_DIR):
     folder.mkdir(parents=True, exist_ok=True)
 
 # ---------- Channel ----------
-CHANNEL_NAME = "Detective Cinema"
+CHANNEL_NAME = "Kahani Wali Amma"
 
 # ---------- What to make ----------
 MAKE_LONG = True        # daily long video
-MAKE_SHORT = True      # short ON/OFF switch (test long video first)
+MAKE_SHORT = False     # short ON/OFF switch (test the long story first, then set True)
 
-LONG_TARGET_WORDS = 800   # about 5-6 minutes of Hindi speech
+LONG_TARGET_WORDS = 700   # about 5 minutes of slow bedtime-story speech
 SHORT_TARGET_WORDS = 110  # about 45 seconds
 
 # ---------- Voice ----------
@@ -27,12 +27,12 @@ VOICES = {
     "male": "hi-IN-MadhurNeural",
     "female": "hi-IN-SwaraNeural",
 }
-VOICE_CHOICE = os.getenv("VOICE_CHOICE", "male")   # "male" or "female"
-VOICE_RATE = "+5%"      # slightly fast and energetic
+VOICE_CHOICE = os.getenv("VOICE_CHOICE", "female")   # "male" or "female"
+VOICE_RATE = "-5%"      # slow and gentle
 
 # ---------- Visuals ----------
 SCENE_SECONDS = 2.0     # scene change every 3-4 seconds
-STOCK_CLIP_RATIO = 0.5  # about half stock clips, half AI images
+STOCK_CLIP_RATIO = 0.2  # mostly storybook AI images, a few stock clips
 SIZE_LONG = (1280, 720)
 SIZE_SHORT = (720, 1280)
 FPS = 24

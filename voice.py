@@ -13,9 +13,9 @@ import config
 # ---------------- Gemini voice settings (yahan se badal sakte ho) ----------------
 USE_GEMINI = True
 GEMINI_MODEL = "gemini-3.8-flash-tts"
-GEMINI_VOICE = "Rami"          # voice_test sunke final naam yahan daalna
-GEMINI_STYLE = "Deep, intense crime documentary narrator in Hindi. Suspenseful and powerful."
-GEMINI_TEST_VOICES = ["Rami", "Riko"]
+GEMINI_VOICE = "Sulafat"       # voice_test sunke final naam yahan daalna
+GEMINI_STYLE = "Warm, gentle Indian grandmother telling a bedtime story to small children in Hindi. Slow, loving and soft, with a little wonder in the voice."
+GEMINI_TEST_VOICES = ["Sulafat", "Gacrux", "Vindemiatrix"]
 LONG_CHUNKS = 5                # lamba video: itne requests (free limit bachane ke liye)
 SHORT_CHUNKS = 1               # short: ek hi request
 WAIT_BETWEEN_REQUESTS = 25     # seconds (free limit: 3 requests per minute)
@@ -240,7 +240,7 @@ def make_voice(script, kind="long", voice_choice=None):
     audio_dir.mkdir(parents=True, exist_ok=True)
 
     texts = paths = None
-    if USE_GEMINI and choice == "male" and os.environ.get("GEMINI_API_KEY"):
+    if USE_GEMINI and os.environ.get("GEMINI_API_KEY"):
         try:
             texts, paths = _make_voice_gemini(script, audio_dir, kind)
         except Exception as e:
@@ -269,8 +269,8 @@ def make_voice(script, kind="long", voice_choice=None):
 
 def voice_test():
     sample = (
-        "क्या आपने कभी सोचा है कि एक छोटा सा झूठ, पूरी कहानी बदल सकता है? "
-        "आज की फिल्म में हर किरदार कुछ न कुछ छुपा रहा है।"
+        "नमस्ते मेरे प्यारे बच्चों! मैं हूँ कहानी वाली अम्मा। "
+        "आज मैं तुम्हें एक बहुत प्यारी सी कहानी सुनाने जा रही हूँ।"
     )
     for n, name in enumerate(GEMINI_TEST_VOICES):
         if n > 0:

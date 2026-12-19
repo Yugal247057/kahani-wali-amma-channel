@@ -8,23 +8,23 @@ SCHEMA = """{
   "description": "video description",
   "tags": ["tag1", "tag2"],
   "thumbnail_prompt": "thumbnail image prompt",
-  "thumbnail_hook": "WHO IS THE REAL GHOST?",
-  "thumbnail_hook_hi": "असली भूत कौन था?",
-  "music_mood": "suspense",
+  "thumbnail_hook": "THE CLEVER RABBIT",
+  "thumbnail_hook_hi": "चालाक खरगोश",
+  "music_mood": "emotional",
   "characters": [
-    {"name": "Dr Crowe", "look": "man in his 40s, short beard, grey wool coat, tired posture"}
+    {"name": "Chintu Rabbit", "look": "small white rabbit with long ears, red scarf, big kind eyes"}
   ],
   "segments": [
     {
       "beats": [
         {
           "text": "One Hindi sentence of narration.",
-          "stock_queries": ["hospital corridor", "empty hospital bed"],
+          "stock_queries": ["green forest", "river flowing"],
           "image_prompts": [
-            "long dark hospital corridor at night, one flickering light, wet floor",
-            "empty hospital bed with crumpled white sheet, cold blue light"
+            "small white rabbit with red scarf standing at the edge of a sunny green forest, butterflies around",
+            "wide view of a calm blue river with tall green trees on both banks, golden morning light"
           ],
-          "characters_in_scene": []
+          "characters_in_scene": ["Chintu Rabbit"]
         }
       ]
     }
@@ -36,28 +36,30 @@ def _build_prompt(movie, kind):
     if kind == "short":
         words = config.SHORT_TARGET_WORDS
         form = (
-            "a YouTube Short that is under 50 seconds. The very first sentence must be "
-            "a shocking hook. Cover the core mystery and the twist quickly in 2 to 3 "
-            "segments, each with 3 to 4 beats, and end by saying the full story is on "
-            "the channel."
+            "a very short YouTube Shorts story for small children, under 50 seconds. "
+            "Start with a warm one-line greeting, tell the tiny story and its moral in "
+            "2 to 3 segments, each with 3 to 4 beats, and end by saying that more "
+            "stories are on the channel."
         )
     else:
         words = config.LONG_TARGET_WORDS
         form = (
-            "a full movie explainer video of about 5 to 6 minutes. The first two "
-            "sentences must be a strong hook that makes people curious without "
-            "revealing the ending. Then explain the whole story in order, including "
-            "the twist and the ending. Use 12 to 16 segments, each with 4 to 6 beats. "
-            "The last line should ask viewers to comment their theory and "
-            "subscribe to Detective Cinema."
+            "a full bedtime story video of about 5 minutes for children aged 3 to 8. "
+            "Start with a warm greeting from Kahani Wali Amma and one curious line that "
+            "makes children want to listen. Then tell the whole story in order: the "
+            "beginning, the problem, the clever or kind turn, and the happy ending. "
+            "After the ending, say the moral (seekh) in one simple sentence. The last "
+            "line wishes goodnight and asks children to subscribe to Kahani Wali Amma "
+            "for a new story every day. Use 10 to 14 segments, each with 4 to 6 beats."
         )
 
     return (
-        "You are the scriptwriter of a Hindi YouTube channel called 'Detective Cinema' "
-        "that explains thriller, suspense and crime movies.\n\n"
-        f"Movie: {movie['title']}\n\n"
-        "Real plot from Wikipedia (use ONLY this for facts; do not invent any scene, "
-        "character or twist):\n"
+        "You are 'Kahani Wali Amma', a loving Indian grandmother who tells moral "
+        "stories to small children on a Hindi YouTube channel.\n\n"
+        f"Story: {movie['title']}\n\n"
+        "Story outline (keep the same story, the same characters and the same moral; "
+        "you may add small friendly details and simple dialogue, but do not change "
+        "the ending):\n"
         f"{movie['plot']}\n\n"
         f"Write {form}\n\n"
         f"Narration length: about {words} words in total.\n\n"
@@ -66,46 +68,53 @@ def _build_prompt(movie, kind):
         "beat must show exactly what that sentence says, so the picture always "
         "matches the voice.\n\n"
         "Narration rules:\n"
-        "- Write beat text in Hindi using Devanagari script (simple, spoken, energetic "
-        "storyteller tone; common English words like police, murder, plan are fine, "
-        "written in Devanagari).\n"
-        "- Tell the story in your own words. Do not copy Wikipedia sentences.\n"
-        "- Mention the movie name in the first beat.\n"
+        "- Write beat text in Hindi using Devanagari script. Use very simple, warm, "
+        "spoken words that a 5 year old understands. Speak like a grandmother: "
+        "'मेरे प्यारे बच्चों', 'सुनो ना', gentle and slow, with a little wonder.\n"
+        "- Tell the story in your own words, as if you are sitting next to the child.\n"
+        "- Mention the story name in the first two beats.\n"
+        "- Nothing scary, violent or sad at the end. If the original has anything "
+        "frightening, soften it for small children.\n"
         "- Plain text only: no emojis, no markdown, no stage directions, no brackets. "
         "Use normal punctuation so a text-to-speech voice sounds natural.\n"
-        "- Keep every fact true to the plot above.\n\n"
+        "- Do not ask viewers to comment (comments are switched off on kids videos).\n\n"
         "Visual rules (for every beat):\n"
+        "- All image_prompts must be in ONE style: bright, warm, hand-painted "
+        "children's storybook illustration, soft pastel colours, friendly cartoon "
+        "characters with big kind eyes, gentle sunlight, happy and safe mood. Never "
+        "dark, scary or violent. Never copy any existing cartoon or film look and "
+        "never name Disney, Pixar or any studio. No text or letters inside the picture.\n"
+        "- image_prompts: exactly 2 English prompts (12 to 25 words each) for this "
+        "style. Each prompt must describe the exact place, characters and action of "
+        "this sentence. Always describe a listed character with the same 'look' words.\n"
         "- stock_queries: exactly 2 short English search terms (2 to 3 words) for "
-        "stock footage that literally matches this sentence. Use concrete, common "
-        "stock subjects (hospital corridor, boy sitting alone, old house night, "
-        "car driving rain, phone ringing, police tape). Never abstract words.\n"
-        "- image_prompts: exactly 2 English prompts (12 to 25 words each) for "
-        "cinematic AI images in a dark, moody noir style. Each prompt must describe "
-        "the exact place, object and action of this sentence. When a listed "
-        "character is in the scene, describe that character in a medium shot "
-        "(the face may be visible); all other people only from behind, in "
-        "silhouette, or as hands. Never an extreme close-up of a face.\n"
-        "- characters: list the main characters (maximum 4). 'name' is only an "
-        "internal label. 'look' is a fixed visual description: age, build, hair, "
-        "clothes, and simple face details (beard, glasses, scar). No actor names.\n"
-        "- characters_in_scene: names (from the characters list) of the people "
-        "visible in that beat, or an empty list. Use it only when a person is "
-        "really part of the sentence.\n"
-        "- Never use real actor names, character names or the movie name in "
-        "stock_queries or image_prompts.\n\n"
+        "simple nature or village stock footage that matches this sentence (green "
+        "forest, river flowing, village morning, sunset sky). Never abstract words.\n"
+        "- characters: list the main characters (maximum 4), animals or people. "
+        "'name' is only an internal label. 'look' is a fixed visual description: "
+        "species or age, colour, clothes, and simple face details. No real people, "
+        "no film or cartoon character names.\n"
+        "- characters_in_scene: names (from the characters list) of the characters "
+        "visible in that beat, or an empty list. Use it whenever a character is part "
+        "of the sentence, so the same character looks the same in every picture.\n"
+        "- Never use the story name in stock_queries or image_prompts.\n\n"
         "Other fields:\n"
-        "- title: English or Hinglish, under 70 characters, curiosity-driven but "
-        "honest, includes the movie name.\n"
-        "- description: English, 3 to 4 lines plus 5 hashtags.\n"
-        "- tags: 10 to 15 tags.\n"
-        "- thumbnail_prompt: one English prompt for a dark cinematic thumbnail "
-        "image: one strong subject (object, silhouette or place) on the right side, "
-        "empty dark space on the left, vibrant cinematic colours, glowing rim light.\n"
-        "- thumbnail_hook: 3 to 5 English words in capitals, a curiosity line that "
-        "is true to the story (example: WHO IS THE REAL GHOST?).\n"
-        "- thumbnail_hook_hi: 2 to 5 Hindi words in Devanagari, a curiosity line "
-        "for the thumbnail that is true to the story (example: असली भूत कौन था?).\n"
-        "- music_mood: exactly one of suspense, horror, action, emotional, mystery.\n\n"
+        "- title: Hindi in Devanagari, under 65 characters, includes the story name "
+        "and ends with ' | हिंदी कहानी'. Honest, no clickbait.\n"
+        "- description: 3 to 4 short lines in Hindi plus one English line, then "
+        "5 hashtags such as #HindiKahani #KahaniWaliAmma #BedtimeStories "
+        "#MoralStories #KidsStories.\n"
+        "- tags: 10 to 15 tags, a mix of Hindi and English (hindi kahani, moral "
+        "stories for kids, bedtime stories hindi, dadi maa ki kahani).\n"
+        "- thumbnail_prompt: one English prompt for a bright, colourful storybook "
+        "thumbnail: the main cartoon character on the right side, empty soft "
+        "colourful space on the left, happy mood, no text.\n"
+        "- thumbnail_hook: 2 to 4 English words in capitals, the story name or a "
+        "friendly curiosity line (example: THE CLEVER RABBIT).\n"
+        "- thumbnail_hook_hi: 2 to 4 Hindi words in Devanagari, the story name or a "
+        "friendly curiosity line (example: चालाक खरगोश).\n"
+        "- music_mood: exactly one of emotional or mystery. Use emotional for "
+        "almost every story.\n\n"
         "Return ONLY valid JSON in exactly this shape:\n" + SCHEMA
     )
 
