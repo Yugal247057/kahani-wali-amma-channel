@@ -15,6 +15,9 @@ PENDING_DIR = config.BASE_DIR / "pending"
 
 
 def _kinds():
+    only = os.getenv("ONLY_KIND", "both").strip().lower()
+    if only in ("long", "short"):
+        return [only]
     kinds = []
     if config.MAKE_LONG:
         kinds.append("long")
