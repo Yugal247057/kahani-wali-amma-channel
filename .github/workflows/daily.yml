@@ -1,8 +1,6 @@
 name: Kahani Wali Amma
 
 on:
-  # Schedule is OFF for the first tests. After a good test run, remove the # signs
-  # on the next two lines to start the daily run.
   schedule:
     - cron: "45 8 * * *"   # every day 08:45 UTC = 2:15 PM India time
   workflow_dispatch:
@@ -22,6 +20,18 @@ on:
           - female
           - male
         default: female
+      only:
+        description: "Which video (both = long + short)"
+        type: choice
+        options:
+          - both
+          - long
+          - short
+        default: both
+      story:
+        description: "Optional: exact story title to redo (empty = new story)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -58,6 +68,8 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           VOICE_CHOICE: ${{ github.event.inputs.voice || 'female' }}
+          ONLY_KIND: ${{ github.event.inputs.only || 'both' }}
+          FORCE_STORY: ${{ github.event.inputs.story }}
           EVENT_NAME: ${{ github.event_name }}
           ACTION: ${{ github.event.inputs.action }}
         run: |
