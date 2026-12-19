@@ -17,7 +17,7 @@ CHANNEL_NAME = "Kahani Wali Amma"
 
 # ---------- What to make ----------
 MAKE_LONG = True        # daily long video
-MAKE_SHORT = False     # short ON/OFF switch (test the long story first, then set True)
+MAKE_SHORT = True     # short ON/OFF switch (test the long story first, then set True)
 
 LONG_TARGET_WORDS = 700   # about 5 minutes of slow bedtime-story speech
 SHORT_TARGET_WORDS = 110  # about 45 seconds
