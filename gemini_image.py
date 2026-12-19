@@ -101,9 +101,9 @@ def portrait(name, look, folder):
         return _portraits[name]
     path = folder / f"portrait_{abs(hash(name)) % 100000}.jpg"
     prompt = (
-        f"Photorealistic cinematic portrait of a fictional person: {look}. "
-        "Face clearly visible, neutral serious expression, plain dark background, "
-        "soft dramatic lighting, shoulders up, no text, no watermark."
+        f"Children's storybook illustration of a friendly cartoon character: {look}. "
+        "Face clearly visible, happy gentle expression, plain soft pastel background, "
+        "bright warm lighting, no text, no watermark."
     )
     result = generate(prompt, path, (1024, 1024))
     _portraits[name] = result

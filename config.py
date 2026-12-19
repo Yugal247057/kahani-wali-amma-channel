@@ -31,8 +31,9 @@ VOICE_CHOICE = os.getenv("VOICE_CHOICE", "female")   # "male" or "female"
 VOICE_RATE = "-5%"      # slow and gentle
 
 # ---------- Visuals ----------
-SCENE_SECONDS = 2.0     # scene change every 3-4 seconds
+SCENE_SECONDS = 4.0     # calm pace: a new picture about every 4 seconds
 STOCK_CLIP_RATIO = 0.2  # mostly storybook AI images, a few stock clips
+MAX_AI_IMAGES = 90      # max free AI images per run
 SIZE_LONG = (1280, 720)
 SIZE_SHORT = (720, 1280)
 FPS = 24
@@ -47,9 +48,9 @@ AUTO_PICK_MOVIES = True    # True = Gemini picks the movie itself
 # ---------- Scheduled publishing ----------
 SCHEDULE_PUBLISH = True    # True = upload private, YouTube publishes at the times below
 # (hour, minute) in India time, 24-hour clock
-PUBLISH_LONG_WEEKDAY = (18, 0)    # Mon-Fri 6:00 PM
-PUBLISH_LONG_WEEKEND = (11, 0)    # Sat-Sun 11:00 AM
-PUBLISH_SHORT = (18, 30)          # every day 6:30 PM
+PUBLISH_LONG_WEEKDAY = (19, 0)    # Mon-Fri 7:00 PM (bedtime)
+PUBLISH_LONG_WEEKEND = (19, 0)    # Sat-Sun 7:00 PM (bedtime)
+PUBLISH_SHORT = (19, 30)          # every day 7:30 PM
 
 # ---------- Gemini ----------
 GEMINI_MODEL = "gemini-3.8-flash"   # if a model-name error comes, change it here

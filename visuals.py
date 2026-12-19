@@ -13,10 +13,11 @@ import coverr
 import gemini_image
 
 STYLE = (
-    ", cinematic still, dark moody noir lighting, shallow depth of field, "
-    "35mm film look, highly detailed, no text, no watermark"
+    ", bright warm hand-painted children's storybook illustration, soft pastel "
+    "colours, friendly cartoon style, gentle sunlight, highly detailed, "
+    "no text, no watermark"
 )
-FACE_HIDE = ", face hidden in shadow or turned away from the camera, no face close-up"
+FACE_HIDE = ""
 
 _used_video_ids = set()
 _used_photo_ids = set()
@@ -105,8 +106,8 @@ def get_stock_photo(query, size, out_path):
                 continue
             _download(url, out_path)
             img = Image.open(out_path).convert("RGB")
-            img = ImageEnhance.Brightness(img).enhance(0.72)
-            img = ImageEnhance.Contrast(img).enhance(1.2)
+            img = ImageEnhance.Brightness(img).enhance(1.05)
+            img = ImageEnhance.Contrast(img).enhance(1.05)
             img.save(out_path, quality=92)
             _used_photo_ids.add(hit["id"])
             return out_path
@@ -200,28 +201,28 @@ def make_placeholder(size, out_path):
     img = Image.new("RGB", size)
     draw = ImageDraw.Draw(img)
     for y in range(size[1]):
-        shade = int(8 + 30 * y / size[1])
-        draw.line([(0, y), (size[0], y)], fill=(shade, shade, shade + 10))
+        warm = int(40 * y / size[1])
+        draw.line([(0, y), (size[0], y)], fill=(255, 236 - warm, 190 - warm))
     img.save(out_path)
     return out_path
 
 
 # ---------------------------------------------------------------- thumbnail
 def _score_image(path):
-    """Prefer images with strong contrast and a dark-but-not-black mood."""
+    """Prefer bright, colourful images with good contrast."""
     img = Image.open(path).convert("L").resize((160, 90))
     stat = ImageStat.Stat(img)
-    return stat.stddev[0] - abs(stat.mean[0] - 85) * 0.6
+    return stat.stddev[0] - abs(stat.mean[0] - 130) * 0.6
 
 
 def make_thumbnail_background(script, out_path=None):
     out_path = out_path or (config.ASSETS_DIR / "thumbnail_bg.jpg")
-    base = script.get("thumbnail_prompt", "dark cinematic detective mystery scene")
+    base = script.get("thumbnail_prompt", "cute cartoon storybook scene with a friendly animal")
     prompt = (
         base
-        + ", cinematic movie poster style, vibrant teal and orange colour grading, "
-        "glowing neon rim light, volumetric fog, one strong subject on the right "
-        "third, empty dark space on the left, ultra detailed, high contrast"
+        + ", bright colourful children's storybook cover illustration, warm golden "
+        "light, one friendly main character on the right third, empty soft "
+        "colourful space on the left, vibrant, ultra detailed, no text"
     )
     best, best_score = None, -1e9
     for i in range(3):
@@ -233,7 +234,7 @@ def make_thumbnail_background(script, out_path=None):
                 best, best_score = cand, score
     if best is None:
         cand = config.ASSETS_DIR / "thumbnail_photo.jpg"
-        for q in ("dark mystery night", "dark city night", "foggy forest night"):
+        for q in ("green forest", "sunny village", "colorful sky"):
             if get_stock_photo(q, (1280, 720), cand):
                 best = cand
                 break
@@ -251,8 +252,8 @@ def _beats_of(seg):
     return [
         {
             "text": seg["narration"],
-            "stock_queries": seg.get("stock_queries") or ["dark corridor"],
-            "image_prompts": seg.get("image_prompts") or ["dark noir city alley"],
+            "stock_queries": seg.get("stock_queries") or ["green forest"],
+            "image_prompts": seg.get("image_prompts") or ["friendly cartoon animals in a sunny green forest"],
             "characters_in_scene": [],
         }
     ]
@@ -271,9 +272,9 @@ def _face_scene(prompt, names, looks, size, img_path):
         return None
     text = (
         "Keep the exact same fictional character(s) as in the reference image(s): "
-        "same face, hair, age and clothes. Create this cinematic film still: "
-        f"{prompt}. Medium shot, dark moody noir lighting, photorealistic, "
-        "no text, no watermark."
+        "same face, colours, age and clothes. Create this children's storybook "
+        f"illustration: {prompt}. Medium shot, bright warm colours, soft pastel, "
+        "friendly cartoon style, no text, no watermark."
     )
     return gemini_image.generate(text, img_path, size, refs)
 
@@ -283,7 +284,7 @@ def build_visuals(script, voice_data, kind="long"):
     folder = config.ASSETS_DIR / f"visuals_{kind}"
     folder.mkdir(parents=True, exist_ok=True)
     vertical = size[1] > size[0]
-    ratio = getattr(config, "CLIP_RATIO", 0.8)
+    ratio = getattr(config, "STOCK_CLIP_RATIO", 0.2)
 
     looks = {
         c["name"]: c["look"]

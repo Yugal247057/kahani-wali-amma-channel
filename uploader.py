@@ -76,9 +76,8 @@ def _make_title(script, kind):
 def _make_description(script, kind):
     text = re.sub(r"[<>]", "", script["description"]).strip()
     footer = (
-        "\n\nThis is an original narration explaining the story of the movie. "
-        "All rights of the movie belong to their respective owners. "
-        "Narration voice and visuals are AI-generated."
+        "\n\nThis is a retelling of a traditional Indian folk tale. "
+        "Narration voice and illustrations are AI-generated."
     )
     if kind == "short":
         footer += "\n#Shorts"
@@ -126,11 +125,12 @@ def upload_video(video_path, script, kind="long", thumbnail_path=None):
             "description": _make_description(script, kind),
             "tags": _clean_tags(script.get("tags", [])),
             "categoryId": "24",  # Entertainment
+            "defaultLanguage": "hi",
             "defaultAudioLanguage": "hi",
         },
         "status": {
             "privacyStatus": "private",
-            "selfDeclaredMadeForKids": False,
+            "selfDeclaredMadeForKids": True,
             "embeddable": True,
             "containsSyntheticMedia": bool(getattr(config, "AI_DISCLOSURE", True)),
         },
