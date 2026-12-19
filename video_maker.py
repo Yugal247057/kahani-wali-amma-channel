@@ -195,7 +195,7 @@ def _scene_clip_raw(scene, size, frames):
         try:
             return _fit_video(scene["path"], size, duration)
         except Exception as e:
-            print(f"Video scene failed, using dark frame: {e}")
+            print(f"Video scene failed, using plain frame: {e}")
             from visuals import make_placeholder
             fallback = make_placeholder(size, config.ASSETS_DIR / "fallback.jpg")
             return _image_clip(str(fallback), size, duration)
@@ -231,7 +231,8 @@ def _grade_fn(size):
 
 
 def _scene_clip(scene, size, frames):
-    return _scene_clip_raw(scene, size, frames).fl_image(_grade_fn(size))
+    # storybook pictures keep their own bright colours: no dark cinematic grading
+    return _scene_clip_raw(scene, size, frames)
 
 
 def _close_open_clips():
@@ -270,7 +271,7 @@ def _music_for(mood):
     """Mood-matched Coverr track first; own tracks only if their file name fits the mood."""
     try:
         import coverr
-        path = coverr.fetch_music(mood or "suspense", config.ASSETS_DIR)
+        path = coverr.fetch_music(mood or "emotional", config.ASSETS_DIR)
         if path:
             return str(path)
     except Exception as e:
@@ -450,44 +451,21 @@ def _glow_text(img, xy, text, font, fill, glow, stroke=8, blur=14):
 
 
 def make_thumbnail(script, out_path=None):
-    """Colourful cinematic thumbnail with a big Hindi hook."""
-    from PIL import ImageEnhance, ImageFilter
+    """Bright, colourful storybook thumbnail with a big Hindi hook."""
+    from PIL import ImageEnhance
     from visuals import make_thumbnail_background
 
     out_path = out_path or (config.OUTPUT_DIR / "thumbnail.jpg")
     bg_path = make_thumbnail_background(script)
     img = Image.open(bg_path).convert("RGB").resize((1280, 720), Image.LANCZOS)
+    img = ImageEnhance.Color(img).enhance(1.2)
+    img = ImageEnhance.Contrast(img).enhance(1.06)
 
-    # --- colour grade: teal shadows, orange highlights, strong contrast and colour
-    arr = np.array(img).astype(np.float32)
-    lum = arr.mean(axis=2, keepdims=True) / 255.0
-    arr += (1 - lum) * np.array([-14, 10, 30], dtype=np.float32)
-    arr += lum * np.array([34, 10, -22], dtype=np.float32)
-    img = Image.fromarray(np.clip(arr, 0, 255).astype("uint8"))
-    img = ImageEnhance.Color(img).enhance(1.45)
-    img = ImageEnhance.Contrast(img).enhance(1.28)
-    img = ImageEnhance.Brightness(img).enhance(1.08)
-
-    # --- bloom: bright parts glow
-    glow = img.filter(ImageFilter.GaussianBlur(22))
-    img = Image.blend(img, Image.fromarray(
-        np.clip(np.array(img).astype(np.float32) + np.array(glow).astype(np.float32) * 0.35, 0, 255).astype("uint8")
-    ), 0.6)
-
-    # --- coloured light: red/orange from the bottom right, cool blue from the top
+    # soft shade on the left so the big letters stay easy to read
     xs = np.linspace(0, 1, 1280, dtype=np.float32)[None, :]
-    ys = np.linspace(0, 1, 720, dtype=np.float32)[:, None]
-    warm = np.clip(1 - np.sqrt((xs - 0.95) ** 2 * 1.3 + (ys - 1.0) ** 2), 0, 1) ** 1.6
-    cool = np.clip(1 - np.sqrt((xs - 0.55) ** 2 + (ys - 0.0) ** 2 * 1.5), 0, 1) ** 1.8
+    left = np.clip(1 - xs / 0.6, 0, 1) ** 1.5
     arr = np.array(img).astype(np.float32)
-    arr += warm[..., None] * np.array([170, 60, 10], dtype=np.float32)
-    arr += cool[..., None] * np.array([10, 50, 110], dtype=np.float32)
-
-    # --- soft dark gradient on the left (for text) and vignette
-    left = np.clip(1 - xs / 0.62, 0, 1) ** 1.4
-    vig = np.clip(((xs - 0.5) ** 2 * 1.5 + (ys - 0.5) ** 2 * 2.0) * 1.1, 0, 1)
-    alpha = np.clip(left * 0.62 + vig * 0.5, 0, 0.8)
-    arr = arr * (1 - alpha[..., None])
+    arr = arr * (1 - 0.22 * left[..., None])
     img = Image.fromarray(np.clip(arr, 0, 255).astype("uint8")).convert("RGBA")
 
     draw = ImageDraw.Draw(img)
@@ -497,22 +475,22 @@ def make_thumbnail(script, out_path=None):
     except RuntimeError:
         deva = None
 
-    # --- movie name (top left, red box with yellow edge)
-    movie = re.sub(r"\s*\(.*?\)\s*", " ", script.get("movie", "")).strip().upper()
+    # --- story name (top left, orange box with white edge)
+    story = re.sub(r"\s*\(.*?\)\s*", " ", script.get("movie", "")).strip().upper()
     name_font = ImageFont.truetype(latin, 44)
-    while draw.textlength(movie, font=name_font) > 640 and name_font.size > 26:
+    while draw.textlength(story, font=name_font) > 640 and name_font.size > 26:
         name_font = ImageFont.truetype(latin, name_font.size - 4)
-    tw = draw.textlength(movie, font=name_font)
+    tw = draw.textlength(story, font=name_font)
     draw.rectangle([46, 46, 54 + tw + 44, 54 + name_font.size + 26],
-                   fill=(210, 20, 20), outline=(255, 214, 0), width=4)
-    draw.text((72, 62), movie, font=name_font, fill=(255, 255, 255))
+                   fill=(255, 140, 0), outline=(255, 255, 255), width=4)
+    draw.text((72, 62), story, font=name_font, fill=(255, 255, 255))
 
     # --- big hook: Hindi if we have it, English otherwise
     hook_hi = (script.get("thumbnail_hook_hi") or "").strip()
     if hook_hi and deva and re.search(r"[\u0900-\u097F]", hook_hi):
         hook, hook_font_path, sizes = hook_hi, deva, (170, 150, 132, 116, 100, 88)
     else:
-        hook = (script.get("thumbnail_hook") or "STORY EXPLAINED").upper()
+        hook = (script.get("thumbnail_hook") or "NEW STORY").upper()
         hook_font_path, sizes = latin, (130, 112, 96, 84, 72)
     lines, font, size = _fit_lines(draw, hook, hook_font_path, 740, 3, sizes)
     step = int(size * 1.18)
@@ -520,28 +498,32 @@ def make_thumbnail(script, out_path=None):
     for i, line in enumerate(lines):
         last = i == len(lines) - 1
         fill = (255, 226, 20) if last else (255, 255, 255)
-        glow = (255, 60, 0) if last else (255, 30, 30)
+        glow = (255, 120, 0) if last else (255, 90, 160)
         img = _glow_text(img, (60, y), line, font, fill, glow)
         y += step
     draw = ImageDraw.Draw(img)
 
-    # --- bottom red ribbon: "full story + ending"
-    draw.polygon([(0, 632), (760, 632), (810, 720), (0, 720)], fill=(205, 16, 16))
+    # --- bottom purple ribbon: "listen to the full story"
+    draw.polygon([(0, 632), (760, 632), (810, 720), (0, 720)], fill=(120, 60, 200))
     draw.polygon([(0, 624), (770, 624), (778, 634), (0, 634)], fill=(255, 214, 0))
     if deva:
         rib = ImageFont.truetype(deva, 50)
-        draw.text((56, 646), "पूरी कहानी + एंडिंग", font=rib, fill=(255, 255, 255),
-                  stroke_width=2, stroke_fill=(90, 0, 0))
+        draw.text((56, 646), "सुनो पूरी कहानी", font=rib, fill=(255, 255, 255),
+                  stroke_width=2, stroke_fill=(60, 20, 110))
     else:
         rib = ImageFont.truetype(latin, 40)
-        draw.text((56, 656), "FULL STORY + ENDING", font=rib, fill=(255, 255, 255))
+        draw.text((56, 656), "LISTEN TO THE FULL STORY", font=rib, fill=(255, 255, 255))
 
     # --- channel tag (top right) and a bright frame
-    tag = ImageFont.truetype(latin, 28)
-    label = "DETECTIVE CINEMA"
+    if deva:
+        tag = ImageFont.truetype(deva, 34)
+        label = "कहानी वाली अम्मा"
+    else:
+        tag = ImageFont.truetype(latin, 28)
+        label = "KAHANI WALI AMMA"
     lw = draw.textlength(label, font=tag)
-    draw.rectangle([1280 - lw - 74, 46, 1234, 92], fill=(0, 0, 0, 170))
-    draw.text((1280 - lw - 54, 54), label, font=tag, fill=(255, 214, 0))
+    draw.rectangle([1280 - lw - 74, 46, 1234, 96], fill=(120, 60, 200))
+    draw.text((1280 - lw - 54, 52), label, font=tag, fill=(255, 255, 255))
     draw.rectangle([4, 4, 1275, 715], outline=(255, 214, 0), width=6)
 
     img.convert("RGB").save(out_path, quality=93)
