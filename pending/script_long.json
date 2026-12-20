@@ -1,0 +1,513 @@
+{
+  "title": "शेर और नन्हा चूहा | हिंदी कहानी",
+  "description": "मेरे प्यारे बच्चों के लिए कहानी वाली अम्मा लेकर आई हैं एक बहुत ही प्यारी और सुंदर कहानी। जानिए कैसे एक छोटे से चूहे ने जंगल के राजा शेर की मदद की। यह कहानी हमें सिखाती है कि कोई भी दोस्त छोटा नहीं होता। सोने के समय सुनने के लिए यह बहुत अच्छी कहानी है।\nBedtime moral story of a lion and a mouse told by Kahani Wali Amma.\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "sher aur chuha",
+    "lion and mouse story",
+    "kahani wali amma",
+    "kids stories in hindi",
+    "hindi moral stories",
+    "stories for 5 year olds",
+    "bacho ki kahani",
+    "hindi fairy tales"
+  ],
+  "thumbnail_prompt": "bright hand-painted storybook thumbnail of a large golden lion and a tiny brown mouse smiling together in a sunny green forest, soft pastel colours, big kind eyes, no text",
+  "thumbnail_hook": "THE LION AND THE MOUSE",
+  "thumbnail_hook_hi": "शेर और चूहा",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Sheru Lion",
+      "look": "large golden lion with a fluffy mane, big friendly eyes, gentle smile"
+    },
+    {
+      "name": "Chhutki Mouse",
+      "look": "tiny brown mouse with big round ears, cute pink nose, cheerful face"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "मेरे प्यारे बच्चों आज कहानी वाली अम्मा तुम्हें एक बहुत सुंदर कहानी सुनाएगी.",
+          "stock_queries": [
+            "green forest",
+            "sunny trees"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of an elderly Indian grandmother smiling lovingly in a cozy room",
+            "wide view of a sunny and green forest with tall leafy trees and gentle morning light"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "सुनो ना क्या तुमने कभी सोचा है कि एक बहुत छोटा सा जीव किसी बहुत बड़े राजा की जान बचा सकता है.",
+          "stock_queries": [
+            "forest sunlight",
+            "leaves rustling"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a golden sun shining through green tree leaves",
+            "soft pastel forest path with pretty yellow flowers and a gentle breeze blowing"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "इस प्यारी सी कहानी का नाम है शेर और नन्हा चूहा.",
+          "stock_queries": [
+            "cute animals",
+            "forest morning"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a big friendly golden lion sitting near a tree",
+            "bright hand-painted storybook illustration of a tiny brown mouse peeking from behind a green bush"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "मेरे प्यारे बच्चों आज कहानी वाली अम्मा तुम्हें एक बहुत सुंदर कहानी सुनाएगी. सुनो ना क्या तुमने कभी सोचा है कि एक बहुत छोटा सा जीव किसी बहुत बड़े राजा की जान बचा सकता है. इस प्यारी सी कहानी का नाम है शेर और नन्हा चूहा."
+    },
+    {
+      "beats": [
+        {
+          "text": "बहुत समय पहले की बात है एक बड़े से हरे भरे जंगल में एक ताकतवर शेर गहरी नींद में सो रहा था.",
+          "stock_queries": [
+            "sleeping lion",
+            "forest shade"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion with a fluffy mane fast asleep under a big leafy tree",
+            "soft pastel sunlight falling on green grass where a big lion is resting peacefully"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion"
+          ]
+        },
+        {
+          "text": "जंगल के सभी जानवर जानते थे कि वह राजा है इसलिए सब बहुत चुपचाप रहते थे जब वह आराम करता था.",
+          "stock_queries": [
+            "quiet forest",
+            "forest animals"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of cute forest animals walking quietly near green bushes",
+            "soft pastel trees and gentle shadows in a peaceful green jungle"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "बहुत समय पहले की बात है एक बड़े से हरे भरे जंगल में एक ताकतवर शेर गहरी नींद में सो रहा था. जंगल के सभी जानवर जानते थे कि वह राजा है इसलिए सब बहुत चुपचाप रहते थे जब वह आराम करता था."
+    },
+    {
+      "beats": [
+        {
+          "text": "तभी पास में एक नन्ही और खुशमिजाज चुहिया खाने के लिए मीठे बीज ढूंढती हुई वहां आ पहुंची.",
+          "stock_queries": [
+            "cute mouse",
+            "green bushes"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse with big round ears hopping happily on green grass",
+            "soft pastel wild flowers and green leaves where a little mouse is searching for food"
+          ],
+          "characters_in_scene": [
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "एक मीठी बेरी ढूंढने की जल्दी में वह नन्ही चुहिया सीधे सोते हुए शेर की बड़ी सी नाक पर दौड़ पड़ी.",
+          "stock_queries": [
+            "mouse running",
+            "lion nose"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse running across the big furry nose of a sleeping lion",
+            "close up of a large golden lion sleeping while a small mouse scurries on his face"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "तभी पास में एक नन्ही और खुशमिजाज चुहिया खाने के लिए मीठे बीज ढूंढती हुई वहां आ पहुंची. एक मीठी बेरी ढूंढने की जल्दी में वह नन्ही चुहिया सीधे सोते हुए शेर की बड़ी सी नाक पर दौड़ पड़ी."
+    },
+    {
+      "beats": [
+        {
+          "text": "नाक पर गुदगुदी होने से शेर की आंख खुली और उसने अपनी भारी भरकम हथेली नन्ही चुहिया के ऊपर रख दी.",
+          "stock_queries": [
+            "lion waking",
+            "giant paw"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion opening one giant eye and gently placing a heavy paw down",
+            "soft pastel view of a big lion looking down with his huge paw resting softly on the ground"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "बेचारी नन्ही चुहिया बहुत डर गई और कांपते हुए बोली हे जंगल के राजा मुझे मत खाओ.",
+          "stock_queries": [
+            "scared mouse",
+            "cute pleading"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse looking up with big frightened eyes and folded paws",
+            "soft pastel image of a small mouse trembling gently under a giant lion paw"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "नाक पर गुदगुदी होने से शेर की आंख खुली और उसने अपनी भारी भरकम हथेली नन्ही चुहिया के ऊपर रख दी. बेचारी नन्ही चुहिया बहुत डर गई और कांपते हुए बोली हे जंगल के राजा मुझे मत खाओ."
+    },
+    {
+      "beats": [
+        {
+          "text": "उसने कहा मैं बहुत छोटी हूं तुम्हारे किसी काम नहीं आऊंगी अगर तुम मुझे छोड़ दोगे तो मैं यह अहसान हमेशा याद रखूंगी.",
+          "stock_queries": [
+            "mouse talking",
+            "forest ground"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse speaking up bravely with kind eyes",
+            "soft pastel green grass with a little mouse looking up towards a big lion"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "श शेर को यह बात सुनकर बहुत हंसी आई कि क्या एक नन्हा चूहा कभी इतने बड़े शेर की मदद कर सकता है.",
+          "stock_queries": [
+            "smiling lion",
+            "gentle animal"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion smiling kindly with a warm gentle look",
+            "soft pastel view of a big lion chuckling softly at a tiny mouse"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "उसने कहा मैं बहुत छोटी हूं तुम्हारे किसी काम नहीं आऊंगी अगर तुम मुझे छोड़ दोगे तो मैं यह अहसान हमेशा याद रखूंगी. श शेर को यह बात सुनकर बहुत हंसी आई कि क्या एक नन्हा चूहा कभी इतने बड़े शेर की मदद कर सकता है."
+    },
+    {
+      "beats": [
+        {
+          "text": "लेकिन शेर का दिल बहुत बड़ा और दयालु था इसलिए उसने अपना पंजा हटा लिया और चुहिया को जाने दिया.",
+          "stock_queries": [
+            "lion lifting paw",
+            "happy mouse"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion lifting his heavy paw to let the tiny mouse run away",
+            "soft pastel green forest where a big lion is showing kindness to a small mouse"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "खुश होकर नन्ही चुहिया बोली धन्यवाद दयालु राजा और वहां से कूदती हुई झाड़ियों में गायब हो गई.",
+          "stock_queries": [
+            "mouse running away",
+            "happy bushes"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse skipping happily away into green bushes",
+            "soft pastel view of a cheerful little mouse waving goodbye with a big smile"
+          ],
+          "characters_in_scene": [
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "लेकिन शेर का दिल बहुत बड़ा और दयालु था इसलिए उसने अपना पंजा हटा लिया और चुहिया को जाने दिया. खुश होकर नन्ही चुहिया बोली धन्यवाद दयालु राजा और वहां से कूदती हुई झाड़ियों में गायब हो गई."
+    },
+    {
+      "beats": [
+        {
+          "text": "कुछ हफ्तों बाद एक दिन शेर जंगल के घने हिस्से में पानी की तलाश में घूम रहा था.",
+          "stock_queries": [
+            "lion walking",
+            "thick forest"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion walking gracefully through a thick green forest",
+            "soft pastel trees and tall green grass where a big lion is exploring peacefully"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion"
+          ]
+        },
+        {
+          "text": "अचानक वह पत्तों के नीचे छुपे हुए एक शिकारी जाल में फंस गया और मजबूत रस्सियों ने उसे जकड़ लिया.",
+          "stock_queries": [
+            "net trap",
+            "tangled ropes"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion caught in strong brown ropes hidden under dry leaves",
+            "soft pastel view of a big lion trapped in a net tied to a large tree trunk"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion"
+          ]
+        }
+      ],
+      "narration": "कुछ हफ्तों बाद एक दिन शेर जंगल के घने हिस्से में पानी की तलाश में घूम रहा था. अचानक वह पत्तों के नीचे छुपे हुए एक शिकारी जाल में फंस गया और मजबूत रस्सियों ने उसे जकड़ लिया."
+    },
+    {
+      "beats": [
+        {
+          "text": "रस्सियों ने उसे ऊपर पेड़ के तने से बांध दिया और शेर अपनी जगह से हिल भी नहीं पा रहा था.",
+          "stock_queries": [
+            "trapped lion",
+            "tree trunk"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion tied tightly against a big tree trunk by strong nets",
+            "soft pastel forest scene showing a big lion unable to move his paws"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion"
+          ]
+        },
+        {
+          "text": "वह गुस्से और परेशानी से जोर जोर से दहाड़ने लगा जिससे पूरा जंगल गूंज उठा.",
+          "stock_queries": [
+            "lion roaring",
+            "forest echo"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion roaring with mouth wide open in a trap",
+            "soft pastel trees shaking gently as a big lion makes a loud roaring sound"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion"
+          ]
+        }
+      ],
+      "narration": "रस्सियों ने उसे ऊपर पेड़ के तने से बांध दिया और शेर अपनी जगह से हिल भी नहीं पा रहा था. वह गुस्से और परेशानी से जोर जोर से दहाड़ने लगा जिससे पूरा जंगल गूंज उठा."
+    },
+    {
+      "beats": [
+        {
+          "text": "पेड़ों के बीच से गुजरती हुई वह जानी पहचानी दहाड़ नन्ही चुहिया के कानों में पड़ी.",
+          "stock_queries": [
+            "mouse listening",
+            "forest sounds"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse stopping and listening carefully with big ears",
+            "soft pastel green bushes where a little mouse hears a loud sound in the distance"
+          ],
+          "characters_in_scene": [
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "उसने घबराकर कहा अरे नहीं मेरा दयालु दोस्त किसी मुसीबत में फंस गया है.",
+          "stock_queries": [
+            "worried mouse",
+            "running fast"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse looking worried with wide eyes and open paws",
+            "soft pastel image of a little mouse getting ready to run and help her friend"
+          ],
+          "characters_in_scene": [
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "पेड़ों के बीच से गुजरती हुई वह जानी पहचानी दहाड़ नन्ही चुहिया के कानों में पड़ी. उसने घबराकर कहा अरे नहीं मेरा दयालु दोस्त किसी मुसीबत में फंस गया है."
+    },
+    {
+      "beats": [
+        {
+          "text": "वह अपनी छोटी छोटी टांगों से जितनी तेज दौड़ सकती थी भागी और तुरंत शेर के पास पहुंच गई.",
+          "stock_queries": [
+            "mouse running",
+            "forest floor"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse running as fast as she can across the green grass",
+            "soft pastel forest path with a little mouse rushing eagerly towards a big tree"
+          ],
+          "characters_in_scene": [
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "बिना एक भी पल गंवाए नन्ही चुहिया ने पेड़ के तने पर चढ़कर अपने तेज दांतों से रस्सियों को काटना शुरू कर दिया.",
+          "stock_queries": [
+            "mouse chewing",
+            "cutting ropes"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse climbing a tree trunk to reach the trapped lion",
+            "soft pastel close up of a little mouse chewing fast on a thick brown rope with sharp teeth"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "वह अपनी छोटी छोटी टांगों से जितनी तेज दौड़ सकती थी भागी और तुरंत शेर के पास पहुंच गई. बिना एक भी पल गंवाए नन्ही चुहिया ने पेड़ के तने पर चढ़कर अपने तेज दांतों से रस्सियों को काटना शुरू कर दिया."
+    },
+    {
+      "beats": [
+        {
+          "text": "कुतर कुतर कुतर उसके दांत बहुत तेजी से चले और देखते ही देखते एक मजबूत रस्सी कट गई.",
+          "stock_queries": [
+            "gnawing rope",
+            "breaking net"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a tiny brown mouse working hard to bite through strong ropes on a tree",
+            "soft pastel view of a thick rope snapping cleanly under the sharp teeth of a little mouse"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "फिर दूसरी रस्सी कटी और थोड़ी ही देर में पूरा जाल टूट गया और बड़ा शेर नीचे घास पर आ गिरा.",
+          "stock_queries": [
+            "falling safely",
+            "soft grass"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion tumbling safely down to soft green grass as the net falls apart",
+            "soft pastel view of a big lion landing gently on a soft green lawn"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "कुतर कुतर कुतर उसके दांत बहुत तेजी से चले और देखते ही देखते एक मजबूत रस्सी कट गई. फिर दूसरी रस्सी कटी और थोड़ी ही देर में पूरा जाल टूट गया और बड़ा शेर नीचे घास पर आ गिरा."
+    },
+    {
+      "beats": [
+        {
+          "text": "शेर खड़ा हुआ उसने अपना सुनहरा अयाल हिलाया और मुस्कुराते हुए नन्ही चुहिया को देखा.",
+          "stock_queries": [
+            "happy lion",
+            "smiling animals"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion standing up proudly and smiling warmly down at a small mouse",
+            "soft pastel golden sunlight shining on a happy lion and a joyful mouse together"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "शेर समझ गया कि कोई भी दोस्त चाहे कितना भी छोटा क्यों न हो बहुत काम आ सकता है.",
+          "stock_queries": [
+            "friends together",
+            "sunny forest"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a big lion and a tiny mouse sitting happily side by side on green grass",
+            "soft pastel forest background with warm golden light celebrating true friendship"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        }
+      ],
+      "narration": "शेर खड़ा हुआ उसने अपना सुनहरा अयाल हिलाया और मुस्कुराते हुए नन्ही चुहिया को देखा. शेर समझ गया कि कोई भी दोस्त चाहे कितना भी छोटा क्यों न हो बहुत काम आ सकता है."
+    },
+    {
+      "beats": [
+        {
+          "text": "उस दिन से शेर और चूहा पक्के दोस्त बन गए और हर रोज धूप वाले जंगल में साथ खेलने लगे.",
+          "stock_queries": [
+            "playing animals",
+            "happy forest"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a large golden lion and a tiny brown mouse playing joyfully near sunny bushes",
+            "soft pastel flowers and cheerful animals enjoying a wonderful sunny day in the green jungle"
+          ],
+          "characters_in_scene": [
+            "Sheru Lion",
+            "Chhutki Mouse"
+          ]
+        },
+        {
+          "text": "इस कहानी से हमें यह सीख मिलती है कि किसी भी भलाई का काम चाहे वह कितना भी छोटा हो कभी बेकार नहीं जाता.",
+          "stock_queries": [
+            "peaceful forest",
+            "sunset glow"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a calm green forest glowing softly in peaceful evening light",
+            "soft pastel sky with gentle pastel clouds and warm friendly colors"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "उस दिन से शेर और चूहा पक्के दोस्त बन गए और हर रोज धूप वाले जंगल में साथ खेलने लगे. इस कहानी से हमें यह सीख मिलती है कि किसी भी भलाई का काम चाहे वह कितना भी छोटा हो कभी बेकार नहीं जाता."
+    },
+    {
+      "beats": [
+        {
+          "text": "प्यारे बच्चों अब रात हो गई है चैन से सो जाओ और कहानी वाली अम्मा के चैनल को सब्सक्राइब जरूर करना.",
+          "stock_queries": [
+            "bedtime night",
+            "sleeping children"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of a cozy child sleeping peacefully in a comfortable bed under a soft blanket",
+            "soft pastel night sky with a gentle smiling moon and twinkling stars"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "ताकि कल रात तुम्हें एक और नई प्यारी सी कहानी सुनने को मिले शुभ रात्रि मेरे बच्चों.",
+          "stock_queries": [
+            "sweet dreams",
+            "moon and stars"
+          ],
+          "image_prompts": [
+            "bright hand-painted storybook illustration of an elderly Indian grandmother smiling warmly and waving goodnight",
+            "soft pastel magical night scene with glowing fireflies and a happy sleepy mood"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "प्यारे बच्चों अब रात हो गई है चैन से सो जाओ और कहानी वाली अम्मा के चैनल को सब्सक्राइब जरूर करना. ताकि कल रात तुम्हें एक और नई प्यारी सी कहानी सुनने को मिले शुभ रात्रि मेरे बच्चों."
+    }
+  ],
+  "movie": "The Lion and the Mouse",
+  "kind": "long"
+}
