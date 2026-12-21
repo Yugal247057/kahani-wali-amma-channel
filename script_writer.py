@@ -1,5 +1,6 @@
 import json
 import re
+import time
 import config
 from gemini_client import ask_gemini
 
@@ -208,19 +209,64 @@ def _save(script, kind):
     )
 
 
+def _words(segments):
+    return sum(len(str(b.get("text", "")).split()) for s in segments for b in s["beats"])
+
+
+def _extend(script, target):
+    """Script is good but short: ask only for extra middle parts and insert them."""
+    have = _words(script["segments"])
+    story = "\n".join(b["text"] for s in script["segments"] for b in s["beats"])
+    prompt = (
+        "This Hindi children's story script is too short. It has "
+        f"{have} words and needs about {target}.\n\n"
+        f"Story so far:\n{story}\n\n"
+        f"Characters: {json.dumps(script.get('characters', []), ensure_ascii=False)}\n\n"
+        f"Write ONLY NEW segments with about {target - have} more Hindi words in total. "
+        "They will be inserted just BEFORE the last segment, so add friendly dialogue "
+        "and small details to the middle of the story. Do not repeat sentences, do not "
+        "greet again, do not end the story. Each segment has 5 beats, each beat 10 to 14 "
+        "Hindi words in Devanagari, with 2 English image_prompts (same bright storybook "
+        "style, same character looks, no text in picture), 2 English stock_queries and "
+        "characters_in_scene.\n\n"
+        "Return ONLY valid JSON in the shape {\"segments\": [...]}, with segments "
+        "shaped like this example:\n" + SCHEMA
+    )
+    extra = json.loads(_clean(ask_gemini(prompt, json_mode=True)))
+    good = []
+    for seg in extra.get("segments", []):
+        beats = [
+            b for b in seg.get("beats", [])
+            if isinstance(b, dict)
+            and re.search(r"[\u0900-\u097F]", str(b.get("text", "")))
+            and b.get("stock_queries") and b.get("image_prompts")
+        ]
+        if beats:
+            good.append({"beats": beats})
+    script["segments"][-1:-1] = good
+
+
 def write_script(movie, kind="long"):
     target = config.SHORT_TARGET_WORDS if kind == "short" else config.LONG_TARGET_WORDS
     base_prompt = _build_prompt(movie, kind)
     extra = ""
+    script = None
 
-    for attempt in range(3):
-        raw = ask_gemini(base_prompt + extra, json_mode=True)
+    for attempt in range(6):
         try:
-            script = json.loads(_clean(raw))
-        except json.JSONDecodeError as e:
-            problem = f"invalid JSON ({e})"
-        else:
-            problem = _check(script, target)
+            if script is None:
+                draft = json.loads(_clean(ask_gemini(base_prompt + extra, json_mode=True)))
+                problem = _check(draft, target)
+                if not problem or problem.startswith("too short"):
+                    script = draft
+            else:
+                _extend(script, target)
+                problem = _check(script, target)
+        except Exception as e:  # server busy, bad JSON, etc.
+            problem = f"request failed ({e})"
+            print(f"Script attempt {attempt + 1}: {problem}. Waiting 60 seconds.")
+            time.sleep(60)
+            continue
 
         if not problem:
             script = _normalize(script)
