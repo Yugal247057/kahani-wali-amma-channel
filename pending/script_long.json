@@ -1,0 +1,477 @@
+{
+  "title": "नीला सियार | हिंदी कहानी",
+  "description": "कहानी वाली अम्मा आपके लिए लाई है एक बहुत ही प्यारी और मजेदार कहानी जिसका नाम है नीला सियार। सुनिए कैसे एक छोटे से सियार ने जंगल में खुद को राजा बता दिया और फिर क्या हुआ। बच्चों को यह नैतिक कहानी बहुत पसंद आएगी। Enjoy this lovely bedtime moral story for kids in Hindi.\n\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "neela siyar",
+    "kahani wali amma",
+    "kids stories",
+    "panchatantra stories",
+    "hindi fairy tales",
+    "moral stories",
+    "stories for children",
+    "hindi moral stories"
+  ],
+  "thumbnail_prompt": "bright colourful storybook illustration of a friendly blue jackal wearing a crown sitting happily on a rock on the right side, empty soft pastel space on the left, gentle sunlight, safe and happy mood, no text",
+  "thumbnail_hook": "THE BLUE JACKAL",
+  "thumbnail_hook_hi": "नीला सियार",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Chiku Jackal",
+      "look": "small golden brown jackal with big friendly eyes and fluffy tail"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "नीले रंग में रंगा हुआ चीकू अब बहुत ही ज्यादा अजीब और अनोखा दिखाई दे रहा था।",
+          "stock_queries": [
+            "blue jackal in jungle",
+            "curious jungle animals"
+          ],
+          "image_prompts": [
+            "small golden brown jackal covered entirely in bright blue dye standing near bushes",
+            "forest animals like deer and rabbit looking with wide eyes at the blue creature"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "जंगल के राजा शेर ने जब उसे देखा तो वह भी कुछ देर के लिए हैरान रह गया।",
+          "stock_queries": [
+            "majestic lion in jungle",
+            "surprised lion"
+          ],
+          "image_prompts": [
+            "big majestic lion staring with surprise at the strange bright blue jackal in the forest",
+            "close up of a puzzled lion sitting under a green leafy tree during daytime"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "चतुर चीकू ने मौके का पूरा फायदा उठाया और अपनी चालबाजी से सबको डरा कर रखा।",
+          "stock_queries": [
+            "sly jackal smiling",
+            "jungle animals bowing"
+          ],
+          "image_prompts": [
+            "clever blue jackal making a funny proud pose with a sly smile on his face",
+            "other jungle animals sitting respectfully around the blue jackal offering delicious fruits"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "वह रोज आराम से बैठता और दूसरे जानवर उसकी सेवा में तरह-तरह के फल लाते थे।",
+          "stock_queries": [
+            "animals bringing food",
+            "happy jackal resting"
+          ],
+          "image_prompts": [
+            "cute forest animals placing sweet mangoes and bananas in front of the blue jackal",
+            "bright blue jackal relaxing lazily on a soft green patch of grass eating fruits"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "लेकिन झूठ की यह आदत भला कितने दिनों तक छिप सकती थी और सच सामने आने वाला था।",
+          "stock_queries": [
+            "sunset in jungle",
+            "mysterious forest path"
+          ],
+          "image_prompts": [
+            "sunset sky over the green forest with golden orange rays filtering through trees",
+            "shadows lengthening in the peaceful jungle as evening approaches very quickly"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        }
+      ],
+      "narration": "नीले रंग में रंगा हुआ चीकू अब बहुत ही ज्यादा अजीब और अनोखा दिखाई दे रहा था। जंगल के राजा शेर ने जब उसे देखा तो वह भी कुछ देर के लिए हैरान रह गया। चतुर चीकू ने मौके का पूरा फायदा उठाया और अपनी चालबाजी से सबको डरा कर रखा। वह रोज आराम से बैठता और दूसरे जानवर उसकी सेवा में तरह-तरह के फल लाते थे। लेकिन झूठ की यह आदत भला कितने दिनों तक छिप सकती थी और सच सामने आने वाला था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "चीकू रोज सुबह बड़े आराम से एक ऊंचे पत्थर पर जाकर बैठ जाता था।",
+          "stock_queries": [
+            "jackal sitting on rock",
+            "forest animals gathered"
+          ],
+          "image_prompts": [
+            "bright blue jackal sitting proudly on a large grey stone in the middle of a green forest",
+            "cute forest animals standing respectfully in front of the rock looking up with wonder"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "जंगल के सभी सीधे-साधे जानवर उसके लिए मीठे-मीठे और रसीले फल तोड़कर लाते थे।",
+          "stock_queries": [
+            "forest animals bringing fruits",
+            "sweet juicy tropical fruits"
+          ],
+          "image_prompts": [
+            "a cute little deer and a rabbit carrying a large pile of sweet ripe mangoes and bananas",
+            "close up of colorful tropical fruits stacked neatly on green broad leaves under a shady tree"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "वह राजा की तरह रोब जमाता और बाकी जानवरों को छोटे-छोटे काम सौंपता था।",
+          "stock_queries": [
+            "jackal acting like king",
+            "forest animals working together"
+          ],
+          "image_prompts": [
+            "blue jackal pointing his paw authoritatively while other animals nod obediently in a sunny glade",
+            "a busy group of forest animals helping each other gather food and clean the royal resting spot"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "कभी-कभी वह अपनी इस चालाकी पर मन ही मन बहुत जोर से हंसता था।",
+          "stock_queries": [
+            "jackal laughing slyly",
+            "hidden behind bushes"
+          ],
+          "image_prompts": [
+            "cunning blue jackal hiding behind green bushes with a mischievous wide grin on his face",
+            "detailed close up of the blue jackals clever eyes shining with amusement in the afternoon sun"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "लेकिन उसे यह बात बिल्कुल याद नहीं थी कि झूठ के पैर नहीं होते।",
+          "stock_queries": [
+            "path in deep forest",
+            "mysterious forest shadows"
+          ],
+          "image_prompts": [
+            "winding dirt path going deep into a thick green forest with soft sunbeams filtering through leaves",
+            "panoramic view of the vibrant jungle where animals live happily without knowing the fake king"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        }
+      ],
+      "narration": "चीकू रोज सुबह बड़े आराम से एक ऊंचे पत्थर पर जाकर बैठ जाता था। जंगल के सभी सीधे-साधे जानवर उसके लिए मीठे-मीठे और रसीले फल तोड़कर लाते थे। वह राजा की तरह रोब जमाता और बाकी जानवरों को छोटे-छोटे काम सौंपता था। कभी-कभी वह अपनी इस चालाकी पर मन ही मन बहुत जोर से हंसता था। लेकिन उसे यह बात बिल्कुल याद नहीं थी कि झूठ के पैर नहीं होते।"
+    },
+    {
+      "beats": [
+        {
+          "text": "दोपहर के शांत समय में चीकू अपने सिंहासन के पास मजे से सोता था।",
+          "stock_queries": [
+            "jackal sleeping peacefully",
+            "forest afternoon nap"
+          ],
+          "image_prompts": [
+            "blue jackal sleeping comfortably under the shade of a large banyan tree with colorful butterflies",
+            "peaceful forest afternoon with soft warm light touching the grass and resting animals"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "हाथी दादा और भालू भैया भी उसकी हर आज्ञा का पूरी तरह पालन करते थे।",
+          "stock_queries": [
+            "elephant and bear in forest",
+            "gentle giant animals"
+          ],
+          "image_prompts": [
+            "kind elephant swaying his trunk gently and a fluffy bear standing guard near the royal seat",
+            "wide shot of the loyal forest animals standing around the blue jackals resting place like guards"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "चीकू को लगने लगा था कि अब उसकी यह नई पहचान कभी नहीं मिटेगी।",
+          "stock_queries": [
+            "confident jackal",
+            "bright blue animal"
+          ],
+          "image_prompts": [
+            "bright blue jackal walking proudly with his tail up in the air through a colorful flower meadow",
+            "close up of the jackals shiny blue fur glowing brightly under the warm golden sunlight"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "परंतु प्रकृति का नियम है कि असली रूप कभी ना कभी सामने आ ही जाता है।",
+          "stock_queries": [
+            "nature and truth",
+            "sunset in forest"
+          ],
+          "image_prompts": [
+            "magical sunset sky with vibrant orange and pink clouds over the peaceful green jungle tree tops",
+            "silhouettes of tall trees against a glowing evening sky while birds return to their nests"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "शाम ढलते ही जंगल का माहौल बदलने लगा और दूर से आवाजें आने लगीं।",
+          "stock_queries": [
+            "evening forest shadows",
+            "jackals howling far away"
+          ],
+          "image_prompts": [
+            "dusky forest scene with long shadows stretching across the grass as evening approaches quickly",
+            "atmospheric view of the jungle border where other jackals gather as the sun goes down"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        }
+      ],
+      "narration": "दोपहर के शांत समय में चीकू अपने सिंहासन के पास मजे से सोता था। हाथी दादा और भालू भैया भी उसकी हर आज्ञा का पूरी तरह पालन करते थे। चीकू को लगने लगा था कि अब उसकी यह नई पहचान कभी नहीं मिटेगी। परंतु प्रकृति का नियम है कि असली रूप कभी ना कभी सामने आ ही जाता है। शाम ढलते ही जंगल का माहौल बदलने लगा और दूर से आवाजें आने लगीं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "मेरे प्यारे बच्चों, मैं हूँ कहानी वाली अम्मा, और आज मैं आपको एक बहुत ही अनोखी कहानी सुनाने आई हूँ।",
+          "stock_queries": [
+            "green forest",
+            "sunny day"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a cozy little Indian grandmother smiling warmly, sitting in a garden, soft pastel colors",
+            "wide view of a lush green forest with friendly trees and gentle sunlight shining through branches"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "क्या आपने कभी किसी जानवर को आसमान जितना नीला रंग का देखा है, सुनो ना, आज की हमारी कहानी है, नीला सियार।",
+          "stock_queries": [
+            "forest animals",
+            "blue color"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a small golden brown jackal looking up with curious eyes in a sunny forest",
+            "soft pastel painting of a cute little jackal standing near blue flowers with a wondering expression"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "एक सुंदर और हरे भरे जंगल में चीकू नाम का एक बहुत ही चतुर और समझदार सियार रहता था।",
+          "stock_queries": [
+            "green forest",
+            "cute animal"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a small golden brown jackal walking happily through lush green bushes",
+            "soft pastel illustration of a friendly little jackal smiling in a vibrant forest full of flowers"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "एक दिन सुबह सुबह चीकू को बहुत तेज भूख लगी, तो वह खाने की तलाश में पास के एक गांव में चला गया।",
+          "stock_queries": [
+            "village morning",
+            "mud houses"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a small golden brown jackal peeking near a quiet village wall with mud houses",
+            "soft pastel picture of a sunny village morning with small cottages and green trees"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "गांव के एक घर के पीछे कुछ शरारती कुत्ते उसे देखकर जोर जोर से भौंकने लगे और उसके पीछे भागने लगे।",
+          "stock_queries": [
+            "village street",
+            "running dogs"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a small golden brown jackal running fast down a narrow village lane",
+            "soft pastel picture of friendly village dogs barking gently while chasing a tiny jackal"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "डर के मारे भागते भागते चीकू एक बड़े से बर्तन में जा गिरा, जिसमें नीले रंग का पक्का रंग भरा हुआ था।",
+          "stock_queries": [
+            "clay pots",
+            "blue dye"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a small golden brown jackal jumping into a large open tub filled with bright blue liquid",
+            "soft pastel picture of a big blue dye pot in a sunny village courtyard"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "जब वह बाहर निकला तो उसका पूरा शरीर सोने जैसे भूरे रंग से बदलकर एकदम चमकीला नीला हो चुका था।",
+          "stock_queries": [
+            "blue color",
+            "forest path"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a small jackal completely covered in bright blue color looking at his reflection with wide eyes",
+            "soft pastel illustration of a brilliantly blue jackal standing near a village wall"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "वह जल्दी से भागकर वापस जंगल में आया, और उसके इस अनोखे रूप को देखकर जंगल के सारे जानवर हैरान रह गए।",
+          "stock_queries": [
+            "forest animals",
+            "curious deer"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of forest animals like a lion and an elephant looking with wide curious eyes at a bright blue jackal",
+            "soft pastel picture of woodland creatures staring in wonder at a strange blue visitor"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "चतुर चीकू ने अपनी छाती चौड़ी की और अपनी आवाज बदलकर बोला, मुझे भगवान ने खुद जंगल का राजा बनाया है।",
+          "stock_queries": [
+            "forest king",
+            "animals listening"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a bright blue jackal standing proudly on a rock acting like a king",
+            "soft pastel picture of forest animals bowing politely to a strange blue creature"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "सारे जानवरों ने उसकी बात सच मान ली और उसे रोज मीठे फल और ताजा पानी लाकर देने लगे।",
+          "stock_queries": [
+            "sweet fruits",
+            "happy animals"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of friendly forest animals bringing delicious fruits and honey to a blue jackal",
+            "soft pastel picture of a joyful jungle scene with animals serving their new leader"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "कुछ दिनों बाद, जंगल के पास ही सियार के पुराने साथियों ने शाम को एक साथ मिलकर जोर से हुआओं करना शुरू किया।",
+          "stock_queries": [
+            "evening forest",
+            "jackal howling"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a group of jackals sitting together in a forest clearing during sunset",
+            "soft pastel picture of twilight in the woods with gentle orange and purple sky"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "अपने दोस्तों की आवाज सुनकर चीकू सब कुछ भूल गया, उसकी भी पूंछ हिलने लगी और उसने भी जोर से सियार की तरह आवाज निकाली।",
+          "stock_queries": [
+            "happy animal",
+            "forest sunset"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a bright blue jackal throwing his head back and happily howling like his old friends",
+            "soft pastel picture of a cheerful jackal in the forest singing along"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "आवाज सुनते ही समझदार हिरण भाई ने कहा, अरे यह कोई राजा नहीं, यह तो हमारा वही छोटा सा चीकू सियार है।",
+          "stock_queries": [
+            "clever deer",
+            "laughing animals"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of friendly forest animals smiling and laughing gently upon realizing the truth",
+            "soft pastel picture of a wise deer pointing kindly at the blue jackal"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "सबको सच्चाई पता चल गई और उन्होंने हंसते हुए चीकू को प्यार से जंगल से बाहर भगा दिया, और चीकू को अपनी गलती समझ आ गई।",
+          "stock_queries": [
+            "happy ending",
+            "forest friends"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a smiling little jackal walking happily back to his true friends in the green forest",
+            "soft pastel picture of a peaceful jungle with animals playing happily together under gentle sunlight"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "तो बच्चों, इस कहानी से हमें यह सीख मिलती है कि दिखावा कभी ज्यादा दिन नहीं टिकता, हमें हमेशा जैसे हम हैं वैसे ही रहना चाहिए।",
+          "stock_queries": [
+            "grandmother storytelling",
+            "peaceful nature"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a cozy grandmother smiling lovingly while telling stories to small kids",
+            "soft pastel picture of a tranquil forest under a warm golden sunset sky"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "प्याر बच्चों, अब सो जाओ और मीठे सपने देखो, कहानी वाली अम्मा के चैनल को सब्सक्राइब करो ताकि कल फिर एक नई कहानी मिल सके।",
+          "stock_queries": [
+            "sleeping child",
+            "night stars"
+          ],
+          "image_prompts": [
+            "bright warm hand painted children storybook illustration of a cute child sleeping peacefully in a cozy bed under a starry night window",
+            "soft pastel picture of a gentle crescent moon and twinkling stars in a quiet night sky"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "मेरे प्यारे बच्चों, मैं हूँ कहानी वाली अम्मा, और आज मैं आपको एक बहुत ही अनोखी कहानी सुनाने आई हूँ। क्या आपने कभी किसी जानवर को आसमान जितना नीला रंग का देखा है, सुनो ना, आज की हमारी कहानी है, नीला सियार। एक सुंदर और हरे भरे जंगल में चीकू नाम का एक बहुत ही चतुर और समझदार सियार रहता था। एक दिन सुबह सुबह चीकू को बहुत तेज भूख लगी, तो वह खाने की तलाश में पास के एक गांव में चला गया। गांव के एक घर के पीछे कुछ शरारती कुत्ते उसे देखकर जोर जोर से भौंकने लगे और उसके पीछे भागने लगे। डर के मारे भागते भागते चीकू एक बड़े से बर्तन में जा गिरा, जिसमें नीले रंग का पक्का रंग भरा हुआ था। जब वह बाहर निकला तो उसका पूरा शरीर सोने जैसे भूरे रंग से बदलकर एकदम चमकीला नीला हो चुका था। वह जल्दी से भागकर वापस जंगल में आया, और उसके इस अनोखे रूप को देखकर जंगल के सारे जानवर हैरान रह गए। चतुर चीकू ने अपनी छाती चौड़ी की और अपनी आवाज बदलकर बोला, मुझे भगवान ने खुद जंगल का राजा बनाया है। सारे जानवरों ने उसकी बात सच मान ली और उसे रोज मीठे फल और ताजा पानी लाकर देने लगे। कुछ दिनों बाद, जंगल के पास ही सियार के पुराने साथियों ने शाम को एक साथ मिलकर जोर से हुआओं करना शुरू किया। अपने दोस्तों की आवाज सुनकर चीकू सब कुछ भूल गया, उसकी भी पूंछ हिलने लगी और उसने भी जोर से सियार की तरह आवाज निकाली। आवाज सुनते ही समझदार हिरण भाई ने कहा, अरे यह कोई राजा नहीं, यह तो हमारा वही छोटा सा चीकू सियार है। सबको सच्चाई पता चल गई और उन्होंने हंसते हुए चीकू को प्यार से जंगल से बाहर भगा दिया, और चीकू को अपनी गलती समझ आ गई। तो बच्चों, इस कहानी से हमें यह सीख मिलती है कि दिखावा कभी ज्यादा दिन नहीं टिकता, हमें हमेशा जैसे हम हैं वैसे ही रहना चाहिए। प्याر बच्चों, अब सो जाओ और मीठे सपने देखो, कहानी वाली अम्मा के चैनल को सब्सक्राइब करो ताकि कल फिर एक नई कहानी मिल सके।"
+    }
+  ],
+  "movie": "The Blue Jackal",
+  "kind": "long"
+}

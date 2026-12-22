@@ -1,0 +1,169 @@
+{
+  "title": "नीला सियार और उसकी सीख | हिंदी कहानी",
+  "description": "मेरे प्यारे बच्चों सुनो नीले सियार की बहुत प्यारी और मजेदार कहानी। जानिए क्यों हमें हमेशा अपनी असलियत नहीं छुपानी चाहिए। ऐसी और भी सुंदर कहानियाँ हमारे चैनल पर देखिए।\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "neela siyar story",
+    "kids stories hindi",
+    "kahani wali amma",
+    "panchatantra hindi",
+    "bacho ki kahani",
+    "hindi moral stories",
+    "cute animal stories",
+    "bedtime moral stories",
+    "kahaniyan"
+  ],
+  "thumbnail_prompt": "bright colourful children storybook illustration of a friendly blue jackal smiling on the right side, empty soft pastel green space on the left, happy mood, no text",
+  "thumbnail_hook": "THE BLUE JACKAL",
+  "thumbnail_hook_hi": "नीला सियार",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Chiku Jackal",
+      "look": "small clever jackal with golden-brown fur, big kind eyes, friendly smile"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "चिकू नीले रंग के घड़े में गिरकर बिल्कुल अजीब और अनोखा दिखने लगा था।",
+          "stock_queries": [
+            "jackal falling in paint",
+            "funny animal character"
+          ],
+          "image_prompts": [
+            "small golden-brown jackal accidentally falling into a large blue paint vat, bright storybook style",
+            "chiku the jackal standing up covered in bright blue paint looking surprised and confused"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "जंगल के सभी जानवर उसे एक शक्तिशाली और नया अवतार समझकर प्रणाम करने लगे।",
+          "stock_queries": [
+            "animals bowing",
+            "forest gathering"
+          ],
+          "image_prompts": [
+            "deer and monkeys bowing down to a blue jackal in the middle of a forest",
+            "close up of chiku the jackal with blue fur wearing a leaf crown proudly"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "चिकू बहुत खुश था क्योंकि उसे बिना मेहनत के ही इतना सारा सम्मान मिला।",
+          "stock_queries": [
+            "happy jackal",
+            "forest celebration"
+          ],
+          "image_prompts": [
+            "chiku the jackal smiling widely and walking gracefully through the green lush forest path",
+            "chiku sitting on a rock like a king with a happy and proud expression"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "उसने सोचा कि अब उसे शिकार करने की कभी कोई जरूरत नहीं पड़ेगी दोस्तों।",
+          "stock_queries": [
+            "thinking jackal",
+            "forest scene"
+          ],
+          "image_prompts": [
+            "chiku looking thoughtful while sitting under a big tree with a mischievous smile",
+            "a group of animals bringing fruits and flowers to the blue colored chiku"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "लेकिन रात होते ही असली सियार दोस्तों के साथ हुंकार भरने का मन बना।",
+          "stock_queries": [
+            "jackal howling at night",
+            "full moon in forest"
+          ],
+          "image_prompts": [
+            "blue chiku looking at the bright full moon in the dark mystical forest night",
+            "chiku opening his mouth to howl while standing on a small grassy hillock"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        }
+      ],
+      "narration": "चिकू नीले रंग के घड़े में गिरकर बिल्कुल अजीब और अनोखा दिखने लगा था। जंगल के सभी जानवर उसे एक शक्तिशाली और नया अवतार समझकर प्रणाम करने लगे। चिकू बहुत खुश था क्योंकि उसे बिना मेहनत के ही इतना सारा सम्मान मिला। उसने सोचा कि अब उसे शिकार करने की कभी कोई जरूरत नहीं पड़ेगी दोस्तों। लेकिन रात होते ही असली सियार दोस्तों के साथ हुंकार भरने का मन बना।"
+    },
+    {
+      "beats": [
+        {
+          "text": "नमस्ते मेरे प्यारे बच्चों सुनो नीले सियार की एक बहुत सुंदर कहानी।",
+          "stock_queries": [
+            "green forest",
+            "village morning"
+          ],
+          "image_prompts": [
+            "small clever jackal with golden-brown fur walking happily in a sunny green forest",
+            "wide view of a peaceful green forest with tall trees under gentle morning sunlight"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "गलती से नीले रंग में रंगकर चिकू जंगल का राजा बन बैठा।",
+          "stock_queries": [
+            "bright blue",
+            "forest animals"
+          ],
+          "image_prompts": [
+            "small clever jackal with bright blue fur sitting proudly on a small green hill",
+            "friendly forest animals looking up with wonder at a bright blue jackal"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "फिर उसने अपनी असली आवाज में हुआ ला ला किया और सब जान गए।",
+          "stock_queries": [
+            "sunset sky",
+            "happy forest"
+          ],
+          "image_prompts": [
+            "small clever jackal with bright blue fur howling happily under a warm sunset sky",
+            "friendly forest animals smiling and laughing gently together in a green clearing"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        },
+        {
+          "text": "बच्चों दिखावा ज्यादा दिन नहीं टिकता हमेशा खुद जैसे रहो।",
+          "stock_queries": [
+            "sunlit forest",
+            "happy animals"
+          ],
+          "image_prompts": [
+            "small clever jackal with golden-brown fur playing happily with his animal friends",
+            "peaceful green forest filled with gentle golden sunlight and happy flowers"
+          ],
+          "characters_in_scene": [
+            "Chiku Jackal"
+          ]
+        }
+      ],
+      "narration": "नमस्ते मेरे प्यारे बच्चों सुनो नीले सियार की एक बहुत सुंदर कहानी। गलती से नीले रंग में रंगकर चिकू जंगल का राजा बन बैठा। फिर उसने अपनी असली आवाज में हुआ ला ला किया और सब जान गए। बच्चों दिखावा ज्यादा दिन नहीं टिकता हमेशा खुद जैसे रहो।"
+    }
+  ],
+  "movie": "The Blue Jackal",
+  "kind": "short"
+}
