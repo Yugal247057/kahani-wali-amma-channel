@@ -1,4 +1,5 @@
 import hashlib
+import math
 import os
 import random
 import time
@@ -8,6 +9,7 @@ import requests
 from PIL import Image, ImageDraw, ImageStat
 
 import config
+import coverr
 import gemini_image
 
 STYLE = (
@@ -16,12 +18,11 @@ STYLE = (
     "no text, no watermark"
 )
 
-# used when the script's own words find no cartoon clip
 FALLBACK_QUERIES = ["cartoon forest", "cartoon nature", "cartoon animals", "cartoon sky"]
 
 _used_video_ids = set()
 _used_photo_ids = set()
-_video_search_cache = {}
+_search_cache = {}
 
 
 def _download(url, path):
@@ -44,34 +45,30 @@ def _seed_for(name):
     return int(hashlib.md5(name.encode("utf-8")).hexdigest()[:6], 16) % 1_000_000 + 1
 
 
-# ------------------------------------------------------------ stock sources
-def _search_animation(query):
-    """Cartoon/animation clips only. Results are cached to stay inside API limits."""
-    if query not in _video_search_cache:
-        r = requests.get(
-            "https://pixabay.com/api/videos/",
-            params={
-                "key": config.PIXABAY_API_KEY,
-                "q": query[:100],
-                "video_type": "animation",
-                "per_page": 30,
-                "safesearch": "true",
-            },
-            timeout=60,
-        )
-        r.raise_for_status()
-        _video_search_cache[query] = r.json().get("hits", [])
-    return _video_search_cache[query]
-
-
-def get_pixabay_clip(query, need_seconds, out_path):
+# ------------------------------------------------------------ video sources
+def get_pixabay_clip(query, need_seconds, out_path, animation=True):
+    """Pixabay clips. animation=True gives only cartoon clips."""
     if not config.PIXABAY_API_KEY:
         return None
     try:
-        hits = _search_animation(query)[:15]
+        cache_key = ("pixabay", query, animation)
+        if cache_key not in _search_cache:
+            params = {
+                "key": config.PIXABAY_API_KEY,
+                "q": query[:100],
+                "per_page": 30,
+                "safesearch": "true",
+            }
+            if animation:
+                params["video_type"] = "animation"
+            r = requests.get("https://pixabay.com/api/videos/", params=params, timeout=60)
+            r.raise_for_status()
+            _search_cache[cache_key] = r.json().get("hits", [])
+        hits = list(_search_cache[cache_key][:15])
         random.shuffle(hits)
         for hit in hits:
-            if hit["id"] in _used_video_ids:
+            vid = "pixabay" + str(hit["id"])
+            if vid in _used_video_ids:
                 continue
             if hit.get("duration", 0) < need_seconds:
                 continue
@@ -79,10 +76,64 @@ def get_pixabay_clip(query, need_seconds, out_path):
             if not url:
                 continue
             _download(url, out_path)
-            _used_video_ids.add(hit["id"])
+            _used_video_ids.add(vid)
             return out_path
     except Exception as e:
-        print(f"Cartoon clip failed for '{query}': {e}")
+        print(f"Pixabay clip failed for '{query}': {e}")
+    return None
+
+
+def get_pexels_clip(query, need_seconds, out_path, vertical=False):
+    key = os.getenv("PEXELS_API_KEY", "")
+    if not key:
+        return None
+    try:
+        cache_key = ("pexels", query, vertical)
+        if cache_key not in _search_cache:
+            r = requests.get(
+                "https://api.pexels.com/videos/search",
+                headers={"Authorization": key},
+                params={
+                    "query": query[:100],
+                    "per_page": 15,
+                    "orientation": "portrait" if vertical else "landscape",
+                },
+                timeout=60,
+            )
+            r.raise_for_status()
+            _search_cache[cache_key] = r.json().get("videos", [])
+        hits = list(_search_cache[cache_key])
+        random.shuffle(hits)
+        for hit in hits:
+            vid = "pexels" + str(hit["id"])
+            if vid in _used_video_ids or hit.get("duration", 0) < need_seconds:
+                continue
+            files = [f for f in hit.get("video_files", []) if f.get("link")]
+            files.sort(key=lambda f: abs((f.get("width") or 0) - 1280))
+            if not files:
+                continue
+            _download(files[0]["link"], out_path)
+            _used_video_ids.add(vid)
+            return out_path
+    except Exception as e:
+        print(f"Pexels clip failed for '{query}': {e}")
+    return None
+
+
+def get_clip_anywhere(query, need_seconds, out_path, vertical=False):
+    """Cartoon clips first, then Coverr, then Pexels, then plain Pixabay."""
+    sources = [
+        lambda: get_pixabay_clip(query, need_seconds, out_path, animation=True),
+        lambda: coverr.search_video(query, need_seconds, out_path, vertical),
+        lambda: get_pexels_clip(query, need_seconds, out_path, vertical),
+        lambda: get_pixabay_clip(query, need_seconds, out_path, animation=False),
+    ]
+    for source in sources:
+        try:
+            if source():
+                return out_path
+        except Exception as e:
+            print(f"Clip source failed for '{query}': {e}")
     return None
 
 
@@ -240,14 +291,14 @@ def _beats_of(seg):
         {
             "text": seg["narration"],
             "stock_queries": seg.get("stock_queries") or ["cartoon forest"],
-            "image_prompts": seg.get("image_prompts") or ["friendly cartoon animals in a sunny green forest"],
+            "image_prompts": seg.get("image_prompts")
+            or ["friendly cartoon animals in a sunny green forest"],
             "characters_in_scene": [],
         }
     ]
 
 
 def _face_scene(prompt, names, looks, size, img_path):
-    """Scene with a character: Gemini image with the character's reference face."""
     if not gemini_image.available():
         return None
     refs = []
@@ -270,6 +321,7 @@ def build_visuals(script, voice_data, kind="long"):
     size = config.SIZE_SHORT if kind == "short" else config.SIZE_LONG
     folder = config.ASSETS_DIR / f"visuals_{kind}"
     folder.mkdir(parents=True, exist_ok=True)
+    vertical = size[1] > size[0]
 
     looks = {
         c["name"]: c["look"]
@@ -298,7 +350,7 @@ def build_visuals(script, voice_data, kind="long"):
             for k in range(count):
                 path, media_type, source = None, None, ""
 
-                # 1) always try a cartoon video clip first
+                # 1) always try a video clip first, from all sources
                 clip_path = folder / f"scene_{counter:03d}.mp4"
                 queries = [
                     stock_queries[k % len(stock_queries)],
@@ -306,8 +358,8 @@ def build_visuals(script, voice_data, kind="long"):
                     FALLBACK_QUERIES[counter % len(FALLBACK_QUERIES)],
                 ]
                 for q in dict.fromkeys(queries):
-                    if get_pixabay_clip(q, each, clip_path):
-                        path, media_type, source = clip_path, "video", "cartoon clip"
+                    if get_clip_anywhere(q, each, clip_path, vertical):
+                        path, media_type, source = clip_path, "video", "clip"
                         break
 
                 # 2) only if no clip was found: a picture
