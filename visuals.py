@@ -1,15 +1,13 @@
 import hashlib
-import math
 import os
 import random
 import time
 import urllib.parse
 
 import requests
-from PIL import Image, ImageDraw, ImageEnhance, ImageStat
+from PIL import Image, ImageDraw, ImageStat
 
 import config
-import coverr
 import gemini_image
 
 STYLE = (
@@ -17,10 +15,13 @@ STYLE = (
     "colours, friendly cartoon style, gentle sunlight, highly detailed, "
     "no text, no watermark"
 )
-FACE_HIDE = ""
+
+# used when the script's own words find no cartoon clip
+FALLBACK_QUERIES = ["cartoon forest", "cartoon nature", "cartoon animals", "cartoon sky"]
 
 _used_video_ids = set()
 _used_photo_ids = set()
+_video_search_cache = {}
 
 
 def _download(url, path):
@@ -44,23 +45,30 @@ def _seed_for(name):
 
 
 # ------------------------------------------------------------ stock sources
-def get_pixabay_clip(query, need_seconds, out_path):
-    if not config.PIXABAY_API_KEY:
-        return None
-    try:
+def _search_animation(query):
+    """Cartoon/animation clips only. Results are cached to stay inside API limits."""
+    if query not in _video_search_cache:
         r = requests.get(
             "https://pixabay.com/api/videos/",
             params={
                 "key": config.PIXABAY_API_KEY,
-                "q": query,
-                "per_page": 20,
+                "q": query[:100],
+                "video_type": "animation",
+                "per_page": 30,
                 "safesearch": "true",
             },
             timeout=60,
         )
         r.raise_for_status()
-        # top results are the most relevant ones: shuffle only among them
-        hits = r.json().get("hits", [])[:12]
+        _video_search_cache[query] = r.json().get("hits", [])
+    return _video_search_cache[query]
+
+
+def get_pixabay_clip(query, need_seconds, out_path):
+    if not config.PIXABAY_API_KEY:
+        return None
+    try:
+        hits = _search_animation(query)[:15]
         random.shuffle(hits)
         for hit in hits:
             if hit["id"] in _used_video_ids:
@@ -74,12 +82,12 @@ def get_pixabay_clip(query, need_seconds, out_path):
             _used_video_ids.add(hit["id"])
             return out_path
     except Exception as e:
-        print(f"Stock clip failed for '{query}': {e}")
+        print(f"Cartoon clip failed for '{query}': {e}")
     return None
 
 
 def get_stock_photo(query, size, out_path):
-    """Backup when the AI image server fails: a real photo, darkened to match."""
+    """Backup when the AI image server fails: a drawing from Pixabay."""
     if not config.PIXABAY_API_KEY:
         return None
     try:
@@ -87,8 +95,8 @@ def get_stock_photo(query, size, out_path):
             "https://pixabay.com/api/",
             params={
                 "key": config.PIXABAY_API_KEY,
-                "q": query,
-                "image_type": "photo",
+                "q": query[:100],
+                "image_type": "illustration",
                 "orientation": "vertical" if size[1] > size[0] else "horizontal",
                 "per_page": 20,
                 "safesearch": "true",
@@ -105,35 +113,15 @@ def get_stock_photo(query, size, out_path):
             if not url:
                 continue
             _download(url, out_path)
-            img = Image.open(out_path).convert("RGB")
-            img = ImageEnhance.Brightness(img).enhance(1.05)
-            img = ImageEnhance.Contrast(img).enhance(1.05)
-            img.save(out_path, quality=92)
+            Image.open(out_path).convert("RGB").save(out_path, quality=92)
             _used_photo_ids.add(hit["id"])
             return out_path
     except Exception as e:
-        print(f"Stock photo failed for '{query}': {e}")
-    return None
-
-
-def get_stock_clip(query, need_seconds, out_path, prefer_coverr=False, vertical=False):
-    """Coverr and Pixabay take turns (Coverr has a small hourly limit)."""
-    order = [
-        lambda: coverr.search_video(query, need_seconds, out_path, vertical),
-        lambda: get_pixabay_clip(query, need_seconds, out_path),
-    ]
-    if not prefer_coverr:
-        order.reverse()
-    for source in order:
-        if source():
-            return out_path
+        print(f"Stock drawing failed for '{query}': {e}")
     return None
 
 
 # ---------------------------------------------------------------- AI images
-# The free Pollinations server allows only about 1 image per 15 seconds per IP and
-# answers 402 beyond that. So: keep the gap, obey Retry-After, and if the server
-# keeps refusing, switch to stock photos for the rest of the run (no hour-long waits).
 AI_MIN_GAP = 15
 _ai_state = {"last_call": 0.0, "fails": 0, "disabled": False, "made": 0}
 
@@ -141,7 +129,7 @@ _ai_state = {"last_call": 0.0, "fails": 0, "disabled": False, "made": 0}
 def _ai_request(prompt, size, seed):
     full = urllib.parse.quote(prompt + STYLE)
     key = os.getenv("POLLINATIONS_API_KEY", "")
-    if key:  # optional: own key from enter.pollinations.ai (no waiting gap)
+    if key:
         url = (
             f"https://gen.pollinations.ai/image/{full}"
             f"?model=flux&width={size[0]}&height={size[1]}&seed={seed}&nologo=true"
@@ -184,7 +172,7 @@ def get_ai_image(prompt, size, out_path, seed=None, tries=2):
                 except ValueError:
                     delay = 20
                 if delay > 45:
-                    break  # long wait asked: do not block the whole run
+                    break
                 time.sleep(delay + 1)
         except Exception as e:
             print(f"AI image attempt {attempt + 1} failed: {e}")
@@ -193,7 +181,7 @@ def get_ai_image(prompt, size, out_path, seed=None, tries=2):
     _ai_state["fails"] += 1
     if _ai_state["fails"] >= 4:
         _ai_state["disabled"] = True
-        print("AI image server keeps refusing: using stock photos for the rest of this run")
+        print("AI image server keeps refusing: using stock drawings for the rest of this run")
     return None
 
 
@@ -227,7 +215,7 @@ def make_thumbnail_background(script, out_path=None):
     best, best_score = None, -1e9
     for i in range(3):
         cand = config.ASSETS_DIR / f"thumbnail_cand_{i}.jpg"
-        if get_ai_image(prompt + FACE_HIDE, (1280, 720), cand, tries=3):
+        if get_ai_image(prompt, (1280, 720), cand, tries=3):
             score = _score_image(cand)
             print(f"Thumbnail candidate {i + 1} score: {score:.1f}")
             if score > best_score:
@@ -246,13 +234,12 @@ def make_thumbnail_background(script, out_path=None):
 
 # ------------------------------------------------------------- main builder
 def _beats_of(seg):
-    """New scripts have beats; old scripts get one beat for the whole segment."""
     if seg.get("beats"):
         return seg["beats"]
     return [
         {
             "text": seg["narration"],
-            "stock_queries": seg.get("stock_queries") or ["green forest"],
+            "stock_queries": seg.get("stock_queries") or ["cartoon forest"],
             "image_prompts": seg.get("image_prompts") or ["friendly cartoon animals in a sunny green forest"],
             "characters_in_scene": [],
         }
@@ -283,8 +270,6 @@ def build_visuals(script, voice_data, kind="long"):
     size = config.SIZE_SHORT if kind == "short" else config.SIZE_LONG
     folder = config.ASSETS_DIR / f"visuals_{kind}"
     folder.mkdir(parents=True, exist_ok=True)
-    vertical = size[1] > size[0]
-    ratio = getattr(config, "STOCK_CLIP_RATIO", 0.2)
 
     looks = {
         c["name"]: c["look"]
@@ -294,8 +279,7 @@ def build_visuals(script, voice_data, kind="long"):
 
     scenes = []
     counter = 0
-    stock_n = 0
-    last_good = None  # (media_type, path) of the last real visual
+    last_good = None
 
     for seg, vd in zip(script["segments"], voice_data):
         beats = _beats_of(seg)
@@ -307,36 +291,26 @@ def build_visuals(script, voice_data, kind="long"):
             beat_dur = vd["duration"] * w / total_w
             count = max(1, round(beat_dur / config.SCENE_SECONDS))
             each = beat_dur / count
-            stock_queries = beat["stock_queries"]
-            image_prompts = beat["image_prompts"]
+            stock_queries = beat.get("stock_queries") or ["cartoon forest"]
+            image_prompts = beat.get("image_prompts") or [beat["text"]]
             names = [n for n in beat.get("characters_in_scene", []) if n in looks]
 
             for k in range(count):
-                use_stock = (
-                    math.floor((counter + 1) * ratio) > math.floor(counter * ratio)
-                )
-                if names:
-                    use_stock = False  # stock footage cannot show our character
+                path, media_type, source = None, None, ""
 
-                path = None
-                media_type = None
-                source = ""
+                # 1) always try a cartoon video clip first
+                clip_path = folder / f"scene_{counter:03d}.mp4"
+                queries = [
+                    stock_queries[k % len(stock_queries)],
+                    stock_queries[(k + 1) % len(stock_queries)],
+                    FALLBACK_QUERIES[counter % len(FALLBACK_QUERIES)],
+                ]
+                for q in dict.fromkeys(queries):
+                    if get_pixabay_clip(q, each, clip_path):
+                        path, media_type, source = clip_path, "video", "cartoon clip"
+                        break
 
-                if use_stock:
-                    clip_path = folder / f"scene_{counter:03d}.mp4"
-                    queries = [
-                        stock_queries[k % len(stock_queries)],
-                        stock_queries[(k + 1) % len(stock_queries)],
-                    ]
-                    for q in dict.fromkeys(queries):
-                        if get_stock_clip(
-                            q, each, clip_path,
-                            prefer_coverr=(stock_n % 2 == 0), vertical=vertical,
-                        ):
-                            path, media_type, source = clip_path, "video", "stock clip"
-                            break
-                    stock_n += 1
-
+                # 2) only if no clip was found: a picture
                 if path is None:
                     img_path = folder / f"scene_{counter:03d}.jpg"
                     prompt = image_prompts[k % len(image_prompts)]
@@ -346,19 +320,17 @@ def build_visuals(script, voice_data, kind="long"):
                         if _face_scene(prompt, names, looks, size, img_path):
                             path, media_type, source = img_path, "image", "gemini face"
                         else:
-                            prompt += ", " + "; ".join(looks[n] for n in names) + FACE_HIDE
+                            prompt += ", " + "; ".join(looks[n] for n in names)
                             seed = _seed_for(names[0])
 
                     if path is None and get_ai_image(prompt, size, img_path, seed=seed):
                         path, media_type, source = img_path, "image", "ai image"
                     if path is None:
-                        # AI servers busy: use a real photo about the same thing
                         q = stock_queries[k % len(stock_queries)]
                         if get_stock_photo(q, size, img_path):
-                            path, media_type, source = img_path, "image", "photo"
+                            path, media_type, source = img_path, "image", "drawing"
 
                 if path is None and last_good:
-                    # never show a blank screen: reuse the last good visual
                     media_type, path = last_good
                     source = "reused"
                 if path is None:
@@ -369,12 +341,7 @@ def build_visuals(script, voice_data, kind="long"):
                     last_good = (media_type, path)
 
                 scenes.append(
-                    {
-                        "type": media_type,
-                        "path": str(path),
-                        "start": t,
-                        "duration": each,
-                    }
+                    {"type": media_type, "path": str(path), "start": t, "duration": each}
                 )
                 t += each
                 counter += 1
