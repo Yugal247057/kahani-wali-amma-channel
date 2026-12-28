@@ -1,0 +1,163 @@
+{
+  "title": "बुद्धिमान कौआ और चालाक लोमड़ी | हिंदी कहानी",
+  "description": "मेरे प्यारे बच्चों आज सुनो बुद्धिमान कौआ और चालाक लोमड़ी की मीठी कहानी। झूठी तारीफ से बचना चाहिए और हमेशा अपनी समझदारी रखनी चाहिए। दादी अम्मा की कहानियाँ बच्चों के लिए बहुत प्यारी होती हैं। Enjoy this beautiful moral story in Hindi.\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "kahani wali amma",
+    "panchatantra stories",
+    "crow and fox story",
+    "kids stories hindi",
+    "hindi moral stories",
+    "choti kahani",
+    "children stories hindi",
+    "stories with moral"
+  ],
+  "thumbnail_prompt": "bright colourful storybook illustration of a friendly black crow with a sweet piece of cheese on the right side, empty soft pastel space on the left, happy sunny mood, no text",
+  "thumbnail_hook": "THE CLEVER FOX",
+  "thumbnail_hook_hi": "चालाक लोमड़ी",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Kallu Crow",
+      "look": "small black crow with shiny feathers, big kind eyes, cheerful expression"
+    },
+    {
+      "name": "Lali Fox",
+      "look": "friendly orange fox with fluffy tail, big kind eyes, gentle smile"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "एक दिन कल्लू कौवे को कहीं से पनीर का एक स्वादिष्ट टुकड़ा मिल गया।",
+          "stock_queries": [
+            "crow holding cheese",
+            "forest tree branch"
+          ],
+          "image_prompts": [
+            "small black crow with shiny feathers sitting on a green tree branch holding a delicious piece of cheese",
+            "close up of a cheerful small black crow looking around happily in a sunny green forest"
+          ],
+          "characters_in_scene": [
+            "Kallu Crow"
+          ]
+        },
+        {
+          "text": "वह अपनी चोंच में पनीर दबाकर पेड़ की एक ऊंची डाल पर बैठ गया।",
+          "stock_queries": [
+            "crow on tree",
+            "green forest canopy"
+          ],
+          "image_prompts": [
+            "small black crow perched high up on a thick tree branch holding cheese in its beak",
+            "green tree canopy with sunlight filtering through leaves and branches in a quiet forest"
+          ],
+          "characters_in_scene": [
+            "Kallu Crow"
+          ]
+        },
+        {
+          "text": "तभी वहां से गुजरती हुई चालाक लालची लोमड़ी की नजर उस पर पड़ी।",
+          "stock_queries": [
+            "fox looking up",
+            "forest ground view"
+          ],
+          "image_prompts": [
+            "friendly orange fox with fluffy tail walking on green grass and looking up at the tree",
+            "orange fox with gentle smile standing near the trunk of a large green tree"
+          ],
+          "characters_in_scene": [
+            "Lali Fox",
+            "Kallu Crow"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने सोचा कि किसी तरह यह पनीर का टुकड़ा मुझे मिल जाए।",
+          "stock_queries": [
+            "fox thinking",
+            "cunning fox"
+          ],
+          "image_prompts": [
+            "friendly orange fox looking up at the crow with a clever expression and big kind eyes",
+            "orange fox with fluffy tail sitting under the tree thinking about the cheese"
+          ],
+          "characters_in_scene": [
+            "Lali Fox",
+            "Kallu Crow"
+          ]
+        },
+        {
+          "text": "उसने कौवे की झूठी तारीफ करने की एक बहुत ही चालाक योजना बनाई।",
+          "stock_queries": [
+            "fox smiling",
+            "forest scene"
+          ],
+          "image_prompts": [
+            "orange fox opening its mouth to speak to the crow sitting on the branch above",
+            "bright sunny forest with green bushes and colorful flowers around the large tree"
+          ],
+          "characters_in_scene": [
+            "Lali Fox",
+            "Kallu Crow"
+          ]
+        }
+      ],
+      "narration": "एक दिन कल्लू कौवे को कहीं से पनीर का एक स्वादिष्ट टुकड़ा मिल गया। वह अपनी चोंच में पनीर दबाकर पेड़ की एक ऊंची डाल पर बैठ गया। तभी वहां से गुजरती हुई चालाक लालची लोमड़ी की नजर उस पर पड़ी। लोमड़ी ने सोचा कि किसी तरह यह पनीर का टुकड़ा मुझे मिल जाए। उसने कौवे की झूठी तारीफ करने की एक बहुत ही चालाक योजना बनाई।"
+    },
+    {
+      "beats": [
+        {
+          "text": "मेरे प्यारे बच्चों आज सुनो बुद्धिमान कौआ और चालाक लोमड़ी की एक सुंदर कहानी।",
+          "stock_queries": [
+            "green forest",
+            "sunny trees"
+          ],
+          "image_prompts": [
+            "small black crow with shiny feathers holding a sweet piece of cheese sitting on a green mango tree branch",
+            "friendly orange fox with fluffy tail walking under a big green tree in a sunny forest"
+          ],
+          "characters_in_scene": [
+            "Kallu Crow",
+            "Lali Fox"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने मीठी बातें करके कौए से पनीर का टुकड़ा ले लिया।",
+          "stock_queries": [
+            "forest ground",
+            "cute animals"
+          ],
+          "image_prompts": [
+            "friendly orange fox looking up at the tree with a happy smile and big kind eyes",
+            "small black crow opening beak to sing while the piece of cheese falls down to the ground"
+          ],
+          "characters_in_scene": [
+            "Kallu Crow",
+            "Lali Fox"
+          ]
+        },
+        {
+          "text": "बच्चों सीख यह मिलती है कि झूठी तारीफ के चक्कर में कभी नहीं पड़ना चाहिए।",
+          "stock_queries": [
+            "sunlight through trees",
+            "peaceful nature"
+          ],
+          "image_prompts": [
+            "small black crow sitting happily on a tree branch looking wise with soft golden sunlight",
+            "friendly orange fox walking away happily with a sweet smile in a bright green forest"
+          ],
+          "characters_in_scene": [
+            "Kallu Crow"
+          ]
+        }
+      ],
+      "narration": "मेरे प्यारे बच्चों आज सुनो बुद्धिमान कौआ और चालाक लोमड़ी की एक सुंदर कहानी। लोमड़ी ने मीठी बातें करके कौए से पनीर का टुकड़ा ले लिया। बच्चों सीख यह मिलती है कि झूठी तारीफ के चक्कर में कभी नहीं पड़ना चाहिए।"
+    }
+  ],
+  "movie": "The Wise Crow and the Clever Fox",
+  "kind": "short"
+}
