@@ -167,6 +167,42 @@ def get_clip_anywhere(query, need_seconds, out_path, vertical=False):
     return None
 
 
+def get_animal_clip(animal, out_path):
+    """Cartoon clip whose Pixabay tags name the animal, else nothing."""
+    if not config.PIXABAY_API_KEY:
+        return None
+    try:
+        key = ("animal", animal)
+        if key not in _search_cache:
+            r = requests.get(
+                "https://pixabay.com/api/videos/",
+                params={
+                    "key": config.PIXABAY_API_KEY.strip(),
+                    "q": animal,
+                    "video_type": "animation",
+                    "per_page": 50,
+                    "safesearch": "true",
+                },
+                timeout=60,
+            )
+            r.raise_for_status()
+            _search_cache[key] = r.json().get("hits", [])
+        for hit in _search_cache[key]:
+            vid = "pixabay" + str(hit["id"])
+            tags = [t.strip().lower() for t in hit.get("tags", "").split(",")]
+            url = _pick_url(hit["videos"])
+            if vid in _used_video_ids or not url:
+                continue
+            if animal not in tags or not {"cartoon", "3d", "animation"} & set(tags):
+                continue
+            _download(url, out_path)
+            _used_video_ids.add(vid)
+            return out_path
+    except Exception as e:
+        print(f"Animal clip failed for '{animal}': {e}")
+    return None
+
+
 def get_stock_photo(query, size, out_path):
     """Backup when the AI image server fails: a drawing from Pixabay."""
     if not config.PIXABAY_API_KEY:
@@ -380,22 +416,14 @@ def build_visuals(script, voice_data, kind="long"):
             for k in range(count):
                 path, media_type, source = None, None, ""
 
-                # 1) always try a video clip first, from all sources
+                # 1) a clip ONLY if it really shows this scene's animal
                 clip_path = folder / f"scene_{counter:03d}.mp4"
-                queries = [
-                    stock_queries[k % len(stock_queries)],
-                    stock_queries[(k + 1) % len(stock_queries)],
-                    FALLBACK_QUERIES[counter % len(FALLBACK_QUERIES)],
-                ]
                 animal = _animal_in(image_prompts[k % len(image_prompts)])
-                if animal:
-                    queries.insert(0, f"3d cartoon {animal}")
-                for q in dict.fromkeys(queries):
-                    if get_clip_anywhere(q, each, clip_path, vertical):
-                        path, media_type, source = clip_path, "video", "clip"
-                        break
+                if animal and counter % 3 == 1:
+                    if get_animal_clip(animal, clip_path):
+                        path, media_type, source = clip_path, "video", "clip " + animal
 
-                # 2) only if no clip was found: a picture
+                # 2) otherwise: a picture drawn for this scene
                 if path is None:
                     img_path = folder / f"scene_{counter:03d}.jpg"
                     prompt = _clear_prompt(image_prompts[k % len(image_prompts)])
