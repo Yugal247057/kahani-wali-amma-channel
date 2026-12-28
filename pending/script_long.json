@@ -1,0 +1,534 @@
+{
+  "title": "ईमानदार लकड़हारा: Kahani Wali Amma | हिंदी कहानी",
+  "description": "प्यारे बच्चों, आज सुनो एक सच्चे और ईमानदार लकड़हारे की मीठी कहानी। क्या आप जानते हैं कि सच बोलने का इनाम क्या होता है? दादी माँ की इस प्यारी कहानी के साथ सो जाइये। Honest Woodcutter story for kids in Hindi. #HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "honesty story in hindi",
+    "kahani wali amma",
+    "kids moral stories",
+    "hindi moral stories",
+    "bachon ki kahani",
+    "fairytale hindi",
+    "honest woodcutter",
+    "bedtime stories",
+    "moral stories"
+  ],
+  "thumbnail_prompt": "A kind-looking elderly woodcutter with a simple brown tunic and friendly face standing near a river, bright soft colours, storybook illustration, clear sky, no text.",
+  "thumbnail_hook": "THE HONEST WOODCUTTER",
+  "thumbnail_hook_hi": "ईमानदार लकड़हारा",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Woodcutter",
+      "look": "middle-aged man, simple brown clothes, grey hair, warm smile, big kind eyes"
+    },
+    {
+      "name": "Water Spirit",
+      "look": "glowing gentle spirit with light blue dress, long flowing hair, soft peaceful expression"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "मेरे प्यारे बच्चों आज मैं आपको ईमानदार लकड़हारा की एक बहुत प्यारी कहानी सुनाती हूँ।",
+          "stock_queries": [
+            "sunny forest",
+            "happy grandmother"
+          ],
+          "image_prompts": [
+            "a kind old lady with a warm smile sitting in a cozy room, hand-painted style",
+            "a friendly elderly woodcutter walking happily in a bright lush green forest, sunlight filtering through leaves"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        },
+        {
+          "text": "क्या आप जानते हैं कि एक छोटे से लोहे के कुल्हाड़ी ने लकड़हारे की जिंदगी कैसे बदल दी?",
+          "stock_queries": [
+            "bright river",
+            "forest trees"
+          ],
+          "image_prompts": [
+            "a close up of an old iron axe with a wooden handle lying on green grass",
+            "a sparkling blue river flowing peacefully through a soft pastel coloured forest"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "मेरे प्यारे बच्चों आज मैं आपको ईमानदार लकड़हारा की एक बहुत प्यारी कहानी सुनाती हूँ। क्या आप जानते हैं कि एक छोटे से लोहे के कुल्हाड़ी ने लकड़हारे की जिंदगी कैसे बदल दी?"
+    },
+    {
+      "beats": [
+        {
+          "text": "बहुत समय पहले की बात है एक लकड़हारा रोज जंगल में जाकर लकड़ियाँ काटा करता था।",
+          "stock_queries": [
+            "green forest",
+            "man chopping wood"
+          ],
+          "image_prompts": [
+            "the middle-aged woodcutter with brown clothes carefully chopping a fallen tree branch",
+            "lush green forest with gentle sunlight shining on the trees and soft wild flowers"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        },
+        {
+          "text": "वह बहुत मेहनती था और कड़ी धूप में भी मेहनत करके अपने परिवार का पेट पालता था।",
+          "stock_queries": [
+            "working man",
+            "warm sunlight"
+          ],
+          "image_prompts": [
+            "the woodcutter carrying a bundle of wood on his back, smiling, gentle morning sun",
+            "a happy woodcutter walking along a path with trees in a warm summer forest"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        }
+      ],
+      "narration": "बहुत समय पहले की बात है एक लकड़हारा रोज जंगल में जाकर लकड़ियाँ काटा करता था। वह बहुत मेहनती था और कड़ी धूप में भी मेहनत करके अपने परिवार का पेट पालता था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "एक दिन नदी किनारे लकड़ी काटते समय अचानक उसका कुल्हाड़ी उसके हाथ से छूट गया।",
+          "stock_queries": [
+            "river flowing",
+            "woodcutter sad"
+          ],
+          "image_prompts": [
+            "the woodcutter holding his hand to his head as his axe falls into the blue water",
+            "an iron axe disappearing into the ripples of a calm flowing river"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        },
+        {
+          "text": "कुल्हाड़ी गहरे पानी में गिर गई और वह बहुत उदास होकर नदी के किनारे बैठ गया।",
+          "stock_queries": [
+            "river bank",
+            "crying man"
+          ],
+          "image_prompts": [
+            "the woodcutter sitting sadly by the riverside, looking down at his empty hands",
+            "the woodcutter resting his chin on his hands, looking at the sparkling water with a sad look"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        }
+      ],
+      "narration": "एक दिन नदी किनारे लकड़ी काटते समय अचानक उसका कुल्हाड़ी उसके हाथ से छूट गया। कुल्हाड़ी गहरे पानी में गिर गई और वह बहुत उदास होकर नदी के किनारे बैठ गया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "तभी नदी से एक जलपरी निकली और उसने लकड़हारे से पूछा कि वह क्यों रो रहा है।",
+          "stock_queries": [
+            "glowing spirit",
+            "river surface"
+          ],
+          "image_prompts": [
+            "a gentle water spirit rising from the river, glowing softly with kindness",
+            "the water spirit looking at the sad woodcutter with a warm caring smile"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "लकड़हारे ने अपनी पूरी परेशानी उन्हें बता दी और रोते हुए अपनी कुल्हाड़ी के बारे में बताया।",
+          "stock_queries": [
+            "forest river",
+            "talking people"
+          ],
+          "image_prompts": [
+            "the woodcutter gesturing towards the river while talking to the glowing spirit",
+            "the kindly water spirit listening intently to the woodcutter in a sunny forest"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        }
+      ],
+      "narration": "तभी नदी से एक जलपरी निकली और उसने लकड़हारे से पूछा कि वह क्यों रो रहा है। लकड़हारे ने अपनी पूरी परेशानी उन्हें बता दी और रोते हुए अपनी कुल्हाड़ी के बारे में बताया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जलपरी ने पानी में डुबकी लगाई और सोने की एक चमकती कुल्हाड़ी बाहर निकाल कर लाई।",
+          "stock_queries": [
+            "golden axe",
+            "spirit rising"
+          ],
+          "image_prompts": [
+            "the water spirit holding a shining golden axe above the water surface",
+            "the glowing spirit showing the golden axe to the woodcutter near the river bank"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "लकड़हारे ने उसे देखकर मना कर दिया क्योंकि वह उसकी कुल्हाड़ी नहीं थी।",
+          "stock_queries": [
+            "denying man",
+            "golden axe"
+          ],
+          "image_prompts": [
+            "the woodcutter shaking his head gently while refusing the golden axe",
+            "the woodcutter smiling softly at the spirit while pointing to the water"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        }
+      ],
+      "narration": "जलपरी ने पानी में डुबकी लगाई और सोने की एक चमकती कुल्हाड़ी बाहर निकाल कर लाई। लकड़हारे ने उसे देखकर मना कर दिया क्योंकि वह उसकी कुल्हाड़ी नहीं थी।"
+    },
+    {
+      "beats": [
+        {
+          "text": "अगली बार जलपरी चाँदी की कुल्हाड़ी लाई पर लकड़हारे ने उसे भी लेने से मना कर दिया।",
+          "stock_queries": [
+            "silver axe",
+            "kind spirit"
+          ],
+          "image_prompts": [
+            "the spirit holding a bright silver axe gleaming under the soft sun",
+            "the woodcutter gently pushing away the silver axe with a truthful look"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "अंत में जलपरी उसकी पुरानी लोहे की कुल्हाड़ी लेकर बाहर आई और लकड़हारा बहुत खुश हो गया।",
+          "stock_queries": [
+            "iron axe",
+            "happy man"
+          ],
+          "image_prompts": [
+            "the woodcutter happily reaching out for his old rusty iron axe",
+            "the woodcutter with a joyful face receiving his own tool from the water spirit"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        }
+      ],
+      "narration": "अगली बार जलपरी चाँदी की कुल्हाड़ी लाई पर लकड़हारे ने उसे भी लेने से मना कर दिया। अंत में जलपरी उसकी पुरानी लोहे की कुल्हाड़ी लेकर बाहर आई और लकड़हारा बहुत खुश हो गया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जलपरी उसकी ईमानदारी से बहुत खुश हुई और उसने उसे तीनों कुल्हाड़ियाँ इनाम में दे दी।",
+          "stock_queries": [
+            "three axes",
+            "spirit giving"
+          ],
+          "image_prompts": [
+            "the water spirit offering the golden, silver, and iron axes to the kind woodcutter",
+            "all three axes glowing near the happy woodcutter in the beautiful forest light"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "लकड़हारा खुशी-खुशी अपने घर गया और अपने परिवार के साथ चैन से रहने लगा।",
+          "stock_queries": [
+            "happy family",
+            "small hut"
+          ],
+          "image_prompts": [
+            "the woodcutter walking towards a cozy little cottage in the village with a smile",
+            "a happy family reuniting near their simple home under the soft evening sky"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        }
+      ],
+      "narration": "जलपरी उसकी ईमानदारी से बहुत खुश हुई और उसने उसे तीनों कुल्हाड़ियाँ इनाम में दे दी। लकड़हारा खुशी-खुशी अपने घर गया और अपने परिवार के साथ चैन से रहने लगा।"
+    },
+    {
+      "beats": [
+        {
+          "text": "नदी का पानी बहुत गहरा था और लकड़हारा तैरना बिल्कुल भी नहीं जानता था।",
+          "stock_queries": [
+            "deep river water",
+            "sad man sitting by river"
+          ],
+          "image_prompts": [
+            "deep flowing blue river with sparkling water under bright sunlight",
+            "middle-aged man in simple brown clothes sitting sadly by the riverbank with head in hands"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        },
+        {
+          "text": "उसकी आँखों से आंसू बह रहे थे क्योंकि वही लोहे की कुल्हाड़ी उसकी आजीविका थी।",
+          "stock_queries": [
+            "man crying softly",
+            "simple tools woodcutter"
+          ],
+          "image_prompts": [
+            "sad middle-aged man with grey hair looking down at the river with tearful eyes",
+            "close up of woodcutter worried face showing stress and sadness about lost axe"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        },
+        {
+          "text": "चारों तरफ घना जंगल था जहाँ पक्षी चहचहा रहे थे पर उसका मन बहुत उदास था।",
+          "stock_queries": [
+            "dense green forest",
+            "birds chirping trees"
+          ],
+          "image_prompts": [
+            "dense green forest with tall trees and sunlight filtering through leaves",
+            "woodcutter sitting alone near riverbank surrounded by green bushes and forest flora"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        },
+        {
+          "text": "अचानक पानी में एक हल्की सी हलचल हुई और चारों तरफ सुनहरी चमक फैल गई।",
+          "stock_queries": [
+            "magical water ripples",
+            "golden glow on water"
+          ],
+          "image_prompts": [
+            "ripples forming on the blue river surface with magical glowing light bubbles",
+            "bright golden light emerging from deep underwater near the river bank"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "उस चमक के बीच से एक बहुत ही सुंदर और प्यारी जलपरी प्रकट हुई।",
+          "stock_queries": [
+            "water spirit rising",
+            "magical fairy in river"
+          ],
+          "image_prompts": [
+            "glowing gentle spirit with light blue dress rising gracefully from the river",
+            "water spirit smiling softly with long flowing hair standing above water"
+          ],
+          "characters_in_scene": [
+            "Water Spirit"
+          ]
+        }
+      ],
+      "narration": "नदी का पानी बहुत गहरा था और लकड़हारा तैरना बिल्कुल भी नहीं जानता था। उसकी आँखों से आंसू बह रहे थे क्योंकि वही लोहे की कुल्हाड़ी उसकी आजीविका थी। चारों तरफ घना जंगल था जहाँ पक्षी चहचहा रहे थे पर उसका मन बहुत उदास था। अचानक पानी में एक हल्की सी हलचल हुई और चारों तरफ सुनहरी चमक फैल गई। उस चमक के बीच से एक बहुत ही सुंदर और प्यारी जलपरी प्रकट हुई।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जलपरी ने मीठी आवाज़ में पूछा हे प्यारे इंसान तुम इस तरह क्यों रो रहे हो?",
+          "stock_queries": [
+            "fairy talking kindly",
+            "magical spirit speaking"
+          ],
+          "image_prompts": [
+            "glowing water spirit looking kindly at the sitting woodcutter with a soft smile",
+            "water spirit extending hand gently towards the sad woodcutter by river"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "लकड़hारे ने हाथ जोड़कर कहा मेरी लोहे की कुल्हाड़ी नदी के गहरे पानी में गिर गई।",
+          "stock_queries": [
+            "man joining hands",
+            "talking respectfully"
+          ],
+          "image_prompts": [
+            "middle-aged man with grey hair joining hands respectfully talking to the water spirit",
+            "woodcutter pointing towards the deep river water while explaining his problem"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "जलपरी ने उसकी बात सुनकर मुस्कुराई और बोली तुम फ़िक्र मत करो मैं अभी लाती हूँ।",
+          "stock_queries": [
+            "fairy smiling gently",
+            "water splash animation"
+          ],
+          "image_prompts": [
+            "water spirit smiling reassuringly at the woodcutter with warm friendly eyes",
+            "water spirit gracefully diving back into the clear blue river water"
+          ],
+          "characters_in_scene": [
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "थोड़ी देर बाद वह पानी के अंदर से वापस आई और उसके हाथ में सोने की कुल्हाड़ी थी।",
+          "stock_queries": [
+            "golden axe shining",
+            "fairy holding gold"
+          ],
+          "image_prompts": [
+            "water spirit emerging from river holding a shining golden axe high up",
+            "bright golden axe glittering under the warm sunlight near water surface"
+          ],
+          "characters_in_scene": [
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "वह चमकती हुई सोने की कुल्हाड़ी देखकर जंगल का वातावरण और भी सुंदर हो गया था।",
+          "stock_queries": [
+            "golden tool magic",
+            "bright forest scene"
+          ],
+          "image_prompts": [
+            "glowing golden axe held by water spirit with sparkling magical dust around it",
+            "woodcutter looking in surprise at the shining golden axe held by fairy"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        }
+      ],
+      "narration": "जलपरी ने मीठी आवाज़ में पूछा हे प्यारे इंसान तुम इस तरह क्यों रो रहे हो? लकड़hारे ने हाथ जोड़कर कहा मेरी लोहे की कुल्हाड़ी नदी के गहरे पानी में गिर गई। जलपरी ने उसकी बात सुनकर मुस्कुराई और बोली तुम फ़िक्र मत करो मैं अभी लाती हूँ। थोड़ी देर बाद वह पानी के अंदर से वापस आई और उसके हाथ में सोने की कुल्हाड़ी थी। वह चमकती हुई सोने की कुल्हाड़ी देखकर जंगल का वातावरण और भी सुंदर हो गया था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जलपरी ने पूछा क्या यह सोने की कुल्हाड़ी तुम्हारी है जिसे तुम ढूंढ रहे थे?",
+          "stock_queries": [
+            "fairy offering gold axe",
+            "asking question"
+          ],
+          "image_prompts": [
+            "water spirit showing the golden axe to the woodcutter with a questioning smile",
+            "close up of golden axe sparkling brightly in the hands of water spirit"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "लकड़हारे ने सोने की कुल्हाड़ी को ध्यान से देखा और अपना सिर ना में हिला दिया।",
+          "stock_queries": [
+            "man shaking head",
+            "honest man refusing"
+          ],
+          "image_prompts": [
+            "woodcutter shaking his head gently to refuse the expensive golden axe",
+            "honest woodcutter looking at golden axe with no greed in his eyes"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "उसने कहा देवी यह सोने की कुल्हाड़ी मेरी नहीं है इसलिए मैं इसे नहीं ले सकता।",
+          "stock_queries": [
+            "honest conversation forest",
+            "humble woodcutter speaking"
+          ],
+          "image_prompts": [
+            "woodcutter speaking humbly with folded hands refusing the golden gift",
+            "water spirit looking pleasantly surprised at the honesty of the woodcutter"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "जलपरी दोबारा पानी में गई और इस बार एक चमकती हुई चांदी की कुल्हाड़ी लेकर आई।",
+          "stock_queries": [
+            "silver axe shining",
+            "fairy with silver tool"
+          ],
+          "image_prompts": [
+            "water spirit emerging from river holding a bright silver axe",
+            "sparkling silver axe reflecting sunlight near the river bank"
+          ],
+          "characters_in_scene": [
+            "Water Spirit"
+          ]
+        },
+        {
+          "text": "उसने प्यार से पूछा क्या यह चांदी की कुल्हाड़ी तुम्हारी अपनी मेहनत की कुल्हाड़ी है?",
+          "stock_queries": [
+            "fairy holding silver axe",
+            "asking woodcutter"
+          ],
+          "image_prompts": [
+            "water spirit offering the silver axe to the woodcutter with a warm smile",
+            "woodcutter looking calmly at the silver axe without showing any greed"
+          ],
+          "characters_in_scene": [
+            "Woodcutter",
+            "Water Spirit"
+          ]
+        }
+      ],
+      "narration": "जलपरी ने पूछा क्या यह सोने की कुल्हाड़ी तुम्हारी है जिसे तुम ढूंढ रहे थे? लकड़हारे ने सोने की कुल्हाड़ी को ध्यान से देखा और अपना सिर ना में हिला दिया। उसने कहा देवी यह सोने की कुल्हाड़ी मेरी नहीं है इसलिए मैं इसे नहीं ले सकता। जलपरी दोबारा पानी में गई और इस बार एक चमकती हुई चांदी की कुल्हाड़ी लेकर आई। उसने प्यार से पूछा क्या यह चांदी की कुल्हाड़ी तुम्हारी अपनी मेहनत की कुल्हाड़ी है?"
+    },
+    {
+      "beats": [
+        {
+          "text": "तो बच्चों इस कहानी की सीख यही है कि ईमानदारी ही हमेशा सबसे अच्छी नीति होती है।",
+          "stock_queries": [
+            "sunset forest",
+            "happy child"
+          ],
+          "image_prompts": [
+            "a peaceful forest scene at sunset with soft golden colours",
+            "the woodcutter standing under a large tree looking content and honest"
+          ],
+          "characters_in_scene": [
+            "Woodcutter"
+          ]
+        },
+        {
+          "text": "अब सब बच्चे सो जाओ और कल फिर नयी कहानी सुनने के लिए जरूर वापस आना।",
+          "stock_queries": [
+            "sleeping baby",
+            "bedtime stars"
+          ],
+          "image_prompts": [
+            "a cozy bed with soft blankets and warm evening light in a nursery",
+            "a beautiful night sky with gentle twinkling stars and a friendly moon"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "तो बच्चों इस कहानी की सीख यही है कि ईमानदारी ही हमेशा सबसे अच्छी नीति होती है। अब सब बच्चे सो जाओ और कल फिर नयी कहानी सुनने के लिए जरूर वापस आना।"
+    }
+  ],
+  "movie": "The Honest Woodcutter",
+  "kind": "long"
+}
