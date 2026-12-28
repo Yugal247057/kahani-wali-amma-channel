@@ -2,6 +2,7 @@ import hashlib
 import math
 import os
 import random
+import re
 import time
 import urllib.parse
 
@@ -15,6 +16,7 @@ import gemini_image
 STYLE = (
     ", bright warm hand-painted children's storybook illustration, soft pastel "
     "colours, friendly cartoon style, gentle sunlight, highly detailed, "
+    "sharp focus, crisp outlines, clear well drawn face, two matching eyes, "
     "no text, no watermark"
 )
 
@@ -34,11 +36,39 @@ def _download(url, path):
 
 
 def _pick_url(videos):
-    for quality in ("medium", "small", "tiny"):
-        url = videos.get(quality, {}).get("url")
-        if url:
-            return url
+    """Smallest version that is still as sharp as our video, else the biggest."""
+    target = min(config.SIZE_LONG)
+    found = [v for v in videos.values() if v.get("url")]
+    if not found:
+        return None
+    found.sort(key=lambda v: v.get("height") or 0)
+    for v in found:
+        if (v.get("height") or 0) >= target:
+            return v["url"]
+    return found[-1]["url"]
+
+
+# story animals that get a moving 3D cartoon clip
+ANIMALS = (
+    "rabbit", "lion", "monkey", "elephant", "fox", "tiger", "bear", "bird",
+    "parrot", "crow", "dog", "cat", "mouse", "turtle", "frog", "deer",
+    "fish", "crocodile", "snake", "horse", "cow", "owl", "duck", "squirrel",
+)
+
+
+def _animal_in(text):
+    for name in ANIMALS:
+        if re.search(rf"\b{name}s?\b", text.lower()):
+            return name
     return None
+
+
+def _clear_prompt(prompt):
+    """Drop words that ask the image model to hide or blur faces."""
+    return re.sub(
+        r"(?i)\b(faceless|blurred|blurry|silhouettes?( of)?|seen from behind|"
+        r"from behind|back view|bokeh)\b", "", prompt
+    )
 
 
 def _seed_for(name):
@@ -70,8 +100,8 @@ def get_pixabay_clip(query, need_seconds, out_path, animation=True):
             vid = "pixabay" + str(hit["id"])
             if vid in _used_video_ids:
                 continue
-            if hit.get("duration", 0) < need_seconds:
-                continue
+            if hit.get("duration", 0) < min(need_seconds, 3):
+                continue  # short clips are looped
             url = _pick_url(hit["videos"])
             if not url:
                 continue
@@ -357,6 +387,9 @@ def build_visuals(script, voice_data, kind="long"):
                     stock_queries[(k + 1) % len(stock_queries)],
                     FALLBACK_QUERIES[counter % len(FALLBACK_QUERIES)],
                 ]
+                animal = _animal_in(image_prompts[k % len(image_prompts)])
+                if animal:
+                    queries.insert(0, f"3d cartoon {animal}")
                 for q in dict.fromkeys(queries):
                     if get_clip_anywhere(q, each, clip_path, vertical):
                         path, media_type, source = clip_path, "video", "clip"
@@ -365,7 +398,7 @@ def build_visuals(script, voice_data, kind="long"):
                 # 2) only if no clip was found: a picture
                 if path is None:
                     img_path = folder / f"scene_{counter:03d}.jpg"
-                    prompt = image_prompts[k % len(image_prompts)]
+                    prompt = _clear_prompt(image_prompts[k % len(image_prompts)])
                     seed = None
 
                     if names:
