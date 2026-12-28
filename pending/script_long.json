@@ -1,0 +1,579 @@
+{
+  "title": "बंदर और लकड़ी का टुकड़ा | हिंदी कहानी",
+  "description": "नमस्ते मेरे प्यारे बच्चों, आज कहानी वाली अम्मा सुनाने जा रही है एक मजेदार और सीख देने वाली कहानी। क्या आपने कभी किसी को बिना बात के पंगे लेते देखा है? सुनिए बंदर और लकड़ी के टुकड़े की यह सुंदर कहानी जो आपको एक बहुत जरूरी सीख देगी।\n\nBedtime moral story in Hindi for kids.\n\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "kahani wali amma",
+    "hindi moral stories",
+    "panchatantra stories",
+    "kids stories",
+    "bader ki kahani",
+    "niti katha",
+    "moral stories in hindi",
+    "bachon ki kahani"
+  ],
+  "thumbnail_prompt": "bright storybook illustration of a funny brown monkey sitting on a large wooden log in a sunny forest, soft pastel colours, friendly cartoon character with big kind eyes, no text",
+  "thumbnail_hook": "THE SILLY MONKEY",
+  "thumbnail_hook_hi": "नटखट बंदर",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Chiku Monkey",
+      "look": "small brown monkey with a long tail, big curious eyes, happy friendly face"
+    },
+    {
+      "name": "Kind Carpenter",
+      "look": "kind elderly carpenter with a white beard, yellow shirt, friendly smile"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "नमस्ते मेरे प्यारे बच्चों, आ जाओ मेरी गोद में बैठ जाओ।",
+          "stock_queries": [
+            "green forest",
+            "sunny trees"
+          ],
+          "image_prompts": [
+            "a cozy grandmotherly setting with soft warm light and green plants",
+            "lush green forest with gentle golden sunlight filtering through trees"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "आज मैं तुम्हें सुनाऊंगी एक मजेदार कहानी जिसका नाम है बंदर और लकड़ी का टुकड़ा।",
+          "stock_queries": [
+            "green forest",
+            "cute monkey"
+          ],
+          "image_prompts": [
+            "small brown monkey with a long tail sitting on a tree branch looking curious",
+            "bright children storybook style view of a green forest with soft pastel colors"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "सुनो ना, क्या तुम जानते हो कि जंगल के पास एक सुंदर मंदिर बन रहा था?",
+          "stock_queries": [
+            "wooden temple",
+            "village morning"
+          ],
+          "image_prompts": [
+            "magnificent wooden temple under construction at the edge of a green forest",
+            "carpenters tools and wooden beams neatly arranged in a sunny clearing"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "नमस्ते मेरे प्यारे बच्चों, आ जाओ मेरी गोद में बैठ जाओ। आज मैं तुम्हें सुनाऊंगी एक मजेदार कहानी जिसका नाम है बंदर और लकड़ी का टुकड़ा। सुनो ना, क्या तुम जानते हो कि जंगल के पास एक सुंदर मंदिर बन रहा था?"
+    },
+    {
+      "beats": [
+        {
+          "text": "हर सुबह बढ़ई लोग आते, लकड़ी काटते और बड़े मजे से काम करते।",
+          "stock_queries": [
+            "carpenters working",
+            "wooden logs"
+          ],
+          "image_prompts": [
+            "kind elderly carpenter with a white beard and yellow shirt sawing a wooden plank",
+            "piles of freshly cut wood logs in a bright sunny outdoor workshop"
+          ],
+          "characters_in_scene": [
+            "Kind Carpenter"
+          ]
+        },
+        {
+          "text": "दोपहर की तेज धूप में सब आराम करने और खाना खाने चले जाते थे।",
+          "stock_queries": [
+            "shade trees",
+            "forest shadows"
+          ],
+          "image_prompts": [
+            "deep shade of large green trees with soft sunlight on the grass",
+            "peaceful resting spot under a leafy tree with soft pastel colors"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "एक दिन कुछ नटखट बंदर वहां चुपचाप कूदते-फांदते हुए आ पहुंचे।",
+          "stock_queries": [
+            "monkeys playing",
+            "cute monkeys"
+          ],
+          "image_prompts": [
+            "a troop of mischievous brown monkeys swinging playfully from tree branches",
+            "curious little monkeys exploring a quiet construction site with big happy eyes"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        }
+      ],
+      "narration": "हर सुबह बढ़ई लोग आते, लकड़ी काटते और बड़े मजे से काम करते। दोपहर की तेज धूप में सब आराम करने और खाना खाने चले जाते थे। एक दिन कुछ नटखट बंदर वहां चुपचाप कूदते-फांदते हुए आ पहुंचे।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उनमें एक बहुत चंचल और ओवरस्मार्ट बंदर था जिसका नाम चीकू था।",
+          "stock_queries": [
+            "curious monkey",
+            "monkey sitting"
+          ],
+          "image_prompts": [
+            "small brown monkey with a long tail sitting proudly on a large log",
+            "cute funny monkey making a clever expression with big curious eyes"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "चीकू ने एक बड़ा सा लकड़ी का लट्ठा देखा जिसे बीच में से काटा जा रहा था।",
+          "stock_queries": [
+            "wooden log",
+            "split wood"
+          ],
+          "image_prompts": [
+            "massive log of wood with a long split in the middle",
+            "heavy wooden log lying on the ground in a sunny clearing"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "बढ़ई ने उस दरार में एक भारी लकड़ी का फंदा यानी वेज फंसा रखा था।",
+          "stock_queries": [
+            "wooden wedge",
+            "log split"
+          ],
+          "image_prompts": [
+            "heavy wooden wedge jammed tightly into the middle of a large log crack",
+            "close up of a wooden wedge keeping a log split open safely"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "उनमें एक बहुत चंचल और ओवरस्मार्ट बंदर था जिसका नाम चीकू था। चीकू ने एक बड़ा सा लकड़ी का लट्ठा देखा जिसे बीच में से काटा जा रहा था। बढ़ई ने उस दरार में एक भारी लकड़ी का फंदा यानी वेज फंसा रखा था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "चीकू उस बड़े लट्ठे पर चढ़ गया और उस लकड़ी के टुकड़े को देखने लगा।",
+          "stock_queries": [
+            "monkey on log",
+            "curious monkey"
+          ],
+          "image_prompts": [
+            "small brown monkey sitting on top of a heavy log looking down with great interest",
+            "friendly cartoon monkey staring curiously at a wooden wedge"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "उसने सोचा कि मैं तो बहुत होशियार हूं, देखूं तो यह क्या चीज है।",
+          "stock_queries": [
+            "thinking monkey",
+            "cute monkey face"
+          ],
+          "image_prompts": [
+            "cute brown monkey touching a wooden wedge with both small paws",
+            "happy cartoon monkey showing off a clever expression on a log"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "पेड़ पर बैठे समझदार बूढ़े बंदरों ने चिल्लाकर उसे मना किया।",
+          "stock_queries": [
+            "wise monkeys",
+            "tree branches"
+          ],
+          "image_prompts": [
+            "older wise monkeys sitting on tree branches waving their hands anxiously",
+            "friendly older monkeys warning others in a bright green tree"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "चीकू उस बड़े लट्ठे पर चढ़ गया और उस लकड़ी के टुकड़े को देखने लगा। उसने सोचा कि मैं तो बहुत होशियार हूं, देखूं तो यह क्या चीज है। पेड़ पर बैठे समझदार बूढ़े बंदरों ने चिल्लाकर उसे मना किया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "पर चीकू ने किसी की बात नहीं मानी और उसे अपनी तरफ खींचने लगा।",
+          "stock_queries": [
+            "pulling wood",
+            "monkey pulling"
+          ],
+          "image_prompts": [
+            "small brown monkey gripping a wooden wedge firmly with both hands",
+            "funny monkey pulling hard on a wooden wedge with a determined face"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "एक जोरदार झटके के साथ चीकू ने उस लकड़ी के टुकड़े को बाहर निकाल लिया।",
+          "stock_queries": [
+            "wooden wedge",
+            "log snap"
+          ],
+          "image_prompts": [
+            "wooden wedge popping out of the log with small motion lines",
+            "surprised brown monkey holding the wedge just as the log moves"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "जैसे ही टुकड़ा निकला, भारी लकड़ी जोर की आवाज के साथ बंद हो गई।",
+          "stock_queries": [
+            "closed log",
+            "wooden gap"
+          ],
+          "image_prompts": [
+            "heavy split log snapping shut tightly with a sudden movement",
+            "closed wooden log in the bright sunlight of the forest clearing"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "पर चीकू ने किसी की बात नहीं मानी और उसे अपनी तरफ खींचने लगा। एक जोरदार झटके के साथ चीकू ने उस लकड़ी के टुकड़े को बाहर निकाल लिया। जैसे ही टुकड़ा निकला, भारी लकड़ी जोर की आवाज के साथ बंद हो गई।"
+    },
+    {
+      "beats": [
+        {
+          "text": "अरेरे! चीकू की पूंछ और पंजे उस संकरी दरार में बुरी तरह फंस गए।",
+          "stock_queries": [
+            "trapped monkey",
+            "funny accident"
+          ],
+          "image_prompts": [
+            "small brown monkey with paws and tail caught in the log crack looking surprised",
+            "cute cartoon monkey making a funny helpless face while trapped"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "वह दर्द और डर से चूं-चूं करने लगा, अब उसे अपनी गलती समझ आ गई।",
+          "stock_queries": [
+            "sad monkey",
+            "cute sad face"
+          ],
+          "image_prompts": [
+            "cute brown monkey looking regretful with big watery eyes",
+            "little monkey waiting patiently on the log with a gentle sad expression"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "थोड़ी देर बाद जब दयालु बढ़ई वापस आए तो उन्होंने यह सब देखा।",
+          "stock_queries": [
+            "carpenters returning",
+            "kind worker"
+          ],
+          "image_prompts": [
+            "kind elderly carpenter walking back to the logs with a warm smile",
+            "friendly workers returning from lunch and looking at the log"
+          ],
+          "characters_in_scene": [
+            "Kind Carpenter"
+          ]
+        }
+      ],
+      "narration": "अरेरे! चीकू की पूंछ और पंजे उस संकरी दरार में बुरी तरह फंस गए। वह दर्द और डर से चूं-चूं करने लगा, अब उसे अपनी गलती समझ आ गई। थोड़ी देर बाद जब दयालु बढ़ई वापस आए तो उन्होंने यह सब देखा।"
+    },
+    {
+      "beats": [
+        {
+          "text": "चीकू ने अपनी पूंछ हिलाई और लकड़ी के फंदे के पास बैठ गया।",
+          "stock_queries": [
+            "monkey sitting near log",
+            "curious monkey face"
+          ],
+          "image_prompts": [
+            "small brown monkey with a long tail sitting near a big wooden log, curious expression",
+            "close up of a friendly monkey looking down at a wooden wedge stuck in a log"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "उसने अपने साथियों से कहा कि मैं इसे आसानी से खींच सकता हूँ।",
+          "stock_queries": [
+            "playful monkeys in forest",
+            "monkey talking gestures"
+          ],
+          "image_prompts": [
+            "small brown monkey gesturing to other monkeys in a sunny forest clearing",
+            "happy monkey showing off to his friends near a construction site"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "उसके दोस्त पेड़ों की डालियों पर बैठकर तमाशा देखने लगे।",
+          "stock_queries": [
+            "monkeys on tree branches",
+            "forest animals watching"
+          ],
+          "image_prompts": [
+            "several cute monkeys sitting on green tree branches watching curiously",
+            "wide view of a jungle temple construction with monkeys on nearby trees"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "चीकू ने दोनों हाथों से उस लकड़ी के टुकड़े को जोर से पकड़ा।",
+          "stock_queries": [
+            "monkey holding wood",
+            "monkey pulling something"
+          ],
+          "image_prompts": [
+            "small brown monkey holding a wooden wedge with both hands, trying hard",
+            "side view of a cute monkey pulling a small piece of wood from a large log"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "वह बार-बार अपनी ताकत दिखाने के लिए जोर लगा रहा था।",
+          "stock_queries": [
+            "monkey making effort",
+            "funny monkey straining"
+          ],
+          "image_prompts": [
+            "cute monkey making funny straining faces while pulling a wooden wedge",
+            "close up of a curious monkey pulling a stick stuck in a heavy wooden log"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        }
+      ],
+      "narration": "चीकू ने अपनी पूंछ हिलाई और लकड़ी के फंदे के पास बैठ गया। उसने अपने साथियों से कहा कि मैं इसे आसानी से खींच सकता हूँ। उसके दोस्त पेड़ों की डालियों पर बैठकर तमाशा देखने लगे। चीकू ने दोनों हाथों से उस लकड़ी के टुकड़े को जोर से पकड़ा। वह बार-बार अपनी ताकत दिखाने के लिए जोर लगा रहा था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "लकड़ी का वह टुकड़ा हिलने लगा और चीकू और भी उत्साहित हो गया।",
+          "stock_queries": [
+            "moving wooden wedge",
+            "excited monkey jumping"
+          ],
+          "image_prompts": [
+            "a wooden wedge starting to come out of a split log in a sunny outdoor setting",
+            "small brown monkey looking very happy and excited as the wooden piece moves"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "उसे लगा कि वह जंगल का सबसे ताकतवर और समझदार जानवर है।",
+          "stock_queries": [
+            "proud monkey pose",
+            "sunny forest background"
+          ],
+          "image_prompts": [
+            "proud little monkey standing tall on a wooden log with a confident smile",
+            "bright sunny forest with golden light shining on a half built stone temple"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "लेकिन तभी अचानक हवा तेज चलने लगी और चारों तरफ शांति छा गई।",
+          "stock_queries": [
+            "windy forest trees",
+            "peaceful jungle scenery"
+          ],
+          "image_prompts": [
+            "green trees gently swaying in the wind near a construction site",
+            "peaceful forest atmosphere with soft sunlight filtering through leaves"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "पेड़ पर बैठे बुजुर्ग बंदर ने चीकू को दोबारा चिल्लाकर चेतावनी दी।",
+          "stock_queries": [
+            "wise old monkey",
+            "monkey warning another"
+          ],
+          "image_prompts": [
+            "wise old brown monkey with a serious face pointing a finger from a high branch",
+            "cute small monkey looking up at an older monkey with a stubborn expression"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "चीकू ने बुजुर्ग की बात अनसुनी कर दी और जोर से हंसने लगा।",
+          "stock_queries": [
+            "laughing monkey",
+            "stubborn monkey face"
+          ],
+          "image_prompts": [
+            "small brown monkey laughing playfully and ignoring warnings from above",
+            "close up of a naughty monkey making a funny face at an old monkey"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        }
+      ],
+      "narration": "लकड़ी का वह टुकड़ा हिलने लगा और चीकू और भी उत्साहित हो गया। उसे लगा कि वह जंगल का सबसे ताकतवर और समझदार जानवर है। लेकिन तभी अचानक हवा तेज चलने लगी और चारों तरफ शांति छा गई। पेड़ पर बैठे बुजुर्ग बंदर ने चीकू को दोबारा चिल्लाकर चेतावनी दी। चीकू ने बुजुर्ग की बात अनसुनी कर दी और जोर से हंसने लगा।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उसने अपनी पूरी ताकत लगाकर उस फंदे को बाहर खींच लिया।",
+          "stock_queries": [
+            "monkey pulling hard",
+            "wooden log split"
+          ],
+          "image_prompts": [
+            "small brown monkey pulling a wooden wedge with all his might from a heavy log",
+            "action shot of a wooden wedge being pulled out from a large split log"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "एक जोरदार आवाज के साथ वह भारी लकड़ी का लट्ठा बंद हो गया।",
+          "stock_queries": [
+            "heavy wood snapping",
+            "dust and surprise"
+          ],
+          "image_prompts": [
+            "a large wooden log snapping shut suddenly with a small cloud of dust",
+            "dramatic shot of a heavy log closing tightly in the middle of a forest clearing"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "चीकू चीख उठा क्योंकि उसकी पूंछ और पंजे बुरी तरह फंस गए थे।",
+          "stock_queries": [
+            "scared monkey screaming",
+            "trapped monkey paws"
+          ],
+          "image_prompts": [
+            "small brown monkey looking very scared and crying out with paws trapped in a log",
+            "close up of a frightened monkey in distress stuck inside a heavy wooden log"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "उसके सभी साथी डरकर पास के ऊंचे पेड़ों पर भाग गए।",
+          "stock_queries": [
+            "monkeys running away",
+            "scared monkeys in trees"
+          ],
+          "image_prompts": [
+            "several frightened monkeys scrambling up green tree branches in a hurry",
+            "wide view of a forest construction site with monkeys hiding in the trees"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "चीकू रोते हुए भगवान से प्रार्थना करने लगा कि कोई उसे बचा ले।",
+          "stock_queries": [
+            "crying monkey",
+            "sad animal in forest"
+          ],
+          "image_prompts": [
+            "sad little monkey with tears in big curious eyes stuck in a wooden log",
+            "close up of a distressed monkey hoping for help in a quiet forest setting"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        }
+      ],
+      "narration": "उसने अपनी पूरी ताकत लगाकर उस फंदे को बाहर खींच लिया। एक जोरदार आवाज के साथ वह भारी लकड़ी का लट्ठा बंद हो गया। चीकू चीख उठा क्योंकि उसकी पूंछ और पंजे बुरी तरह फंस गए थे। उसके सभी साथी डरकर पास के ऊंचे पेड़ों पर भाग गए। चीकू रोते हुए भगवान से प्रार्थना करने लगा कि कोई उसे बचा ले।"
+    },
+    {
+      "beats": [
+        {
+          "text": "वे बंदर की हालत देखकर मुस्कुराए और प्यार से उसे बाहर निकाला।",
+          "stock_queries": [
+            "rescuing monkey",
+            "happy carpenter"
+          ],
+          "image_prompts": [
+            "kind elderly carpenter gently freeing the trapped monkey from the log",
+            "friendly worker smiling warmly while helping a small brown monkey"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey",
+            "Kind Carpenter"
+          ]
+        },
+        {
+          "text": "चीकू डर कर भागा और दोबारा कभी किसी की चीजों को हाथ नहीं लगाया।",
+          "stock_queries": [
+            "running monkey",
+            "happy forest"
+          ],
+          "image_prompts": [
+            "small brown monkey scampering happily up a green tree as fast as it can",
+            "cute monkey waving goodbye from a safe branch with a big happy smile"
+          ],
+          "characters_in_scene": [
+            "Chiku Monkey"
+          ]
+        },
+        {
+          "text": "तो बच्चों, इस कहानी से हमें यह सीख मिलती है कि हमें बिना बात के दूसरों के मामलों में दखल नहीं देना चाहिए।",
+          "stock_queries": [
+            "wise owl",
+            "peaceful forest"
+          ],
+          "image_prompts": [
+            "peaceful green forest bathed in soft golden afternoon light",
+            "gentle storybook illustration of happy animals together in a safe forest"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "शुभ रात्रि मेरे प्यारे बच्चों, कल फिर मिलेंगे एक नई कहानी के साथ। कहानी वाली अम्मा को सब्सक्राइब करना मत भूलना।",
+          "stock_queries": [
+            "moon and stars",
+            "bedtime night"
+          ],
+          "image_prompts": [
+            "gentle night sky with a soft smiling moon and twinkling stars in pastel colors",
+            "cozy bedroom scene with soft moonlight and a sleepy friendly cartoon animal"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "वे बंदर की हालत देखकर मुस्कुराए और प्यार से उसे बाहर निकाला। चीकू डर कर भागा और दोबारा कभी किसी की चीजों को हाथ नहीं लगाया। तो बच्चों, इस कहानी से हमें यह सीख मिलती है कि हमें बिना बात के दूसरों के मामलों में दखल नहीं देना चाहिए। शुभ रात्रि मेरे प्यारे बच्चों, कल फिर मिलेंगे एक नई कहानी के साथ। कहानी वाली अम्मा को सब्सक्राइब करना मत भूलना।"
+    }
+  ],
+  "movie": "The Monkey and the Wedge",
+  "kind": "long"
+}
