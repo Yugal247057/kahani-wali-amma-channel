@@ -1,0 +1,557 @@
+{
+  "title": "चालाक लोमड़ी और सारस की कहानी | हिंदी कहानी",
+  "description": "नमस्ते बच्चों! आज दादी माँ आपको एक बहुत ही प्यारी और सीख देने वाली कहानी सुनाएंगी। एक चालाक लोमड़ी और एक समझदार सारस की दोस्ती की कहानी। आइए सुनते हैं कि उन्होंने एक-दूसरे से क्या सीखा। \nJoin Kahani Wali Amma for a sweet bedtime tale. \n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "fox and crane story",
+    "kahani wali amma",
+    "hindi stories for children",
+    "moral tales",
+    "bedtime stories for kids",
+    "stories in hindi",
+    "panchatantra stories",
+    "educational stories"
+  ],
+  "thumbnail_prompt": "A friendly orange fox and a graceful white crane standing together by a sparkling pond in a lush garden, soft pastel colors, hand-painted style, bright sunlight.",
+  "thumbnail_hook": "THE FOX AND CRANE",
+  "thumbnail_hook_hi": "चालाक लोमड़ी और सारस",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Fox",
+      "look": "bright orange fox with big kind eyes and a fluffy tail"
+    },
+    {
+      "name": "Crane",
+      "look": "tall white graceful crane with a long beak and big kind eyes"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "सुंदर जंगल के हरे-भरे पेड़ों के बीच लोमड़ी और सारस की गहरी दोस्ती थी।",
+          "stock_queries": [
+            "green forest trees",
+            "sunlight through leaves"
+          ],
+          "image_prompts": [
+            "bright orange fox with big kind eyes and a fluffy tail walking in a lush green forest",
+            "tall white graceful crane with a long beak and big kind eyes standing by a sparkling stream"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "एक सुनहरे दिन लोमड़ी ने अपने घर पर एक खास दावत का आयोजन किया।",
+          "stock_queries": [
+            "sunny forest morning",
+            "cute animal home"
+          ],
+          "image_prompts": [
+            "bright orange fox with big kind eyes wearing a tiny apron near a cozy den",
+            "tall white graceful crane with a long beak walking happily towards the fox house"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "सारस अपने लंबे पैरों से चलते हुए बड़े उत्साह के साथ लोमड़ी के घर पहुँचा।",
+          "stock_queries": [
+            "crane walking",
+            "forest path"
+          ],
+          "image_prompts": [
+            "tall white graceful crane with a long beak and big kind eyes smiling on a dirt path",
+            "bright orange fox greeting the crane at the doorstep with a clever playful smile"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "चालाक लोमड़ी ने मन ही मन सोचा कि आज वह सारस के साथ एक मज़ाक करेगी।",
+          "stock_queries": [
+            "cunning fox face",
+            "animal mischief"
+          ],
+          "image_prompts": [
+            "bright orange fox with big kind eyes looking mischievous inside a warmly lit kitchen",
+            "tall white graceful crane sitting cheerfully on a small wooden chair at the dining table"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "उसने बहुत सारा स्वादिष्ट गरम सूप एक चौड़ी सी थाली में परोस दिया।",
+          "stock_queries": [
+            "soup bowl",
+            "dining table food"
+          ],
+          "image_prompts": [
+            "bright orange fox placing a wide flat plate filled with steaming soup on the table",
+            "tall white graceful crane looking at the flat plate with wide curious eyes"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        }
+      ],
+      "narration": "सुंदर जंगल के हरे-भरे पेड़ों के बीच लोमड़ी और सारस की गहरी दोस्ती थी। एक सुनहरे दिन लोमड़ी ने अपने घर पर एक खास दावत का आयोजन किया। सारस अपने लंबे पैरों से चलते हुए बड़े उत्साह के साथ लोमड़ी के घर पहुँचा। चालाक लोमड़ी ने मन ही मन सोचा कि आज वह सारस के साथ एक मज़ाक करेगी। उसने बहुत सारा स्वादिष्ट गरम सूप एक चौड़ी सी थाली में परोस दिया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "लोमड़ी ने अपनी जीभ से झटपट सारा स्वादिष्ट सूप मजे लेकर पी लिया।",
+          "stock_queries": [
+            "fox eating soup",
+            "happy animal"
+          ],
+          "image_prompts": [
+            "bright orange fox with big kind eyes happily slurping soup from a wide flat plate",
+            "tall white graceful crane sitting patiently while watching the fox enjoy the meal"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "बेचारी सारस की लंबी चोंच उस चपटी थाली में एक बूंद भी नहीं जा पाई।",
+          "stock_queries": [
+            "sad bird",
+            "empty plate"
+          ],
+          "image_prompts": [
+            "tall white graceful crane looking disappointed with its long beak unable to touch the flat plate",
+            "bright orange fox giggling quietly behind her fluffy tail at the dining table"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "भूखी सारस चुपचाप बैठी रही और उसने लोमड़ी के व्यवहार पर कोई गुस्सा नहीं किया।",
+          "stock_queries": [
+            "calm animal",
+            "patient crane"
+          ],
+          "image_prompts": [
+            "tall white graceful crane with big kind eyes smiling gently despite being hungry",
+            "bright orange fox looking slightly confused by the calm and polite reaction of the crane"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "जाने से पहले सारस ने मीठी आवाज़ में लोमड़ी को अपने घर खाने पर बुलाया।",
+          "stock_queries": [
+            "friendly animals",
+            "forest invitation"
+          ],
+          "image_prompts": [
+            "tall white graceful crane talking politely to the fox while waving goodbye with a wing",
+            "bright orange fox nodding with a surprised expression on her face at the doorstep"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "अगले दिन लोमड़ी खुशी-खुशी सारस के सुंदर घर पर दावत खाने के लिए पहुँची।",
+          "stock_queries": [
+            "happy fox walking",
+            "beautiful forest home"
+          ],
+          "image_prompts": [
+            "bright orange fox walking eagerly through the forest towards a cozy lakeside nest house",
+            "tall white graceful crane standing at the entrance with a warm and welcoming smile"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        }
+      ],
+      "narration": "लोमड़ी ने अपनी जीभ से झटपट सारा स्वादिष्ट सूप मजे लेकर पी लिया। बेचारी सारस की लंबी चोंच उस चपटी थाली में एक बूंद भी नहीं जा पाई। भूखी सारस चुपचाप बैठी रही और उसने लोमड़ी के व्यवहार पर कोई गुस्सा नहीं किया। जाने से पहले सारस ने मीठी आवाज़ में लोमड़ी को अपने घर खाने पर बुलाया। अगले दिन लोमड़ी खुशी-खुशी सारस के सुंदर घर पर दावत खाने के लिए पहुँची।"
+    },
+    {
+      "beats": [
+        {
+          "text": "सारस ने बहुत ही प्यार से स्वादिष्ट सूप एक लंबी सुराही में परोसा।",
+          "stock_queries": [
+            "tall jug",
+            "soup pot"
+          ],
+          "image_prompts": [
+            "tall white graceful crane pouring steaming soup into a tall narrow clay pitcher",
+            "bright orange fox sitting at the table and looking curiously at the tall narrow vessel"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "सारस ने अपनी लंबी चोंच उस सुराही में डालकर आसानी से सारा सूप पी लिया।",
+          "stock_queries": [
+            "bird drinking from jar",
+            "happy crane"
+          ],
+          "image_prompts": [
+            "tall white graceful crane inserting its long beak into the tall pitcher and drinking happily",
+            "bright orange fox watching the crane with wide amazed eyes from across the table"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "लोमड़ी का मुंह चौड़ा था और वह उस तंग सुराही के अंदर नहीं पहुंच पाई।",
+          "stock_queries": [
+            "sad fox",
+            "narrow jar"
+          ],
+          "image_prompts": [
+            "bright orange fox trying unsuccessfully to reach the soup with her wide mouth in the tall pitcher",
+            "tall white graceful crane looking at the fox with kind and understanding eyes"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "तभी लोमड़ी को अपनी पिछली गलती का पूरा अहसास बहुत अच्छे से हो गया।",
+          "stock_queries": [
+            "regretful animal",
+            "thinking fox"
+          ],
+          "image_prompts": [
+            "bright orange fox looking down with a remorseful expression and drooping fluffy tail",
+            "tall white graceful crane placing a gentle wing on the fox shoulder to comfort her"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "सारस ने हँसकर कहा कि हमें हमेशा दूसरों के साथ अच्छा व्यवहार करना चाहिए।",
+          "stock_queries": [
+            "friendly crane",
+            "forest friends"
+          ],
+          "image_prompts": [
+            "tall white graceful crane smiling warmly while talking to the fox in the cozy room",
+            "bright orange fox smiling happily and hugging the crane as true friends forever"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        }
+      ],
+      "narration": "सारस ने बहुत ही प्यार से स्वादिष्ट सूप एक लंबी सुराही में परोसा। सारस ने अपनी लंबी चोंच उस सुराही में डालकर आसानी से सारा सूप पी लिया। लोमड़ी का मुंह चौड़ा था और वह उस तंग सुराही के अंदर नहीं पहुंच पाई। तभी लोमड़ी को अपनी पिछली गलती का पूरा अहसास बहुत अच्छे से हो गया। सारस ने हँसकर कहा कि हमें हमेशा दूसरों के साथ अच्छा व्यवहार करना चाहिए।"
+    },
+    {
+      "beats": [
+        {
+          "text": "प्यारे बच्चों, लोमड़ी की ऐसी चालाकी भरी हरकत देखकर सारस बहुत उदास हो गई थी।",
+          "stock_queries": [
+            "sad crane",
+            "orange fox"
+          ],
+          "image_prompts": [
+            "tall white graceful crane with a long beak looking sad by the flat dish",
+            "bright orange fox smiling slyly near a shallow plate of soup"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "लेकिन समझदार सारस ने सोचा कि वह लोमड़ी को बहुत ही प्यार से समझाएगी।",
+          "stock_queries": [
+            "smart crane",
+            "forest animals"
+          ],
+          "image_prompts": [
+            "tall white graceful crane thinking with big kind eyes in a green forest",
+            "bright orange fox with fluffy tail sitting near tall green trees"
+          ],
+          "characters_in_scene": [
+            "Crane"
+          ]
+        },
+        {
+          "text": "अगले दिन जब लोमड़ी सारस के घर पहुँची तो वहाँ बहुत ही खुशबू आ रही थी।",
+          "stock_queries": [
+            "cozy bird nest",
+            "forest home"
+          ],
+          "image_prompts": [
+            "bright orange fox arriving happily at a cozy house made of twigs and leaves",
+            "tall white graceful crane welcoming the fox with a warm friendly smile"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "सारस ने अपनी रसोई से एक सुंदर और लंबी सी सुराही बाहर निकाली।",
+          "stock_queries": [
+            "tall jug",
+            "kitchen table"
+          ],
+          "image_prompts": [
+            "tall white graceful crane holding a long narrow ceramic jug with its beak",
+            "bright orange fox looking curiously at the tall narrow jug on the wooden table"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने सुराही को देखकर सोचा कि इसमें तो मेरा मुंह बिल्कुल भी नहीं जाएगा।",
+          "stock_queries": [
+            "confused fox",
+            "narrow bottle"
+          ],
+          "image_prompts": [
+            "bright orange fox with big kind eyes looking confused at a tall narrow pitcher",
+            "tall white graceful crane standing gracefully next to the tall ceramic container"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        }
+      ],
+      "narration": "प्यारे बच्चों, लोमड़ी की ऐसी चालाकी भरी हरकत देखकर सारस बहुत उदास हो गई थी। लेकिन समझदार सारस ने सोचा कि वह लोमड़ी को बहुत ही प्यार से समझाएगी। अगले दिन जब लोमड़ी सारस के घर पहुँची तो वहाँ बहुत ही खुशबू आ रही थी। सारस ने अपनी रसोई से एक सुंदर और लंबी सी सुराही बाहर निकाली। लोमड़ी ने सुराही को देखकर सोचा कि इसमें तो मेरा मुंह बिल्कुल भी नहीं जाएगा।"
+    },
+    {
+      "beats": [
+        {
+          "text": "नमस्ते मेरे प्यारे बच्चों, आज दादी माँ आपको सुनाएंगी चालाक लोमड़ी और सारस की कहानी।",
+          "stock_queries": [
+            "sunny forest",
+            "friendly grandma"
+          ],
+          "image_prompts": [
+            "a kind elderly indian grandmother sitting on a chair in a lush garden, soft warm light",
+            "a friendly orange fox and a white crane smiling near a forest pond, hand-painted style"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "क्या आप जानते हो, अगर हम किसी के साथ गलत करेंगे तो हमारे साथ भी वैसा ही होगा?",
+          "stock_queries": [
+            "curious child",
+            "sunny park"
+          ],
+          "image_prompts": [
+            "a group of happy children sitting on grass listening to a story, soft colors",
+            "a curious little child looking at a forest pond, sunlight filtering through trees"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "एक बहुत सुंदर जंगल था और वहां एक चालाक लोमड़ी और एक समझदार सारस रहते थे।",
+          "stock_queries": [
+            "green forest",
+            "sparkling pond"
+          ],
+          "image_prompts": [
+            "a beautiful lush green forest with tall trees and a sparkling blue pond, soft sunlight",
+            "the orange fox and white crane standing together by the pond looking happy"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने एक दिन सारस को अपने घर पर सूप पीने के लिए बुलाया।",
+          "stock_queries": [
+            "fox house",
+            "forest home"
+          ],
+          "image_prompts": [
+            "a cozy little house made of wood in the forest, bright and cheerful surroundings",
+            "the orange fox inviting the white crane to his cozy den, sunny afternoon mood"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने सूप को एक बहुत ही चपटी और फैली हुई थाली में परोसा।",
+          "stock_queries": [
+            "shallow bowl",
+            "soup meal"
+          ],
+          "image_prompts": [
+            "a wide shallow plate filled with vegetable soup on a wooden table, soft pastel background",
+            "the orange fox happily lapping up the soup from a wide dish, cozy atmosphere"
+          ],
+          "characters_in_scene": [
+            "Fox"
+          ]
+        },
+        {
+          "text": "बेचारी सारस की लंबी चोंच उस थाली में नहीं जा पाई और वह सूप नहीं पी सकी।",
+          "stock_queries": [
+            "sad bird",
+            "empty plate"
+          ],
+          "image_prompts": [
+            "the white crane trying to eat from the shallow dish with her long beak, looking sad",
+            "the white crane feeling hungry while the orange fox finishes his bowl, soft lighting"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "सारस ने बुरा नहीं माना, बल्कि उसने लोमड़ी को अपने घर खाना खाने के लिए आमंत्रित किया।",
+          "stock_queries": [
+            "forest path",
+            "kind bird"
+          ],
+          "image_prompts": [
+            "the white crane walking in the forest, looking kind and wise, bright meadow",
+            "the white crane politely talking to the fox, inviting him to her home"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "इस बार सारस ने सूप को एक लंबे और पतले सुराहीदार बर्तन में परोसा।",
+          "stock_queries": [
+            "narrow jar",
+            "fish soup"
+          ],
+          "image_prompts": [
+            "a tall narrow glass jar filled with soup, sitting on a round wooden table",
+            "the white crane preparing a delicious meal in a tall jar, cozy home interior"
+          ],
+          "characters_in_scene": [
+            "Crane"
+          ]
+        },
+        {
+          "text": "सारस ने आसानी से अपनी लंबी चोंच डालकर मजे से सूप पी लिया।",
+          "stock_queries": [
+            "bird drinking",
+            "happy animal"
+          ],
+          "image_prompts": [
+            "the white crane happily drinking soup from the tall jar with her long beak",
+            "the white crane looking satisfied and full after her meal, warm sunlight"
+          ],
+          "characters_in_scene": [
+            "Crane"
+          ]
+        },
+        {
+          "text": "लोमड़ी का मुंह चौड़ा था, इसलिए वह सूप तक नहीं पहुँच पाई और उदास हो गई।",
+          "stock_queries": [
+            "fox face",
+            "empty jar"
+          ],
+          "image_prompts": [
+            "the orange fox looking at the tall jar, unable to reach the soup, feeling sorry",
+            "the orange fox sitting next to the tall jar, realizing his mistake, soft colors"
+          ],
+          "characters_in_scene": [
+            "Fox"
+          ]
+        },
+        {
+          "text": "सारस ने प्यार से समझाया कि हमें दूसरों के साथ वैसा ही व्यवहार करना चाहिए जैसा हम खुद चाहते हैं।",
+          "stock_queries": [
+            "forest talk",
+            "friendly animals"
+          ],
+          "image_prompts": [
+            "the white crane speaking gently to the orange fox, teaching him a lesson, bright meadow",
+            "the orange fox nodding his head in agreement, learning to be kind, soft pastel style"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "लोमड़ी को अपनी गलती समझ आ गई और वह दोनों फिर से अच्छे दोस्त बन गए।",
+          "stock_queries": [
+            "happy friends",
+            "forest afternoon"
+          ],
+          "image_prompts": [
+            "the orange fox and white crane laughing and playing together near the pond",
+            "a beautiful sunny day in the forest with the two friends being happy and kind"
+          ],
+          "characters_in_scene": [
+            "Fox",
+            "Crane"
+          ]
+        },
+        {
+          "text": "तो बच्चों, आज की कहानी की सीख यह है कि आप जैसा दूसरों के साथ करोगे, वैसा ही फल आपको मिलेगा।",
+          "stock_queries": [
+            "grandma smiling",
+            "sunny day"
+          ],
+          "image_prompts": [
+            "the kind grandmother smiling at the camera, gentle and loving expression",
+            "an illustration of the fox and crane sharing a meal happily together, warm colors"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "अब जल्दी से सो जाओ मेरे प्यारे बच्चों। कल फिर मिलेंगे, दादी माँ के चैनल को सब्सक्राइब करना मत भूलना।",
+          "stock_queries": [
+            "sleeping child",
+            "night moon"
+          ],
+          "image_prompts": [
+            "a peaceful illustration of a starry night sky with a gentle moon",
+            "the kind grandmother waving goodbye with a loving smile, pastel bedroom background"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "नमस्ते मेरे प्यारे बच्चों, आज दादी माँ आपको सुनाएंगी चालाक लोमड़ी और सारस की कहानी। क्या आप जानते हो, अगर हम किसी के साथ गलत करेंगे तो हमारे साथ भी वैसा ही होगा? एक बहुत सुंदर जंगल था और वहां एक चालाक लोमड़ी और एक समझदार सारस रहते थे। लोमड़ी ने एक दिन सारस को अपने घर पर सूप पीने के लिए बुलाया। लोमड़ी ने सूप को एक बहुत ही चपटी और फैली हुई थाली में परोसा। बेचारी सारस की लंबी चोंच उस थाली में नहीं जा पाई और वह सूप नहीं पी सकी। सारस ने बुरा नहीं माना, बल्कि उसने लोमड़ी को अपने घर खाना खाने के लिए आमंत्रित किया। इस बार सारस ने सूप को एक लंबे और पतले सुराहीदार बर्तन में परोसा। सारस ने आसानी से अपनी लंबी चोंच डालकर मजे से सूप पी लिया। लोमड़ी का मुंह चौड़ा था, इसलिए वह सूप तक नहीं पहुँच पाई और उदास हो गई। सारस ने प्यार से समझाया कि हमें दूसरों के साथ वैसा ही व्यवहार करना चाहिए जैसा हम खुद चाहते हैं। लोमड़ी को अपनी गलती समझ आ गई और वह दोनों फिर से अच्छे दोस्त बन गए। तो बच्चों, आज की कहानी की सीख यह है कि आप जैसा दूसरों के साथ करोगे, वैसा ही फल आपको मिलेगा। अब जल्दी से सो जाओ मेरे प्यारे बच्चों। कल फिर मिलेंगे, दादी माँ के चैनल को सब्सक्राइब करना मत भूलना।"
+    }
+  ],
+  "movie": "The Fox and the Crane",
+  "kind": "long"
+}
