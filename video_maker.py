@@ -7,7 +7,7 @@ import subprocess
 
 import imageio_ffmpeg
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, features
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
 from moviepy.editor import (
     AudioFileClip,
     CompositeAudioClip,
@@ -167,13 +167,14 @@ def _fit_video(path, size, duration):
 
 def _image_clip(path, size, duration):
     W, H = size
-    zoom = 1.15
+    zoom = 1.06  # less zoom keeps faces sharp
     big_w, big_h = int(W * zoom), int(H * zoom)
     img = Image.open(path).convert("RGB")
     scale = max(big_w / img.width, big_h / img.height)
     img = img.resize(
         (int(img.width * scale) + 1, int(img.height * scale) + 1), Image.LANCZOS
     )
+    img = img.filter(ImageFilter.UnsharpMask(radius=1.5, percent=70, threshold=3))
     left = (img.width - big_w) // 2
     top = (img.height - big_h) // 2
     arr = np.array(img.crop((left, top, left + big_w, top + big_h)))
@@ -382,7 +383,7 @@ def make_video(scenes, voice_data, kind="long", mood=""):
             audio=False,
             preset="veryfast",
             threads=4,
-            ffmpeg_params=["-pix_fmt", "yuv420p", "-crf", "23"],
+            ffmpeg_params=["-pix_fmt", "yuv420p", "-crf", "20"],
             logger=None,
         )
         group_files.append(path)
