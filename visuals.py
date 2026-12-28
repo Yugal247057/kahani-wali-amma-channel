@@ -244,7 +244,9 @@ _ai_state = {"last_call": 0.0, "fails": 0, "disabled": False, "made": 0}
 
 
 def _ai_request(prompt, size, seed):
-    full = urllib.parse.quote(prompt + STYLE)
+    full = urllib.parse.quote(
+        "flat 2D cartoon drawing for small children: " + prompt + STYLE
+    )
     key = os.getenv("POLLINATIONS_API_KEY", "")
     if key:
         url = (
@@ -259,10 +261,10 @@ def _ai_request(prompt, size, seed):
     return url, {}, False
 
 
-def get_ai_image(prompt, size, out_path, seed=None, tries=2):
+def get_ai_image(prompt, size, out_path, seed=None, tries=5):
     if _ai_state["disabled"]:
         return None
-    if _ai_state["made"] >= getattr(config, "MAX_AI_IMAGES", 70):
+    if _ai_state["made"] >= max(getattr(config, "MAX_AI_IMAGES", 0), 120):
         return None
     seed = seed or random.randint(1, 1_000_000)
 
@@ -279,6 +281,10 @@ def get_ai_image(prompt, size, out_path, seed=None, tries=2):
             if r.status_code == 200 and ctype.startswith("image"):
                 out_path.write_bytes(r.content)
                 Image.open(out_path).verify()
+                if not has_key:  # cut off the watermark strip
+                    img = Image.open(out_path).convert("RGB")
+                    w, h = img.size
+                    img.crop((0, 0, w, int(h * 0.93))).save(out_path, quality=94)
                 _ai_state["made"] += 1
                 _ai_state["fails"] = 0
                 return out_path
@@ -288,17 +294,13 @@ def get_ai_image(prompt, size, out_path, seed=None, tries=2):
                     delay = float(r.headers.get("Retry-After", 20))
                 except ValueError:
                     delay = 20
-                if delay > 45:
-                    break
+                delay = min(delay, 60)
                 time.sleep(delay + 1)
         except Exception as e:
             print(f"AI image attempt {attempt + 1} failed: {e}")
         seed = random.randint(1, 1_000_000)
 
-    _ai_state["fails"] += 1
-    if _ai_state["fails"] >= 4:
-        _ai_state["disabled"] = True
-        print("AI image server keeps refusing: using stock drawings for the rest of this run")
+    time.sleep(30)
     return None
 
 
@@ -337,12 +339,6 @@ def make_thumbnail_background(script, out_path=None):
             print(f"Thumbnail candidate {i + 1} score: {score:.1f}")
             if score > best_score:
                 best, best_score = cand, score
-    if best is None:
-        cand = config.ASSETS_DIR / "thumbnail_photo.jpg"
-        for q in ("green forest", "sunny village", "colorful sky"):
-            if get_stock_photo(q, (1280, 720), cand):
-                best = cand
-                break
     if best is None:
         return make_placeholder((1280, 720), out_path)
     Image.open(best).convert("RGB").save(out_path, quality=92)
@@ -398,6 +394,7 @@ def build_visuals(script, voice_data, kind="long"):
     scenes = []
     counter = 0
     last_good = None
+    sources = []
 
     for seg, vd in zip(script["segments"], voice_data):
         beats = _beats_of(seg)
@@ -407,7 +404,7 @@ def build_visuals(script, voice_data, kind="long"):
 
         for beat, w in zip(beats, weights):
             beat_dur = vd["duration"] * w / total_w
-            count = max(1, round(beat_dur / config.SCENE_SECONDS))
+            count = max(1, round(beat_dur / 4.5))
             each = beat_dur / count
             stock_queries = beat.get("stock_queries") or ["cartoon forest"]
             image_prompts = beat.get("image_prompts") or [beat["text"]]
@@ -415,13 +412,6 @@ def build_visuals(script, voice_data, kind="long"):
 
             for k in range(count):
                 path, media_type, source = None, None, ""
-
-                # 1) a clip ONLY if it really shows this scene's animal
-                clip_path = folder / f"scene_{counter:03d}.mp4"
-                animal = _animal_in(image_prompts[k % len(image_prompts)])
-                if animal and counter % 3 == 1:
-                    if get_animal_clip(animal, clip_path):
-                        path, media_type, source = clip_path, "video", "clip " + animal
 
                 # 2) otherwise: a picture drawn for this scene
                 if path is None:
@@ -434,14 +424,10 @@ def build_visuals(script, voice_data, kind="long"):
                             path, media_type, source = img_path, "image", "gemini face"
                         else:
                             prompt += ", " + "; ".join(looks[n] for n in names)
-                            seed = _seed_for(names[0])
+                            seed = _seed_for(names[0]) + k  # new picture each time
 
                     if path is None and get_ai_image(prompt, size, img_path, seed=seed):
                         path, media_type, source = img_path, "image", "ai image"
-                    if path is None:
-                        q = stock_queries[k % len(stock_queries)]
-                        if get_stock_photo(q, size, img_path):
-                            path, media_type, source = img_path, "image", "drawing"
 
                 if path is None and last_good:
                     media_type, path = last_good
@@ -457,8 +443,15 @@ def build_visuals(script, voice_data, kind="long"):
                     {"type": media_type, "path": str(path), "start": t, "duration": each}
                 )
                 t += each
+                sources.append(source)
                 counter += 1
                 print(f"Scene {counter}: {media_type} ({source})")
+
+    bad = sum(1 for n in sources if n in ("reused", "placeholder"))
+    if bad > len(scenes) * 0.2:
+        raise RuntimeError(
+            f"{bad} of {len(scenes)} scenes have no new picture: video not made"
+        )
 
     clips = sum(1 for sc in scenes if sc["type"] == "video")
     print(f"Visuals done: {clips} video clips out of {len(scenes)} scenes")
