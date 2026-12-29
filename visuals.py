@@ -270,7 +270,7 @@ def _cf_keys():
     )
 
 
-def _cf_image(prompt, size, out_path, seed, tries):
+def _cf_image(prompt, size, out_path, tries):
     """Cloudflare FLUX: makes a square picture, cut here to the video shape."""
     account, token = _cf_keys()
     url = (
@@ -287,7 +287,7 @@ def _cf_image(prompt, size, out_path, seed, tries):
             r = requests.post(
                 url,
                 headers={"Authorization": f"Bearer {token}"},
-                json={"prompt": text, "steps": 6, "seed": seed},
+                json={"prompt": text, "steps": 6},
                 timeout=120,
             )
             if r.status_code == 200:
@@ -298,7 +298,6 @@ def _cf_image(prompt, size, out_path, seed, tries):
             print(f"Cloudflare image attempt {attempt + 1}: {r.status_code} {r.text[:200]}")
         except Exception as e:
             print(f"Cloudflare image attempt {attempt + 1} failed: {e}")
-        seed = random.randint(1, 1_000_000)
         time.sleep(5)
     return None
 
@@ -310,7 +309,7 @@ def get_ai_image(prompt, size, out_path, seed=None, tries=5):
         return None
     seed = seed or random.randint(1, 1_000_000)
     if all(_cf_keys()):
-        if _cf_image(prompt, size, out_path, seed, tries):
+        if _cf_image(prompt, size, out_path, tries):
             _ai_state["made"] += 1
             return out_path
         return None
