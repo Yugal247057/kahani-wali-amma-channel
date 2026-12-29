@@ -1,4 +1,6 @@
+import base64
 import hashlib
+import io
 import math
 import os
 import random
@@ -7,7 +9,7 @@ import time
 import urllib.parse
 
 import requests
-from PIL import Image, ImageDraw, ImageStat
+from PIL import Image, ImageDraw, ImageOps, ImageStat
 
 import config
 import coverr
@@ -261,12 +263,57 @@ def _ai_request(prompt, size, seed):
     return url, {}, False
 
 
+def _cf_keys():
+    return (
+        os.getenv("CF_ACCOUNT_ID", "").strip(),
+        os.getenv("CF_API_TOKEN", "").strip(),
+    )
+
+
+def _cf_image(prompt, size, out_path, seed, tries):
+    """Cloudflare FLUX: makes a square picture, cut here to the video shape."""
+    account, token = _cf_keys()
+    url = (
+        f"https://api.cloudflare.com/client/v4/accounts/{account}"
+        "/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    )
+    text = (
+        "2D cartoon for small children, bold clean outlines, flat bright colours, "
+        "sharp focus, clear face with two matching eyes, subject in the centre "
+        "with space around it, no text. " + prompt
+    )[:2000]
+    for attempt in range(tries):
+        try:
+            r = requests.post(
+                url,
+                headers={"Authorization": f"Bearer {token}"},
+                json={"prompt": text, "steps": 6, "seed": seed},
+                timeout=120,
+            )
+            if r.status_code == 200:
+                data = base64.b64decode(r.json()["result"]["image"])
+                img = Image.open(io.BytesIO(data)).convert("RGB")
+                ImageOps.fit(img, size, Image.LANCZOS).save(out_path, quality=94)
+                return out_path
+            print(f"Cloudflare image attempt {attempt + 1}: {r.status_code} {r.text[:200]}")
+        except Exception as e:
+            print(f"Cloudflare image attempt {attempt + 1} failed: {e}")
+        seed = random.randint(1, 1_000_000)
+        time.sleep(5)
+    return None
+
+
 def get_ai_image(prompt, size, out_path, seed=None, tries=5):
     if _ai_state["disabled"]:
         return None
     if _ai_state["made"] >= max(getattr(config, "MAX_AI_IMAGES", 0), 120):
         return None
     seed = seed or random.randint(1, 1_000_000)
+    if all(_cf_keys()):
+        if _cf_image(prompt, size, out_path, seed, tries):
+            _ai_state["made"] += 1
+            return out_path
+        return None
 
     for attempt in range(tries):
         url, headers, has_key = _ai_request(prompt, size, seed)
@@ -420,7 +467,7 @@ def build_visuals(script, voice_data, kind="long"):
                     seed = None
 
                     if names:
-                        if _face_scene(prompt, names, looks, size, img_path):
+                        if not all(_cf_keys()) and _face_scene(prompt, names, looks, size, img_path):
                             path, media_type, source = img_path, "image", "gemini face"
                         else:
                             prompt += ", " + "; ".join(looks[n] for n in names)
