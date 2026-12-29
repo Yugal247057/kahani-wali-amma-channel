@@ -1,0 +1,158 @@
+{
+  "title": "चतुर लोमड़ी और समझदार कौआ | हिंदी कहानी",
+  "description": "मेरे प्यारे बच्चों आज कहानी वाली अम्मा सुनाएंगी चतुर लोमड़ी और समझदार कौआ की एक प्यारी सी सीख भरी कहानी। सुनो और सीखो कि झूठी तारीफ से कैसे बचना चाहिए। More bedtime stories and moral tales are waiting on the channel for you.\n\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "kahani wali amma",
+    "kids stories hindi",
+    "crow and fox story",
+    "moral stories in hindi",
+    "choti kahani",
+    "animated stories hindi",
+    "hindi fairy tales"
+  ],
+  "thumbnail_prompt": "bright colourful storybook illustration of a friendly black crow on a tree branch on the right side, empty soft pastel space on the left, happy mood, no text",
+  "thumbnail_hook": "CLEVER FOX",
+  "thumbnail_hook_hi": "चतुर लोमड़ी",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Kalu Crow",
+      "look": "small glossy black crow with bright friendly eyes and a gentle beak"
+    },
+    {
+      "name": "Chatur Fox",
+      "look": "friendly orange fox with fluffy tail, soft fur and big kind eyes"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "मेरे प्यारे बच्चों सुनो ना चतुर लोमड़ी और समझदार कौआ की यह प्यारी कहानी।",
+          "stock_queries": [
+            "green forest",
+            "sunny trees"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a lush green forest with tall mango trees, soft pastel colours",
+            "gentle sunlight filtering through leafy branches in a peaceful green forest, friendly atmosphere"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "एक हरे भरे पेड़ पर बैठे काले कौए को मिला पनीर का एक स्वादिष्ट टुकड़ा।",
+          "stock_queries": [
+            "mango tree",
+            "green leaves"
+          ],
+          "image_prompts": [
+            "small glossy black crow with bright friendly eyes sitting on a high leafy mango tree branch holding a piece of cheese",
+            "close up of a friendly black crow resting peacefully on a green branch in soft morning light"
+          ],
+          "characters_in_scene": [
+            "Kalu Crow"
+          ]
+        },
+        {
+          "text": "तभी चालाक लोमड़ी वहां आई और मीठी मीठी बातों से कौए की तारीफ करने लगी।",
+          "stock_queries": [
+            "friendly fox",
+            "forest ground"
+          ],
+          "image_prompts": [
+            "friendly orange fox with fluffy tail sitting beneath a leafy tree looking up with a warm smile",
+            "cute orange fox looking up at the tree with big kind eyes and a happy expression"
+          ],
+          "characters_in_scene": [
+            "Chatur Fox"
+          ]
+        }
+      ],
+      "narration": "मेरे प्यारे बच्चों सुनो ना चतुर लोमड़ी और समझदार कौआ की यह प्यारी कहानी। एक हरे भरे पेड़ पर बैठे काले कौए को मिला पनीर का एक स्वादिष्ट टुकड़ा। तभी चालाक लोमड़ी वहां आई और मीठी मीठी बातों से कौए की तारीफ करने लगी।"
+    },
+    {
+      "beats": [
+        {
+          "text": "लोमड़ी बोली तुम्हारा गाना तो बहुत मीठा है एक प्यारा सा गीत सुनाओ ना।",
+          "stock_queries": [
+            "sunlit forest",
+            "cute animals"
+          ],
+          "image_prompts": [
+            "friendly orange fox talking politely under a leafy tree with a sweet smile and happy posture",
+            "soft pastel illustration of a cheerful forest scene with warm golden sunlight on the grass"
+          ],
+          "characters_in_scene": [
+            "Chatur Fox"
+          ]
+        },
+        {
+          "text": "कौआ अपनी तारीफ सुनकर खुश हो गया और जैसे ही कांव कांव करने मुंह खोला।",
+          "stock_queries": [
+            "bird singing",
+            "tree branch"
+          ],
+          "image_prompts": [
+            "small glossy black crow opening its beak wide to sing happily on a leafy mango tree branch",
+            "friendly black crow looking proud and excited while opening its beak in the sunlight"
+          ],
+          "characters_in_scene": [
+            "Kalu Crow"
+          ]
+        },
+        {
+          "text": "पनीर का टुकड़ा नीचे गिर गया और चालाक लोमड़ी उसे झटपट खाकर खुश हो गई।",
+          "stock_queries": [
+            "forest floor",
+            "happy fox"
+          ],
+          "image_prompts": [
+            "friendly orange fox catching a falling piece of cheese neatly on the soft green grass",
+            "cute orange fox smiling happily after eating the treat in a bright sunny forest"
+          ],
+          "characters_in_scene": [
+            "Chatur Fox"
+          ]
+        }
+      ],
+      "narration": "लोमड़ी बोली तुम्हारा गाना तो बहुत मीठा है एक प्यारा सा गीत सुनाओ ना। कौआ अपनी तारीफ सुनकर खुश हो गया और जैसे ही कांव कांव करने मुंह खोला। पनीर का टुकड़ा नीचे गिर गया और चालाक लोमड़ी उसे झटपट खाकर खुश हो गई।"
+    },
+    {
+      "beats": [
+        {
+          "text": "तो मेरे बच्चों सीख यह मिलती है कि झूठी तारीफ करने वालों से हमेशा सावधान रहो।",
+          "stock_queries": [
+            "peaceful nature",
+            "happy forest"
+          ],
+          "image_prompts": [
+            "small glossy black crow sitting wisely on a green mango tree branch looking thoughtful and calm",
+            "bright and peaceful storybook forest with soft pastel flowers and gentle warm sunlight"
+          ],
+          "characters_in_scene": [
+            "Kalu Crow"
+          ]
+        },
+        {
+          "text": "अम्मा की ऐसी ही और भी प्यारी कहानियां हमारे चैनल पर रोज़ मिलती हैं।",
+          "stock_queries": [
+            "cute cartoon",
+            "story background"
+          ],
+          "image_prompts": [
+            "friendly cartoon animals in a safe and happy green forest surrounded by colourful wildflowers",
+            "soft pastel illustration of a magical storybook forest with warm glowing light and butterflies"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "तो मेरे बच्चों सीख यह मिलती है कि झूठी तारीफ करने वालों से हमेशा सावधान रहो। अम्मा की ऐसी ही और भी प्यारी कहानियां हमारे चैनल पर रोज़ मिलती हैं।"
+    }
+  ],
+  "movie": "The Crow and the Clever Fox",
+  "kind": "short"
+}

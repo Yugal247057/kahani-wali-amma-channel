@@ -1,0 +1,536 @@
+{
+  "title": "चतुर लोमड़ी और समझदार कौवा | हिंदी कहानी",
+  "description": "मेरे प्यारे बच्चों के लिए कहानी वाली अम्मा की एक और प्यारी सी नीतिकथा। जानिए कैसे एक चतुर लोमड़ी ने कौवे को अपनी मीठी बातों में फंसा लिया और इससे हमें क्या सीख मिलती है। \nप्यारी दादी माँ की आवाज़ में सोने के समय की सुंदर और शांत कहानियां। \nListen to this lovely bedtime moral story for kids in Hindi told by Kahani Wali Amma.\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "kahani wali amma",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "crow and fox story",
+    "kids stories in hindi",
+    "chatur lomdi",
+    "samajhdar kauwa",
+    "neeti katha",
+    "bedtime moral stories",
+    "stories for children",
+    "hindi moral stories"
+  ],
+  "thumbnail_prompt": "bright hand painted children storybook illustration showing a glossy black crow on a tree branch holding a piece of cheese on the right side, empty soft pastel green space on the left, warm morning sunlight, friendly cartoon animals, no text",
+  "thumbnail_hook": "THE CLEVER FOX",
+  "thumbnail_hook_hi": "चतुर लोमड़ी",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Wise Crow",
+      "look": "small glossy black crow with bright friendly eyes and a gentle beak"
+    },
+    {
+      "name": "Clever Fox",
+      "look": "friendly orange fox with a bushy tail and a sly cheerful smile"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "लोमड़ी ने अपनी चालाकी भरी चाल चलते हुए कौवे से एक मीठा सा सवाल पूछा।",
+          "stock_queries": [
+            "fox talking",
+            "curious fox"
+          ],
+          "image_prompts": [
+            "friendly orange fox with a bushy tail looking up curiously under a large mango tree",
+            "close up of a sly cheerful smile on a bright orange fox face in a sunny forest"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "चालाक लोमड़ी ने कहा कि मैंने सुना है तुम्हारी आवाज कोकिल से भी ज्यादा प्यारी है।",
+          "stock_queries": [
+            "forest singing",
+            "bird on tree branch"
+          ],
+          "image_prompts": [
+            "small glossy black crow sitting comfortably on a high green leaf branch of mango tree",
+            "bright sun rays filtering through dense green leaves onto a happy black crow"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "कौवे ने मन ही मन सोचा कि आज तो मेरी तारीफ पूरे जंगल में हो रही है।",
+          "stock_queries": [
+            "proud bird",
+            "happy crow"
+          ],
+          "image_prompts": [
+            "small glossy black crow with bright friendly eyes looking proud and pleased with itself",
+            "side view of a cute black crow holding cheese securely in its gentle beak"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने अपनी बात को आगे बढ़ाते हुए कहा कि बस एक बार थोड़ा सा गाकर सुना दो।",
+          "stock_queries": [
+            "flattering animal",
+            "sily fox"
+          ],
+          "image_prompts": [
+            "friendly orange fox opening paws gently while looking up with flattering expression",
+            "wide shot of orange fox standing near tree roots looking eagerly at the branches"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "भोला कौवा लोमड़ी की चिकनी-चुपड़ी बातों में पूरी तरह से आ गया और उसे सच मान बैठा।",
+          "stock_queries": [
+            "innocent crow",
+            "forest wildlife"
+          ],
+          "image_prompts": [
+            "small glossy black crow tilting its head in sweet confusion, storybook illustration",
+            "delicate yellow cheese piece shining in the beak of a small black crow"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        }
+      ],
+      "narration": "लोमड़ी ने अपनी चालाकी भरी चाल चलते हुए कौवे से एक मीठा सा सवाल पूछा। चालाक लोमड़ी ने कहा कि मैंने सुना है तुम्हारी आवाज कोकिल से भी ज्यादा प्यारी है। कौवे ने मन ही मन सोचा कि आज तो मेरी तारीफ पूरे जंगल में हो रही है। लोमड़ी ने अपनी बात को आगे बढ़ाते हुए कहा कि बस एक बार थोड़ा सा गाकर सुना दो। भोला कौवा लोमड़ी की चिकनी-चुपड़ी बातों में पूरी तरह से आ गया और उसे सच मान बैठा।"
+    },
+    {
+      "beats": [
+        {
+          "text": "कौवे ने यह बिल्कुल नहीं सोचा कि लोमड़ी का असल मकसद सिर्फ पनीर का टुकड़ा पाना है।",
+          "stock_queries": [
+            "smart fox",
+            "clever animal"
+          ],
+          "image_prompts": [
+            "friendly orange fox smiling slyly while waiting patiently under the green leafy tree",
+            "close up of bright orange fox eyes gleaming with excitement and cleverness"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "अपनी तारीफ सुनकर खुशी से फूले हुए कौवे ने तुरंत गाना गाने की पूरी तैयारी कर ली।",
+          "stock_queries": [
+            "singing bird",
+            "open beak crow"
+          ],
+          "image_prompts": [
+            "small glossy black crow opening its beak wide to sing a loud song happily",
+            "cheese piece slipping slightly from the beak of an excited black crow"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "जैसे ही कौवे ने अपनी चोंच खोली, वह स्वादिष्ट पनीर का टुकड़ा सीधे नीचे जमीन पर आ गिरा।",
+          "stock_queries": [
+            "falling food",
+            "forest floor"
+          ],
+          "image_prompts": [
+            "yellow piece of cheese falling through the air from the high tree branches",
+            "small glossy black crow looking down in sudden shock from its high branch"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "चालाक लोमड़ी ने हवा में ही छलांग लगाकर उस मजेदार पनीर के टुकड़े को झट से पकड़ लिया।",
+          "stock_queries": [
+            "fox jumping",
+            "catching food"
+          ],
+          "image_prompts": [
+            "friendly orange fox leaping happily in the air to catch the falling cheese piece",
+            "bright orange fox landing gracefully on the green grass with the cheese in mouth"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "पनीर मिलते ही लोमड़ी जोर-जोर से हंसने लगी और वहां से तुरंत नौ दो ग्यारह हो गई।",
+          "stock_queries": [
+            "running fox",
+            "laughing animal"
+          ],
+          "image_prompts": [
+            "friendly orange fox running away into the deep green forest with a cheerful smile",
+            "small glossy black crow sitting sadly on the branch watching the fox escape"
+          ],
+          "characters_in_scene": [
+            "Wise Crow",
+            "Clever Fox"
+          ]
+        }
+      ],
+      "narration": "कौवे ने यह बिल्कुल नहीं सोचा कि लोमड़ी का असल मकसद सिर्फ पनीर का टुकड़ा पाना है। अपनी तारीफ सुनकर खुशी से फूले हुए कौवे ने तुरंत गाना गाने की पूरी तैयारी कर ली। जैसे ही कौवे ने अपनी चोंच खोली, वह स्वादिष्ट पनीर का टुकड़ा सीधे नीचे जमीन पर आ गिरा। चालाक लोमड़ी ने हवा में ही छलांग लगाकर उस मजेदार पनीर के टुकड़े को झट से पकड़ लिया। पनीर मिलते ही लोमड़ी जोर-जोर से हंसने लगी और वहां से तुरंत नौ दो ग्यारह हो गई।"
+    },
+    {
+      "beats": [
+        {
+          "text": "कौवे ने अपनी सूझबूझ से लोमड़ी की हर एक बात को बहुत ध्यान से सुना।",
+          "stock_queries": [
+            "crow listening",
+            "fox talking"
+          ],
+          "image_prompts": [
+            "small glossy black crow with bright friendly eyes sitting on a green branch listening carefully",
+            "friendly orange fox with a bushy tail looking up and smiling slyly at the tree"
+          ],
+          "characters_in_scene": [
+            "Wise Crow",
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "पेड़ की छांव में बैठी लोमड़ी ने अपनी चालाकी भरी निगाहों से ऊपर देखा।",
+          "stock_queries": [
+            "fox under tree",
+            "forest shade"
+          ],
+          "image_prompts": [
+            "friendly orange fox looking up from under a large mango tree in the forest",
+            "sunny forest floor with green grass and shadows of big tree branches"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "भोले कौवे को लगा कि शायद आज सचमुच उसकी प्रशंसा हो रही है।",
+          "stock_queries": [
+            "happy crow",
+            "bird on tree"
+          ],
+          "image_prompts": [
+            "small glossy black crow looking proud and happy holding white cheese in beak",
+            "close up of glossy black crow with bright friendly eyes on green leaves"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने अपनी पूंछ हिलाते हुए एक बार फिर से मीठी आवाज निकाली।",
+          "stock_queries": [
+            "fox tail wagging",
+            "sly fox"
+          ],
+          "image_prompts": [
+            "friendly orange fox with a bushy tail wagging happily while looking up",
+            "orange fox smiling slyly with bright eyes under the green mango tree"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "कौवे ने पनीर के टुकड़े को अपनी चोंच में और अधिक कसकर पकड़ लिया।",
+          "stock_queries": [
+            "crow holding food",
+            "bird beak"
+          ],
+          "image_prompts": [
+            "small glossy black crow holding yellow cheese tightly in its gentle beak",
+            "close up of black crow feathers shining in the warm golden sunlight"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        }
+      ],
+      "narration": "कौवे ने अपनी सूझबूझ से लोमड़ी की हर एक बात को बहुत ध्यान से सुना। पेड़ की छांव में बैठी लोमड़ी ने अपनी चालाकी भरी निगाहों से ऊपर देखा। भोले कौवे को लगा कि शायद आज सचमुच उसकी प्रशंसा हो रही है। लोमड़ी ने अपनी पूंछ हिलाते हुए एक बार फिर से मीठी आवाज निकाली। कौवे ने पनीर के टुकड़े को अपनी चोंच में और अधिक कसकर पकड़ लिया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "चालाक लोमड़ी समझ चुकी थी कि अब कौवा उसकी बातों में आने ही वाला है।",
+          "stock_queries": [
+            "cunning fox",
+            "fox smiling"
+          ],
+          "image_prompts": [
+            "friendly orange fox planning something with a clever smile and bright eyes",
+            "orange fox looking eagerly up towards the high branches of the mango tree"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "जंगल के बाकी जानवर भी दूर से इस अनोखे नाटक को चुपचाप देख रहे थे।",
+          "stock_queries": [
+            "forest animals watching",
+            "hidden animals"
+          ],
+          "image_prompts": [
+            "curious little rabbit hiding behind green bushes and watching the scene",
+            "wide forest view with green trees and small animals peeking from behind"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "कौवे के मन में आया कि क्यों न लोमड़ी को एक सुंदर सा गाना सुना दिया जाए।",
+          "stock_queries": [
+            "thinking crow",
+            "bird about to sing"
+          ],
+          "image_prompts": [
+            "small glossy black crow tilting its head as if thinking about singing a song",
+            "bright friendly eyes of a black crow looking down with gentle innocence"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने अपने दोनों पंजे पेड़ के तने पर रखे और थोड़ा सा आगे बढ़ गई।",
+          "stock_queries": [
+            "fox paws on tree",
+            "orange fox reaching up"
+          ],
+          "image_prompts": [
+            "friendly orange fox placing front paws on the bark of the mango tree",
+            "orange fox stretching up slightly to get closer to the hanging branches"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "अब बस एक पल की बात थी और स्वादिष्ट पनीर का टुकड़ा नीचे गिरने वाला था।",
+          "stock_queries": [
+            "suspense moment forest",
+            "waiting fox"
+          ],
+          "image_prompts": [
+            "suspenseful scene in green forest with fox waiting eagerly under the tree",
+            "golden sunlight filtering through green mango tree leaves onto the forest floor"
+          ],
+          "characters_in_scene": [
+            "Clever Fox",
+            "Wise Crow"
+          ]
+        }
+      ],
+      "narration": "चालाक लोमड़ी समझ चुकी थी कि अब कौवा उसकी बातों में आने ही वाला है। जंगल के बाकी जानवर भी दूर से इस अनोखे नाटक को चुपचाप देख रहे थे। कौवे के मन में आया कि क्यों न लोमड़ी को एक सुंदर सा गाना सुना दिया जाए। लोमड़ी ने अपने दोनों पंजे पेड़ के तने पर रखे और थोड़ा सा आगे बढ़ गई। अब बस एक पल की बात थी और स्वादिष्ट पनीर का टुकड़ा नीचे गिरने वाला था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "नमस्ते मेरे प्यारे बच्चों, आज सुनाऊंगी मैं आपको एक बहुत ही प्यारी और अनोखी कहानी।",
+          "stock_queries": [
+            "green forest",
+            "sunrise morning"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a cozy grandmother sitting under a leafy tree telling stories",
+            "soft pastel illustration of a warm sunny morning in a lush green forest with soft light"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "हमारी आज की इस सुंदर कहानी का नाम है, चतुर लोमड़ी और समझदार कौवा।",
+          "stock_queries": [
+            "forest trees",
+            "leafy branch"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a friendly black crow perched on a leafy tree branch",
+            "soft pastel illustration of tall green trees in a peaceful forest under gentle morning sunlight"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "एक सुंदर हरे-भरे जंगल में, हमारे एक बुद्धिमान कौवे को मीठे पनीर का एक टुकड़ा मिला।",
+          "stock_queries": [
+            "green forest",
+            "tree branch"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a black crow holding a small piece of cheese in its beak",
+            "soft pastel illustration of a leafy mango tree branch with soft morning light shining through"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "कौवे ने उसे अपनी चोंच में आराम से पकड़ा और खाने के लिए आम के ऊंचे पेड़ पर बैठ गया।",
+          "stock_queries": [
+            "mango tree",
+            "forest canopy"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a glossy black crow sitting high on a mango tree branch",
+            "soft pastel illustration of green mango tree leaves with gentle golden sunlight filtering through"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "तभी वहां से एक चालाक लोमड़ी गुजरी, जिसकी नजर तुरंत उस स्वादिष्ट पनीर के टुकड़े पर पड़ गई।",
+          "stock_queries": [
+            "forest path",
+            "fox walking"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of an orange fox walking on a green forest path looking up",
+            "soft pastel illustration of a clever fox gazing up at a tree with a cheerful expression"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने मन ही मन सोचा कि कैसे भी करके मुझे यह मजेदार पनीर का टुकड़ा पाना चाहिए।",
+          "stock_queries": [
+            "fox sitting",
+            "forest ground"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of an orange fox sitting thoughtfully beneath a leafy tree",
+            "soft pastel illustration of forest grass and wildflowers with a clever fox planning happily"
+          ],
+          "characters_in_scene": [
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "चालक लोमड़ी पेड़ के नीचे बैठ गई और मीठी-मीठी बातों से कौवे की तारीफ करने लगी।",
+          "stock_queries": [
+            "forest tree",
+            "sunny meadow"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of an orange fox looking up and smiling warmly at a tree",
+            "soft pastel illustration of a friendly forest scene with soft light and gentle shadows"
+          ],
+          "characters_in_scene": [
+            "Wise Crow",
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "लोमड़ी ने कहा कि तुम्हारे काले पंख धूप में मोतियों की तरह चमकते हैं और तुम सबसे सुंदर हो।",
+          "stock_queries": [
+            "shiny feathers",
+            "sunlight tree"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a black crow with glossy feathers shining in the sun",
+            "soft pastel illustration of a cheerful crow on a branch listening happily with bright eyes"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "फिर लोमड़ी बोली कि तुम्हारी आवाज तो इस पूरे जंगल में सबसे ज्यादा मीठी और जादुई होगी।",
+          "stock_queries": [
+            "singing bird",
+            "forest morning"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a smiling fox talking politely towards a tree branch",
+            "soft pastel illustration of a happy crow looking down with a proud and gentle smile"
+          ],
+          "characters_in_scene": [
+            "Wise Crow",
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "कौवा अपनी तारीफ सुनकर थोड़ा सा फूल गया और गाने के लिए अपनी चोंच खोल दी।",
+          "stock_queries": [
+            "bird opening beak",
+            "tree branch"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a proud black crow opening its beak wide to caw",
+            "soft pastel illustration of a cheese piece slipping down from the open beak of a crow"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "जैसे ही कौवे ने मुंह खोला, पनीर का टुकड़ा नीचे गिर गया और चालाक लोमड़ी ने उसे झट से पकड़ लिया।",
+          "stock_queries": [
+            "falling cheese",
+            "fox catching"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of an orange fox happily catching a falling piece of cheese",
+            "soft pastel illustration of a clever fox eating the tasty treat on the green grass below the tree"
+          ],
+          "characters_in_scene": [
+            "Wise Crow",
+            "Clever Fox"
+          ]
+        },
+        {
+          "text": "कौवे को अपनी गलती का अहसास हुआ कि झूठी तारीफ के चक्कर में उसका स्वादिष्ट नाश्ता चला गया।",
+          "stock_queries": [
+            "thoughtful crow",
+            "tree branch"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a wise crow sitting calmly on a branch looking a bit silly",
+            "soft pastel illustration of green leaves in the gentle breeze with a thoughtful bird learning a lesson"
+          ],
+          "characters_in_scene": [
+            "Wise Crow"
+          ]
+        },
+        {
+          "text": "इस प्यारी सी कहानी से हमें यह सीख मिलती है कि हमें झूठी तारीफ से हमेशा सावधान रहना चाहिए।",
+          "stock_queries": [
+            "peaceful forest",
+            "sunlit trees"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a wise crow and a friendly fox resting peacefully in a forest",
+            "soft pastel illustration of golden sunlight shining through the safe and happy green trees"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "प्यारे बच्चों, अच्छे से सोना और रोज़ नई कहानी सुनने के लिए कहानी वाली अम्मा को ज़रूर सब्सक्राइब करना।",
+          "stock_queries": [
+            "sleeping moon",
+            "starry night"
+          ],
+          "image_prompts": [
+            "bright hand painted children storybook illustration of a cozy grandmother smiling warmly and wishing goodnight",
+            "soft pastel illustration of a gentle glowing moon and soft stars in a peaceful night sky"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "नमस्ते मेरे प्यारे बच्चों, आज सुनाऊंगी मैं आपको एक बहुत ही प्यारी और अनोखी कहानी। हमारी आज की इस सुंदर कहानी का नाम है, चतुर लोमड़ी और समझदार कौवा। एक सुंदर हरे-भरे जंगल में, हमारे एक बुद्धिमान कौवे को मीठे पनीर का एक टुकड़ा मिला। कौवे ने उसे अपनी चोंच में आराम से पकड़ा और खाने के लिए आम के ऊंचे पेड़ पर बैठ गया। तभी वहां से एक चालाक लोमड़ी गुजरी, जिसकी नजर तुरंत उस स्वादिष्ट पनीर के टुकड़े पर पड़ गई। लोमड़ी ने मन ही मन सोचा कि कैसे भी करके मुझे यह मजेदार पनीर का टुकड़ा पाना चाहिए। चालक लोमड़ी पेड़ के नीचे बैठ गई और मीठी-मीठी बातों से कौवे की तारीफ करने लगी। लोमड़ी ने कहा कि तुम्हारे काले पंख धूप में मोतियों की तरह चमकते हैं और तुम सबसे सुंदर हो। फिर लोमड़ी बोली कि तुम्हारी आवाज तो इस पूरे जंगल में सबसे ज्यादा मीठी और जादुई होगी। कौवा अपनी तारीफ सुनकर थोड़ा सा फूल गया और गाने के लिए अपनी चोंच खोल दी। जैसे ही कौवे ने मुंह खोला, पनीर का टुकड़ा नीचे गिर गया और चालाक लोमड़ी ने उसे झट से पकड़ लिया। कौवे को अपनी गलती का अहसास हुआ कि झूठी तारीफ के चक्कर में उसका स्वादिष्ट नाश्ता चला गया। इस प्यारी सी कहानी से हमें यह सीख मिलती है कि हमें झूठी तारीफ से हमेशा सावधान रहना चाहिए। प्यारे बच्चों, अच्छे से सोना और रोज़ नई कहानी सुनने के लिए कहानी वाली अम्मा को ज़रूर सब्सक्राइब करना।"
+    }
+  ],
+  "movie": "The Crow and the Clever Fox",
+  "kind": "long"
+}
