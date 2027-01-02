@@ -1,0 +1,566 @@
+{
+  "title": "टोपीवाला और बंदर | हिंदी कहानी",
+  "description": "नमस्ते प्यारे बच्चों, आज कहानी वाली अम्मा सुनाने जा रही हैं एक बहुत ही प्यारी और मजेदार कहानी जिसका नाम है टोपीवाला और बंदर। सुनिए कैसे एक समझदार टोपीवाले ने अपनी सूझबूझ से बंदरों से अपनी टोपियां वापस लीं। यह सुंदर कहानी बच्चों को धैर्य और अक्लमंदी सिखाती है।\n\nEnjoy this wonderful bedtime moral story for kids brought to you by Kahani Wali Amma.\n\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "kahani wali amma",
+    "kids stories hindi",
+    "panchatantra stories",
+    "monkey and cap seller",
+    "hindi fairy tales",
+    "bacho ki kahani",
+    "story in hindi",
+    "animated story hindi",
+    "moral stories"
+  ],
+  "thumbnail_prompt": "bright colourful storybook illustration, friendly Indian cap seller with colourful caps on the right side, empty soft colourful space on the left, happy mood, no text",
+  "thumbnail_hook": "THE CLEVER CAP SELLER",
+  "thumbnail_hook_hi": "समझदार टोपीवाला",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Shankar Cap Seller",
+      "look": "kind elderly Indian man with white beard, simple orange kurta, white dhoti, carrying a large bamboo basket filled with colourful caps"
+    },
+    {
+      "name": "Mischievous Monkeys",
+      "look": "group of small brown furry monkeys with long tails and big curious smiling eyes"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "मेरे प्यारे बच्चों आज हम सुनेंगे एक बहुत ही मजेदार कहानी जिसका नाम है टोपीवाला और बंदर।",
+          "stock_queries": [
+            "sunny village road",
+            "green village morning"
+          ],
+          "image_prompts": [
+            "friendly elderly Indian man with white beard wearing simple orange kurta smiling warmly in a sunny village",
+            "warm hand painted storybook illustration of a peaceful Indian village path with green trees and flowers"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "क्या आप जानते हैं कि एक दिन धूप में घूमते घूमते उस भले आदमी के साथ क्या हुआ था।",
+          "stock_queries": [
+            "bright sun shining",
+            "village road path"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man walking down a sunny village path carrying a large bamboo basket with colourful caps",
+            "bright golden sun shining softly over green fields and a peaceful village pathway"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "एक गाँव में शंकर नाम का एक सीधा साधा आदमी रहता था जो रंग बिरंगी टोपियां बेचता था।",
+          "stock_queries": [
+            "village market street",
+            "colorful caps display"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man with white beard showing red blue and yellow caps to smiling village children",
+            "large bamboo basket filled with bright red blue and yellow caps on the grass in a sunny village"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "मेरे प्यारे बच्चों आज हम सुनेंगे एक बहुत ही मजेदार कहानी जिसका नाम है टोपीवाला और बंदर। क्या आप जानते हैं कि एक दिन धूप में घूमते घूमते उस भले आदमी के साथ क्या हुआ था। एक गाँव में शंकर नाम का एक सीधा साधा आदमी रहता था जो रंग बिरंगी टोपियां बेचता था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "वह रोज सुबह अपना बड़ा सा बांस का डिब्बा उठाकर एक गाँव से दूसरे गाँव जाता था।",
+          "stock_queries": [
+            "walking in nature",
+            "green forest path"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man walking happily along a green forest path with a basket of colorful caps",
+            "wide view of a green forest path with soft golden sunlight filtering through the leafy trees"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "एक दिन दोपहर के समय तेज धूप में चलते चलते शंकर को बहुत ज्यादा थकान महसूस हुई।",
+          "stock_queries": [
+            "hot sunny day",
+            "tired traveler resting"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man wiping sweat from his forehead under a bright sunny sky with a large basket",
+            "weary traveler looking tired on a long dusty road with bright warm sunlight all around"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "रास्ते में एक बहुत बड़ा बरगद का पेड़ था जिसकी छाँव बहुत ठंडी और सुहानी थी।",
+          "stock_queries": [
+            "large banyan tree",
+            "shady green tree"
+          ],
+          "image_prompts": [
+            "huge leafy banyan tree with thick hanging roots and lush green branches providing cool shade",
+            "peaceful spot under a large green banyan tree with soft grass and gentle sunlight"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "वह रोज सुबह अपना बड़ा सा बांस का डिब्बा उठाकर एक गाँव से दूसरे गाँव जाता था। एक दिन दोपहर के समय तेज धूप में चलते चलते शंकर को बहुत ज्यादा थकान महसूस हुई। रास्ते में एक बहुत बड़ा बरगद का पेड़ था जिसकी छाँव बहुत ठंडी और सुहानी थी।"
+    },
+    {
+      "beats": [
+        {
+          "text": "शंकर ने सोचा कि थोड़ी देर इस पेड़ के नीचे आराम कर लेना चाहिए।",
+          "stock_queries": [
+            "resting under tree",
+            "peaceful nature green"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man placing his large cap basket on the soft grass near a banyan tree root",
+            "peaceful green grass under a large shady tree with soft golden sunlight filtering through leaves"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "उसने अपनी टोपियों का डिब्बा जमीन पर रखा और एक हरी टोपी अपने सिर पर ही रहने दी।",
+          "stock_queries": [
+            "green cap on head",
+            "basket on grass"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man wearing a lovely green cap on his head lying down softly on green grass",
+            "large basket full of bright red blue and yellow caps resting safely on the soft green grass"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "ठंडी हवा चलते ही शंकर गहरी नींद में सो गया और हल्की सी खर्राटे लेने लगा।",
+          "stock_queries": [
+            "sleeping peacefully",
+            "gentle breeze grass"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man sleeping peacefully on the green grass under the banyan tree wearing his green cap",
+            "peaceful sleeping man under a leafy tree with soft green grass and gentle morning breeze"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "शंकर ने सोचा कि थोड़ी देर इस पेड़ के नीचे आराम कर लेना चाहिए। उसने अपनी टोपियों का डिब्बा जमीन पर रखा और एक हरी टोपी अपने सिर पर ही रहने दी। ठंडी हवा चलते ही शंकर गहरी नींद में सो गया और हल्की सी खर्राटे लेने लगा।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उसी बरगद के पेड़ की ऊंची डालियों पर बहुत सारे नटखट बंदर रहते थे।",
+          "stock_queries": [
+            "monkey in tree",
+            "cute monkeys branch"
+          ],
+          "image_prompts": [
+            "group of small brown furry monkeys sitting happily on the high green branches of a banyan tree",
+            "cute curious monkeys peeking down from the leafy branches of a large tree with big smiling eyes"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkeys"
+          ]
+        },
+        {
+          "text": "वे ऊपर से नीचे सब कुछ देख रहे थे और उन्हें यह सब बड़ा मजेदार खेल लगा।",
+          "stock_queries": [
+            "monkeys watching",
+            "curious animals forest"
+          ],
+          "image_prompts": [
+            "mischievous monkeys looking down curiously from tree branches at a sleeping man on the grass",
+            "group of cute furry monkeys whispering to each other in the high branches of a leafy tree"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkeys",
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "जब शंकर सो गया तो वे चुपचाप धीरे धीरे पेड़ से नीचे उतर कर आ गए।",
+          "stock_queries": [
+            "monkeys climbing down",
+            "animals playing ground"
+          ],
+          "image_prompts": [
+            "cute small brown monkeys quietly climbing down the hanging roots of a large banyan tree",
+            "mischievous monkeys walking softly on the green grass near a sleeping man and his basket"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkeys",
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "उसी बरगद के पेड़ की ऊंची डालियों पर बहुत सारे नटखट बंदर रहते थे। वे ऊपर से नीचे सब कुछ देख रहे थे और उन्हें यह सब बड़ा मजेदार खेल लगा। जब शंकर सो गया तो वे चुपचाप धीरे धीरे पेड़ से नीचे उतर कर आ गए।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उन्होंने डिब्बे में झाँका और रंग बिरंगी टोपियां देखकर बहुत खुश हुए।",
+          "stock_queries": [
+            "colorful caps pile",
+            "curious monkeys basket"
+          ],
+          "image_prompts": [
+            "cute brown monkeys looking happily into a large bamboo basket filled with bright red blue and yellow caps",
+            "mischievous monkeys touching colourful caps with tiny paws and smiling wide with excitement"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkeys"
+          ]
+        },
+        {
+          "text": "हर बंदर ने एक एक टोपी उठाई और जल्दी से वापस पेड़ पर चढ़ गया।",
+          "stock_queries": [
+            "monkeys with caps",
+            "climbing tree branch"
+          ],
+          "image_prompts": [
+            "cute brown monkeys wearing bright red blue and yellow caps on their furry heads climbing up a tree",
+            "mischievous monkeys sitting on high tree branches proudly wearing colourful caps and chattering happily"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkeys"
+          ]
+        },
+        {
+          "text": "थोड़ी देर बाद जब शंकर की आँख खुली तो उसने अपने दोनों हाथ फैलाकर अंगड़ाई ली।",
+          "stock_queries": [
+            "waking up morning",
+            "stretching arms outdoors"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man waking up from sleep on the green grass stretching his arms and yawning",
+            "elderly man sitting up on the grass smiling and looking refreshed under the shady tree"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "उन्होंने डिब्बे में झाँका और रंग बिरंगी टोपियां देखकर बहुत खुश हुए। हर बंदर ने एक एक टोपी उठाई और जल्दी से वापस पेड़ पर चढ़ गया। थोड़ी देर बाद जब शंकर की आँख खुली तो उसने अपने दोनों हाथ फैलाकर अंगड़ाई ली।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उसने अपनी टोपियां पैक करने के लिए डिब्बे की तरफ हाथ बढ़ाया।",
+          "stock_queries": [
+            "empty basket grass",
+            "looking into basket"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man reaching out his hand towards the bamboo basket on the green grass",
+            "elderly man looking down at the ground with a curious expression near his bamboo basket"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "अरे यह क्या डिब्बा तो बिल्कुल खाली था और उसमें एक भी टोपी नहीं थी।",
+          "stock_queries": [
+            "shocked expression face",
+            "empty basket surprise"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man looking with a shocked and surprised face into a completely empty bamboo basket",
+            "elderly man scratching his head in utter confusion beside an empty cap basket on the grass"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "शंकर ने हैरान होकर चारों तरफ देखा लेकिन उसे कोई टोपी नजर नहीं आई।",
+          "stock_queries": [
+            "looking around searching",
+            "confused man nature"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man standing up and looking around the green grass and trees in total confusion",
+            "elderly man turning around searching for his lost caps with a puzzled look on his face"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "उसने अपनी टोपियां पैक करने के लिए डिब्बे की तरफ हाथ बढ़ाया। अरे यह क्या डिब्बा तो बिल्कुल खाली था और उसमें एक भी टोपी नहीं थी। शंकर ने हैरान होकर चारों तरफ देखा लेकिन उसे कोई टोपी नजर नहीं आई।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जब उसने सिर उठाकर ऊपर देखा तो उसकी आँखें खुली की खुली रह गईं।",
+          "stock_queries": [
+            "looking up at tree",
+            "surprised elderly man"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man looking straight up into the high branches of the banyan tree with wide eyes",
+            "elderly man gasping in surprise with his mouth open while looking up at the leafy tree top"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "पेड़ की हर डाल पर ढेर सारे बंदर बैठे थे और सबने उसकी रंग बिरंगी टोपियां पहन रखी थीं।",
+          "stock_queries": [
+            "monkeys wearing caps",
+            "tree full of monkeys"
+          ],
+          "image_prompts": [
+            "many cute brown monkeys sitting on tree branches happily wearing bright red blue and yellow caps",
+            "group of mischievous monkeys proudly showing off colorful caps on their heads among green leaves"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkeys"
+          ]
+        },
+        {
+          "text": "शंकर समझ गया कि ये नटखट बंदर उसकी नकल उतार रहे हैं।",
+          "stock_queries": [
+            "thinking smart man",
+            "clever idea moment"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man smiling cleverly with a smart idea glowing in his kind eyes under the tree",
+            "elderly man gently touching his chin while thinking of a clever way to solve his problem"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "जब उसने सिर उठाकर ऊपर देखा तो उसकी आँखें खुली की खुली रह गईं। पेड़ की हर डाल पर ढेर सारे बंदर बैठे थे और सबने उसकी रंग बिरंगी टोपियां पहन रखी थीं। शंकर समझ गया कि ये नटखट बंदर उसकी नकल उतार रहे हैं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उसने बंदरों को डराने के बजाय एक बहुत ही समझदारी भरा उपाय सोचा।",
+          "stock_queries": [
+            "smiling wise old man",
+            "peaceful forest nature"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man smiling warmly and looking up at the tree with friendly sparkling eyes",
+            "peaceful green forest background with soft golden sunlight and a smart friendly traveler"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "शंकर ने अपनी एक उंगली बंदरों की तरफ उठाई तो बंदरों ने भी अपनी उंगलियां उठाईं।",
+          "stock_queries": [
+            "pointing finger playful",
+            "copying animals gesture"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man pointing his finger up playfully at the monkeys sitting in the tree",
+            "cute brown monkeys in the tree pointing their tiny fingers right back at the man imitating him"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller",
+            "Mischievous Monkeys"
+          ]
+        },
+        {
+          "text": "फिर शंकर ने जमीन पर अपना पैर पटका तो सारे बंदरों ने भी अपने पैर पटक दिए।",
+          "stock_queries": [
+            "stamping foot ground",
+            "animals copying action"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man playfully stamping his foot on the soft green grass under the tree",
+            "cute brown monkeys on tree branches stamping their feet happily imitating the old man's action"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller",
+            "Mischievous Monkeys"
+          ]
+        }
+      ],
+      "narration": "उसने बंदरों को डराने के बजाय एक बहुत ही समझदारी भरा उपाय सोचा। शंकर ने अपनी एक उंगली बंदरों की तरफ उठाई तो बंदरों ने भी अपनी उंगलियां उठाईं। फिर शंकर ने जमीन पर अपना पैर पटका तो सारे बंदरों ने भी अपने पैर पटक दिए।"
+    },
+    {
+      "beats": [
+        {
+          "text": "तब शंकर को एक शानदार तरकीब सूझी और उसे पुराना किस्सा याद आ गया।",
+          "stock_queries": [
+            "smart idea light bulb",
+            "happy old man smiling"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man smiling brightly with a clever joyful expression on his friendly face",
+            "elderly man having a brilliant idea while standing happily under the shady green banyan tree"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "उसने अपने सिर से अपनी हरी टोपी उतारकर गुस्से में जमीन पर फेंक दी।",
+          "stock_queries": [
+            "throwing cap ground",
+            "green cap falling grass"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man dramatically taking off his green cap and throwing it down onto the grass",
+            "green cap flying through the air and landing softly on the green grass near the basket"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "नकलची बंदरों ने सोचा कि जो इस आदमी ने किया है हमें भी वही करना चाहिए।",
+          "stock_queries": [
+            "monkeys watching closely",
+            "curious animals tree"
+          ],
+          "image_prompts": [
+            "cute brown monkeys watching the man throw his cap down with very curious wide eyes",
+            "mischievous monkeys chattering excitedly and deciding to copy the man's action together"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkeys",
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "तब शंकर को एक शानदार तरकीब सूझी और उसे पुराना किस्सा याद आ गया। उसने अपने सिर से अपनी हरी टोपी उतारकर गुस्से में जमीन पर फेंक दी। नकलची बंदरों ने सोचा कि जो इस आदमी ने किया है हमें भी वही करना चाहिए।"
+    },
+    {
+      "beats": [
+        {
+          "text": "यह देखकर सभी बंदरों ने झटपट अपनी अपनी रंग बिरंगी टोपियां सिर से उतार लीं।",
+          "stock_queries": [
+            "monkeys removing caps",
+            "caps falling down tree"
+          ],
+          "image_prompts": [
+            "cute brown monkeys taking off all the bright red blue and yellow caps from their furry heads",
+            "dozens of colourful caps falling down from the high green tree branches towards the grass"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkeys"
+          ]
+        },
+        {
+          "text": "और देखते ही देखते सारी टोपियां पेड़ से नीचे घास पर आ गिरीं।",
+          "stock_queries": [
+            "colorful caps grass",
+            "basket full of caps"
+          ],
+          "image_prompts": [
+            "bright red blue and yellow caps scattered all over the soft green grass under the banyan tree",
+            "a shower of colourful caps landing gently on the green lawn around the bamboo basket"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "शंकर बहुत खुश हुआ और उसने झटपट सारी टोपियां उठाकर अपने डिब्बे में रख लीं।",
+          "stock_queries": [
+            "happy old man smiling",
+            "packing basket happily"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man smiling joyfully while quickly collecting all colourful caps from the grass",
+            "elderly man packing all red blue and yellow caps safely back into his large bamboo basket"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "यह देखकर सभी बंदरों ने झटपट अपनी अपनी रंग बिरंगी टोपियां सिर से उतार लीं। और देखते ही देखते सारी टोपियां पेड़ से नीचे घास पर आ गिरीं। शंकर बहुत खुश हुआ और उसने झटपट सारी टोपियां उठाकर अपने डिब्बे में रख लीं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उसने प्यार से ऊपर देखा और अपने प्यारे पेड़ वाले दोस्तों को बाय बोल दिया।",
+          "stock_queries": [
+            "waving goodbye friendly",
+            "happy monkeys tree"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man waving happily and smiling up at the friendly monkeys in the tree",
+            "cute brown monkeys waving their tiny paws back at the smiling old man from the tree branches"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller",
+            "Mischievous Monkeys"
+          ]
+        },
+        {
+          "text": "फिर शंकर अपना भरा हुआ डिब्बा उठाकर हँसते हुए अगले गाँव की तरफ चल पड़ा।",
+          "stock_queries": [
+            "happy traveler walking",
+            "sunset village path"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man walking happily down a sunny village path carrying his full basket of caps",
+            "warm golden sunlight shining on a smiling traveler walking towards a peaceful village with a joyful heart"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "तो बच्चों इस कहानी से हमें सीख मिलती है कि सूझबूझ और शांति से बड़ी से बड़ी समस्या हल हो जाती है।",
+          "stock_queries": [
+            "peaceful nature sunset",
+            "storybook illustration"
+          ],
+          "image_prompts": [
+            "peaceful green forest with soft golden sunlight and beautiful blooming flowers in a storybook style",
+            "warm gentle sunset sky over a quiet happy village with soft pastel colours and kind mood"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "शुभ रात्रि मेरे प्यारे बच्चों। रोज ऐसी नई और प्यारी कहानी सुनने के लिए कहानी वाली अम्मा को जरूर सब्सक्राइब करें।",
+          "stock_queries": [
+            "sleeping moon stars",
+            "bedtime night sky"
+          ],
+          "image_prompts": [
+            "peaceful night sky with a gentle smiling crescent moon and soft twinkling stars in pastel colours",
+            "cozy children bedroom with soft warm night light and a happy safe bedtime atmosphere"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "उसने प्यार से ऊपर देखा और अपने प्यारे पेड़ वाले दोस्तों को बाय बोल दिया। फिर शंकर अपना भरा हुआ डिब्बा उठाकर हँसते हुए अगले गाँव की तरफ चल पड़ा। तो बच्चों इस कहानी से हमें सीख मिलती है कि सूझबूझ और शांति से बड़ी से बड़ी समस्या हल हो जाती है। शुभ रात्रि मेरे प्यारे बच्चों। रोज ऐसी नई और प्यारी कहानी सुनने के लिए कहानी वाली अम्मा को जरूर सब्सक्राइब करें।"
+    }
+  ],
+  "movie": "The Monkey and the Cap Seller",
+  "kind": "long"
+}

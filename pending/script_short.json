@@ -1,0 +1,176 @@
+{
+  "title": "टोपी वाला और बंदर | हिंदी कहानी",
+  "description": "मेरे प्यारे बच्चों सुनो कहानी टोपी वाला और बंदर की एक सुंदर और सीख देने वाली कथा। यह प्यारी कहानी हमें सिखाती है कि समझदारी और शांति से हर मुश्किल को हल किया जा सकता है। अम्मा की कहानियाँ सुनिए और सो जाइए।\n\nA sweet moral story of a cap seller and clever monkeys for kids, told by Kahani Wali Amma.\n\n#HindiKahani #KahaniWaliAmma #BedtimeStories #MoralStories #KidsStories",
+  "tags": [
+    "hindi kahani",
+    "moral stories for kids",
+    "bedtime stories hindi",
+    "dadi maa ki kahani",
+    "kahani wali amma",
+    "cap seller and monkeys",
+    "kids stories hindi",
+    "hindi fairy tales",
+    "choti kahani",
+    "bal kahani",
+    "stories for toddlers",
+    "moral stories in hindi"
+  ],
+  "thumbnail_prompt": "bright colourful storybook thumbnail with a smiling cap seller and playful monkeys on the right side, empty soft pastel space on the left, happy mood, no text",
+  "thumbnail_hook": "THE CAP SELLER",
+  "thumbnail_hook_hi": "टोपी वाला और बंदर",
+  "music_mood": "emotional",
+  "characters": [
+    {
+      "name": "Shankar Cap Seller",
+      "look": "kind elderly Indian man with white beard, bright yellow turban, simple blue kurta, big friendly eyes"
+    },
+    {
+      "name": "Mischievous Monkey",
+      "look": "small brown monkey with long tail, round cheeks, big kind eyes, cheerful expression"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "शंकर भैया ने जब अपनी आँख खोली तो उन्होंने बंदरों को पेड़ों पर बैठे देखा।",
+          "stock_queries": [
+            "indian old man waking up",
+            "monkey sitting on tree"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man with white beard and bright yellow turban opening his eyes under a shady green tree, bright storybook style",
+            "small brown monkey with long tail and round cheeks sitting happily on a tree branch wearing a colorful cap, bright storybook style"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller",
+            "Mischievous Monkey"
+          ]
+        },
+        {
+          "text": "वे बहुत घबरा गए क्योंकि उनकी सारी टोपियाँ उन नटखट बंदरों के पास थीं।",
+          "stock_queries": [
+            "worried old man",
+            "monkeys with caps on tree"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man looking worried with big friendly eyes, wearing a simple blue kurta and bright yellow turban, bright storybook style",
+            "several small brown monkeys sitting on high branches wearing colorful caps and making funny faces, bright storybook style"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller",
+            "Mischievous Monkey"
+          ]
+        },
+        {
+          "text": "तभी शंकर को एक शानदार उपाय सूझा जिससे वह अपनी टोपियाँ वापस पा सके।",
+          "stock_queries": [
+            "thinking man idea",
+            "clever old man smiling"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man with white beard having a bright idea with a thoughtful and smiling expression, bright storybook style",
+            "bright sun shining through green tree leaves illuminating a peaceful village path, bright storybook style"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "उन्होंने अपनी खुद की टोपी गुस्से में ज़मीन पर ज़ोर से फेंक दी।",
+          "stock_queries": [
+            "man throwing cap",
+            "yellow turban on ground"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man throwing his bright yellow turban down onto the green grass with determination, bright storybook style",
+            "close up of a bright yellow turban lying on the green grass under a large leafy tree, bright storybook style"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "नकलची बंदरों ने भी फौरन अपनी टोपियाँ नीचे की तरफ फेंकना शुरू कर दिया।",
+          "stock_queries": [
+            "monkeys mimicking",
+            "caps falling from tree"
+          ],
+          "image_prompts": [
+            "small brown monkeys copying the man and throwing colorful caps down from the tree branches, bright storybook style",
+            "colorful caps raining down from the green tree branches onto the soft green grass, bright storybook style"
+          ],
+          "characters_in_scene": [
+            "Mischievous Monkey"
+          ]
+        }
+      ],
+      "narration": "शंकर भैया ने जब अपनी आँख खोली तो उन्होंने बंदरों को पेड़ों पर बैठे देखा। वे बहुत घबरा गए क्योंकि उनकी सारी टोपियाँ उन नटखट बंदरों के पास थीं। तभी शंकर को एक शानदार उपाय सूझा जिससे वह अपनी टोपियाँ वापस पा सके। उन्होंने अपनी खुद की टोपी गुस्से में ज़मीन पर ज़ोर से फेंक दी। नकलची बंदरों ने भी फौरन अपनी टोपियाँ नीचे की तरफ फेंकना शुरू कर दिया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "मेरे प्यारे बच्चों सुनो ना टोपी वाला और बंदर की एक मीठी सी कहानी।",
+          "stock_queries": [
+            "village morning",
+            "sunny green field"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man with white beard and bright yellow turban smiling warmly in a sunny village",
+            "bright colourful storybook illustration of a friendly village with mud houses and green trees under gentle sunlight"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        },
+        {
+          "text": "शंकर बाबा एक पेड़ के नीचे सोए तो शैतान बंदर उनकी टोपियाँ ले गए।",
+          "stock_queries": [
+            "banyan tree",
+            "green forest"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man sleeping peacefully under a large leafy banyan tree on soft green grass",
+            "small brown monkey with long tail and big kind eyes sitting on tree branch wearing a colorful cap"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller",
+            "Mischievous Monkey"
+          ]
+        },
+        {
+          "text": "तब शंकर ने अपनी टोपी नीचे फेंकी और बंदरों ने भी अपनी टोपियाँ गिरा दीं।",
+          "stock_queries": [
+            "green forest",
+            "sunlit trees"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man smiling and throwing his green cap on the soft green grass near a banyan tree",
+            "small brown monkeys happily copying and throwing colourful caps down from the high leafy branches"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller",
+            "Mischievous Monkey"
+          ]
+        },
+        {
+          "text": "तो बच्चों समझदारी और शांति से हम बड़ी से बड़ी मुश्किल को हरा सकते हैं।",
+          "stock_queries": [
+            "sunlit trees",
+            "village morning"
+          ],
+          "image_prompts": [
+            "kind elderly Indian man walking happily away with his basket full of colorful caps under warm gentle sunlight",
+            "bright colourful storybook illustration of cheerful trees and flowers smiling with a safe and happy mood"
+          ],
+          "characters_in_scene": [
+            "Shankar Cap Seller"
+          ]
+        }
+      ],
+      "narration": "मेरे प्यारे बच्चों सुनो ना टोपी वाला और बंदर की एक मीठी सी कहानी। शंकर बाबा एक पेड़ के नीचे सोए तो शैतान बंदर उनकी टोपियाँ ले गए। तब शंकर ने अपनी टोपी नीचे फेंकी और बंदरों ने भी अपनी टोपियाँ गिरा दीं। तो बच्चों समझदारी और शांति से हम बड़ी से बड़ी मुश्किल को हरा सकते हैं।"
+    }
+  ],
+  "movie": "The Monkey and the Cap Seller",
+  "kind": "short"
+}
